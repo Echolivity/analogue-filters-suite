@@ -29,4 +29,11 @@ cp build/device/DubFilter.amxd build/device/DubFilter.maxpat build/device/df_*.j
 cp build/dubfilter.genexpr "$ROOT/source/dubfilter.genexpr"
 rm -rf "$ROOT/docs/validation"; cp -r docs/validation "$ROOT/docs/"
 cp docs/VALIDATION.md "$ROOT/docs/"; cp build/device/preview.png "$ROOT/docs/preview.png"
-echo "done: DubFilter.amxd, DubFilter.maxpat, docs/VALIDATION.md"
+python3 tools/release_facts.py --write   # README / INSTALL / V1.6_ENGINE facts from this build's device and test results
+# release ZIP: the device and its jsui scripts together, with the licence and install notes
+VER="$(cat "$ROOT/VERSION")"
+rm -rf "$ROOT/dist"; mkdir -p "$ROOT/dist/DubFilter-$VER"
+cp "$ROOT/DubFilter.amxd" "$ROOT"/df_*.js "$ROOT/LICENSE" "$ROOT/CHANGELOG.md" "$ROOT/docs/INSTALL.md" "$ROOT/dist/DubFilter-$VER/"
+(cd "$ROOT/dist" && python3 -c "import shutil; shutil.make_archive('DubFilter-$VER', 'zip', '.', 'DubFilter-$VER')")
+echo "release zip: dist/DubFilter-$VER.zip"
+echo "done: DubFilter.amxd, DubFilter.maxpat, docs/VALIDATION.md, release facts, dist/"

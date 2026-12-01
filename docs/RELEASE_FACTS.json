@@ -1,0 +1,99 @@
+{
+ "version": "1.6.0",
+ "parameters": 102,
+ "parameters_v15": 79,
+ "parameters_added_v16": 23,
+ "parameters_added_names": [
+  "Engine Mode",
+  "High Oversampling",
+  "K35 Circuit",
+  "Sherman Modes",
+  "Sherman Balance",
+  "Sherman Correction",
+  "Sherman Harmonics",
+  "Sherman Limit",
+  "Sherman Clock",
+  "EnvF On",
+  "EnvF Mode",
+  "EnvF Range",
+  "EnvF Sweep",
+  "EnvF Peak",
+  "EnvF Gain",
+  "EnvF Attack",
+  "EnvF Release",
+  "EnvF Mix",
+  "EnvF Output",
+  "EnvF to LPF",
+  "EnvF to HPF",
+  "EnvF to BPF",
+  "VCA Detector"
+ ],
+ "jsui_files": [
+  "df_arch.js",
+  "df_button.js",
+  "df_routing.js"
+ ],
+ "lpf_models": [
+  "Sherman Filterbank",
+  "Korg 35 / MS-20",
+  "Moog-style Ladder",
+  "Steiner-Parker",
+  "Oberheim SEM",
+  "TB-303 Diode Ladder",
+  "ARP 2600 (4012)"
+ ],
+ "hpf_models": [
+  "Sherman Filterbank",
+  "Korg 35 / MS-20",
+  "Moog 904B HP",
+  "Steiner-Parker",
+  "Oberheim SEM"
+ ],
+ "bpf_models": [
+  "Oberheim SEM",
+  "Steiner-Parker",
+  "Korg 35 / MS-20",
+  "ARP 2600 - derived",
+  "EMS VCS3 - derived"
+ ],
+ "character_lpf": [
+  "FEEDBACK",
+  "FB CLIP",
+  "STAGE SAT",
+  "BP BLEND",
+  "NOTCH MORPH",
+  "SQUELCH",
+  "STAGE SAT"
+ ],
+ "character_hpf": [
+  "FEEDBACK",
+  "FB CLIP",
+  "STAGE SAT",
+  "BP BLEND",
+  "NOTCH MORPH"
+ ],
+ "oversampling": [
+  "1x",
+  "2x"
+ ],
+ "high_oversampling": [
+  "OFF",
+  "4x",
+  "8x",
+  "16x"
+ ],
+ "envelope_filter_controls": 13,
+ "dsp_checks": {
+  "total": 99,
+  "passed": 99
+ },
+ "v16_checks": {
+  "total": 29,
+  "passed": 29
+ },
+ "ui_checks": {
+  "total": 47,
+  "passed": 47
+ },
+ "fs4_lpf": "882 runs, worst 4.0 dBFS"
+}

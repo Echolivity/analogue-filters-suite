@@ -1,5 +1,7 @@
 # UI validation report (v1.5)
 
+This is the v1.5 interface record, kept as written. The current counts (parameters, DSP, v1.6 and UI checks) are in the README status table and [RELEASE_FACTS.json](RELEASE_FACTS.json), which the build generates.
+
 ## Summary
 
 | Check | Result |
