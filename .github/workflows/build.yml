@@ -1,0 +1,35 @@
+# Runs the complete offline build and test suite (./build.sh) on every pull request and on pushes to main, then
+# checks that the committed generated files match what this source produces. It cannot test Max or Live.
+name: build
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  build:
+    runs-on: ubuntu-24.04          # gcc 13.3: same compiler as the golden renders were captured with
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: System packages
+        run: sudo apt-get update && sudo apt-get install -y librsvg2-bin libsndfile1
+      - name: Python packages
+        run: pip install numpy==2.5.3 scipy==1.18.1 matplotlib==3.11.2 pillow sympy==1.14.0 soundfile==0.14.0
+      - name: Build and test (./build.sh stops at the first failing gate)
+        run: ./build.sh
+      - name: Release facts are current
+        run: python3 source/tools/release_facts.py --check
+      - name: Committed generated files match the source
+        run: |
+          git diff --exit-code -- README.md docs/INSTALL.md docs/V1.6_ENGINE.md docs/RELEASE_FACTS.json \
+            DubFilter.maxpat DubFilter.amxd df_arch.js df_button.js df_routing.js source/dubfilter.genexpr
+      - uses: actions/upload-artifact@v4
+        with:
+          name: DubFilter-release-zip
+          path: dist/*.zip

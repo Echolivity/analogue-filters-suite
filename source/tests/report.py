@@ -4,6 +4,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 D = os.path.join(HERE, "..", "docs")
 R = json.load(open(os.path.join(D, "validation", "results.json")))
 T = {t["name"]: t for t in R["tests"]}
+from dsp import LP_MODELS
+_dev = json.load(open(os.path.join(HERE, "..", "build", "device", "DubFilter.maxpat")))["patcher"]["boxes"]
+N_PARAMS = sum(1 for b in _dev if b["box"].get("parameter_enable"))
 def find(prefix): return next(t for n, t in T.items() if n.startswith(prefix))
 L = []
 w = L.append
@@ -36,7 +39,7 @@ for r in cr["rows"]:
 w("\nThe TB-303 reference is the linear ladder with a current-driven bottom node, the bottom capacitor halved and one diode rung at the top. Its characteristic polynomial, after frequency scaling, is s⁴ + 6.727 s³ + 14.142 s² + 9.514 s + 1, coefficient for coefficient the polynomial Stinchcombe derives for the TB-303 configuration.\n")
 w("## Frequency response\n")
 w("Small-signal transfer functions (white noise at −60 dBFS, cross-spectral estimate).\n")
-for f, cap in (("freq_lpf_resonance.png", "Low-pass stage, all six models, resonance 0/40/70/88 %"),
+for f, cap in (("freq_lpf_resonance.png", f"Low-pass stage, all {len(LP_MODELS)} models, resonance 0/40/70/88 %"),
                ("freq_hpf_resonance.png", "High-pass stage, five models, resonance 0/40/70/88 %"),
                ("freq_lpf_slopes.png", "Low-pass slope selector 12/24/36/48 dB/oct"),
                ("freq_hpf_slopes.png", "High-pass slope selector 12/24/36/48 dB/oct")):
@@ -189,7 +192,7 @@ w("")
 w("## Manual test checklist (in Live)\n")
 for item in [
     "Device loads without errors in the Max console (Max window). The gen~ object compiles (no red error bar).",
-    "All 79 parameters appear in Live's automation chooser with the names listed in PARAMETERS.md.",
+    f"All {N_PARAMS} parameters appear in Live's automation chooser with the names listed in PARAMETERS.md.",
     "Turn LPF CUTOFF fully clockwise and HPF CUTOFF fully anticlockwise: the signal should be audibly identical to the device bypassed.",
     "MIDI-map LPF CUTOFF and HPF CUTOFF (Cmd/Ctrl+M) to a controller and sweep fast: no zipper noise.",
     "Draw automation on LPF Cutoff and play it back: smooth sweep.",

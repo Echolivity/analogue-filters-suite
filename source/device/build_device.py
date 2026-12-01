@@ -199,18 +199,7 @@ def panel(prect, color, border=None, rounded=4):
 # ---------------------------------------------------------------- layout
 panel([0, 0, W, H], BG, rounded=0)
 
-LP_ITEMS = ["01 Sherman Filterbank", "02 Korg 35 / MS-20", "03 Moog-style Ladder",
-            "04 Steiner-Parker", "05 Oberheim SEM", "06 TB-303 Diode Ladder", "07 ARP 2600 (4012)"]
-HP_ITEMS = ["01 Sherman Filterbank", "02 Korg 35 / MS-20", "03 Moog 904B HP",
-            "04 Steiner-Parker", "05 Oberheim SEM"]
-CHAR_LP = ["FEEDBACK", "FB CLIP", "STAGE SAT", "BP BLEND", "NOTCH MORPH", "SQUELCH", "STAGE SAT"]
-CHAR_HP = CHAR_LP[:5]
-INFO_LP = ["NATIVE 12 + 24 | 36-48 ADD EXT", "NATIVE 12 | 24-48 ADD EXT", "NATIVE 12 TAP + 24 | 36-48 EXT",
-           "NATIVE 12 | 24-48 ADD EXT", "NATIVE 12 | 24-48 ADD EXT", "NATIVE 24 - NO 12 | 36-48 EXT",
-           "4012 24 - NO 12 | 36-48 EXT"]
-INFO_HP = ["NATIVE 12 + 24 | 36-48 ADD EXT", "NATIVE 12 | 24-48 ADD EXT", "904B 24 - NO RES | 36-48 EXT",
-           "NATIVE 12 | 24-48 ADD EXT", "NATIVE 12 | 24-48 ADD EXT"]
-INFO_HP[3] = "HP INJ: 6dB SKIRT | 24-48 EXT"
+from catalog import LP_ITEMS, HP_ITEMS, CHAR_LP, CHAR_HP, INFO_LP, INFO_HP, BP_ITEMS   # model catalogue (also read by tools/release_facts.py)
 
 
 def section(x0, s, title, accent, items, chars, infos, cmin, cmax, cinit, cexp, minit, slinit, scale):
@@ -269,7 +258,6 @@ panel([BX, 4, BW_SEC, 161], PANEL, border=T.BEVEL)
 box("panel", [BX, 1200, 348, 3], [BX + 1, 22, BW_SEC - 2, 1], bgcolor=T.BEVEL_HI, rounded=0, numinlets=1, numoutlets=0)
 comment("BAND-PASS", [BX + 8, 6, 150, 14], T.TEXT, T.F_TITLE, 1)
 toggle("b_on", "BPF On", "BPF On", [BX + BW_SEC - 42, 6, T.ON_W, T.ON_H], "ON", 0, BRASS)
-BP_ITEMS = ["01 Oberheim SEM", "02 Steiner-Parker", "03 Korg 35 / MS-20", "04 ARP 2600 - derived", "05 EMS VCS3 - derived"]
 bm = menu("b_model", "BPF Model", "BPF Model", [BX + 6, 27, 200, 16], BP_ITEMS, 0, BRASS)
 ba = tab("b_arch", "BPF Architecture", "BPF Arch", [BX + 210, 27, 136, 16], ["SVF", "CASC", "MULTI"], 0, BRASS)
 dial("b_freq", "BPF Centre", "BPF Freq", [BX + 4, 48, 108, 100], 30, 12000, 1000, 3, BRASS, exponent=4.39, big=True)

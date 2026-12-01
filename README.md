@@ -7,10 +7,14 @@
 <p align="center">
   <img alt="Ableton Live 12" src="https://img.shields.io/badge/Ableton%20Live-12-f2a03a?style=flat-square&labelColor=211f1d">
   <img alt="Max for Live" src="https://img.shields.io/badge/Max%20for%20Live-gen~-f2a03a?style=flat-square&labelColor=211f1d">
-  <img alt="Version" src="https://img.shields.io/badge/version-1.5-ece4d4?style=flat-square&labelColor=211f1d">
-  <img alt="DSP tests" src="https://img.shields.io/badge/DSP%20tests-95%2F95-ece4d4?style=flat-square&labelColor=211f1d">
+<!-- facts:badges -->
+  <img alt="Version" src="https://img.shields.io/badge/Version-1.6.0-ece4d4?style=flat-square&labelColor=211f1d">
+  <img alt="DSP tests" src="https://img.shields.io/badge/DSP%20tests-99%2F99-ece4d4?style=flat-square&labelColor=211f1d">
+  <img alt="v1.6 tests" src="https://img.shields.io/badge/v1.6%20tests-29%2F29-ece4d4?style=flat-square&labelColor=211f1d">
   <img alt="UI tests" src="https://img.shields.io/badge/UI%20tests-47%2F47-ece4d4?style=flat-square&labelColor=211f1d">
+<!-- /facts:badges -->
   <img alt="Live status" src="https://img.shields.io/badge/in--Live%20testing-pending-6b4a24?style=flat-square&labelColor=211f1d">
+  <img alt="Licence" src="https://img.shields.io/badge/licence-proprietary-6b4a24?style=flat-square&labelColor=211f1d">
 </p>
 
 <p align="center">
@@ -25,16 +29,20 @@
 
 ---
 
-The device is made for the big resonant low-pass sweep, the sudden bass drop and instant return, and the screaming feedback ride, all with hands-on control. It has three filter engines with 16 analogue-inspired models between them, which you can route in series, in parallel or both. After them comes a reorderable chain of tube, opto and VCA dynamics, with a gate and an external sidechain.
+The device is made for the big resonant low-pass sweep, the sudden bass drop and instant return, and the screaming feedback ride, all with hands-on control.
+<!-- facts:intro_counts -->
+It has three filter engines with 17 analogue-inspired models between them (7 low-pass, 5 high-pass, 5 band-pass), which you can route in series, in parallel or both, plus an envelope filter after the Mu-Tron III.
+<!-- /facts:intro_counts -->
+After them comes a reorderable chain of tube, opto and VCA dynamics, with a gate and an external sidechain.
 
-- **Real models, no substitution.** Each model runs its own engine, built from the published circuit analysis of its namesake. At low levels each one matches its circuit's analogue transfer function to within 0.05 dB.
+- **Real models, no substitution.** Each model runs its own engine. Where a schematic or published circuit analysis exists, the model is built from it, and at low levels matches that circuit's analogue transfer function to within 0.05 dB. How close each model is to its hardware, and what is still behavioural, is graded in the [fidelity scorecard](docs/dsp-audit/HARDWARE_FIDELITY_SCORECARD.md).
 - **Click-free while playing.** Every control is smoothed per sample. Changes of model, slope, order, routing and chain order crossfade.
 - **Transparent when open.** With the LPF fully up and the HPF fully down, the stage crossfades to the dry signal.
 - **Sets and automation keep working.** Each release is checked so that Live Sets, presets, automation and MIDI maps from earlier versions load unchanged.
 
 ## Quick start
 
-1. Download or clone this repository.
+1. Download the release ZIP (or clone this repository).
 2. Keep **`DubFilter.amxd`** and the three **`df_*.js`** files together in one folder.
 3. Drag `DubFilter.amxd` onto an audio track in Ableton Live 12.
 4. Sweep **LPF Cut**, and you're dubbing.
@@ -47,6 +55,8 @@ If the device won't load, see [docs/INSTALL.md](docs/INSTALL.md). To share the d
 
 ### Low-pass & high-pass
 
+Model notes for v1.6: **07 ARP 2600 (4012)** is built from the 2600 service manual and the 4012 filter schematic; **03** on the HPF is the Moog 904B (no resonance, like the original); **02 Korg 35** has a **K35 Circuit** switch between the LM13600 OTA version (Mk2) and the original Korg35 chip (Mk1).
+
 The LPF and HPF have the same layout:
 - a large cutoff knob
 - Resonance, Drive and Compensation
@@ -54,24 +64,29 @@ The LPF and HPF have the same layout:
 - slope: 12 / 24 / 36 / 48 dB per octave
 - an ON switch
 
+<!-- facts:lp_hp_table -->
 | # | Model | LPF | HPF | Character knob |
 |---|---|:-:|:-:|---|
 | 01 | Sherman Filterbank | ✓ | ✓ | Feedback |
 | 02 | Korg 35 / MS-20 | ✓ | ✓ | FB Clip |
-| 03 | Moog-style ladder | ✓ | ✓ (ALT pole-mix) | Stage Sat |
+| 03 | Moog-style Ladder | ✓ | ✓ (Moog 904B HP) | Stage Sat |
 | 04 | Steiner-Parker | ✓ | ✓ | BP Blend |
 | 05 | Oberheim SEM | ✓ | ✓ | Notch Morph |
-| 06 | TB-303 diode ladder | ✓ | — | Squelch |
+| 06 | TB-303 Diode Ladder | ✓ | — | Squelch |
+| 07 | ARP 2600 (4012) | ✓ | — | Stage Sat |
+<!-- /facts:lp_hp_table -->
 
 The **centre strip** has two groups:
 - **Routing:** the stage order, LP>HP or HP>LP.
-- **Processing:** 1x/2x oversampling, output level and the soft clipper.
+- **Processing:** output level, the soft clipper and <!-- facts:oversampling -->
+oversampling 1x / 2x in the centre strip; the ENGINE strip adds High Oversampling (4x / 8x / 16x) and Reference mode, which picks each model's minimum factor for the aliasing target.
+<!-- /facts:oversampling -->
 
 ### Band-pass
 
 <img src="docs/media/section_bandpass.png" alt="BAND-PASS section" width="58%"> <img src="docs/media/bpf_architectures_glyphs.png" alt="SVF, CASCADE and MULTIMODE topology glyphs" width="38%">
 
-There are five models: Oberheim SEM, Steiner-Parker, Korg 35 / MS-20, ARP 2600 and EMS VCS3. The ARP and EMS models are labelled *derived*, because those instruments have no native band-pass mode.
+There are five models: Oberheim SEM, Steiner-Parker, Korg 35 / MS-20, ARP 2600 and EMS VCS3. SEM, Steiner and MS-20 run on their own circuit cores. The ARP and EMS models are labelled *derived*, because those instruments have no native band-pass mode: the ARP MULTIMODE mixes the poles of the real 4012 circuit core, and the EMS model shares the generic structures with its own constants.
 
 Each model can run as one of three structures, and each structure reads different width controls. The panel dims any control the current structure doesn't use, and the glyph beside it shows the structure:
 
@@ -89,8 +104,8 @@ The band-pass also has Mix and a PRE/POST position for series routing.
 
 **TUBE, OPTO and VCA** can run in any of the six possible orders:
 - **TUBE:** triode saturation, 2× oversampled, with auto gain.
-- **OPTO:** inspired by the LA-2A, using a model of its T4 optical cell.
-- **VCA:** inspired by the API 2500, with Thrust and NEW/OLD detector types.
+- **OPTO:** inspired by the LA-2A: feedback detection and the T4 cell's two-stage memory, with the emphasis network from the Teletronix schematic.
+- **VCA:** API 2500-inspired. Thrust is the patent circuit the 2500 manual cites; the knee and control-voltage stage come from a trace of its predecessor, the API 225L, so this is not a full 2500 circuit. Its page is styled after the 2500's front panel, with a Detector switch (RMS, as the manuals say, or PEAK, as the 225L trace suggests).
 
 To change the order, drag a block's grip or pick from the menu. Three buttons give suggested starting orders, and the matching one lights up:
 
@@ -99,6 +114,8 @@ To change the order, drag a block's grip or pick from the menu. Three buttons gi
 | WARM DUB | TUBE → OPTO → VCA |
 | PUNCH & COLOUR | VCA → TUBE → OPTO |
 | FINAL COLOUR | OPTO → VCA → TUBE |
+
+An **envelope filter** after the Musitronics Mu-Tron III sits before the filters, with its own envelope follower and routes to the LPF, HPF and BPF cutoffs.
 
 A **GATE** follows the chain. The opto, the VCA and the gate can each be keyed from their own input, from the chain input, or from an **external sidechain** track. **Key Listen** lets you hear any of the three detectors.
 
@@ -121,7 +138,9 @@ flowchart LR
     IN([Audio in]) --> FR
     subgraph FR [Filter routing · SERIES / PARALLEL / HYBRID]
         direction LR
-        LP[Low-pass<br/>6 models] --- HP[High-pass<br/>5 models] --- BP[Band-pass<br/>5 models × 3 structures]
+<!-- facts:flow_counts -->
+        LP[Low-pass<br/>7 models] --- HP[High-pass<br/>5 models] --- BP[Band-pass<br/>5 models × 3 structures]
+<!-- /facts:flow_counts -->
     end
     FR --> CH
     subgraph CH [Processing chain · any of 6 orders]
@@ -158,20 +177,23 @@ flowchart LR
 | Engine internals: topologies, smoothing, state, CPU | [ARCHITECTURE.md](docs/ARCHITECTURE.md) |
 | DSP validation: plots, tables, CPU benchmark | [VALIDATION.md](docs/VALIDATION.md) |
 | UI validation and the in-Live checklist | [UI_VALIDATION.md](docs/UI_VALIDATION.md) |
+| Hardware fidelity: what is circuit-derived, what is behavioural | [HARDWARE_FIDELITY_SCORECARD.md](docs/dsp-audit/HARDWARE_FIDELITY_SCORECARD.md) |
 | Release history | [CHANGELOG.md](CHANGELOG.md) |
 
 ## Building from source
 
-The device is generated, not hand-patched. `./build.sh` regenerates everything and stops at the first failure. It needs Python 3 with numpy and matplotlib, a C compiler, Node.js and `rsvg-convert`. In order, it:
+The device is generated, not hand-patched. `./build.sh` regenerates everything and stops at the first failure. It needs Python 3 with numpy, scipy, matplotlib, Pillow and soundfile, a C compiler, Node.js and `rsvg-convert`; the CI workflow (`.github/workflows/build.yml`) installs exactly these. In order, it:
 
 1. Generates the GenExpr engine (`source/src/`).
 2. Transpiles the engine to C and statically checks it (`source/tools/genexpr2c.py`).
 3. Runs the exact shipped gen~ code offline against bit-exact golden renders.
-4. Runs the 95 DSP checks.
+<!-- facts:build_counts -->
+4. Runs the 29 v1.6 engine checks and the 99 DSP checks.
 5. Builds `DubFilter.amxd` and `DubFilter.maxpat`.
 6. Checks compatibility with every earlier release.
 7. Runs the 47 UI checks.
-8. Renders the previews.
+8. Renders the previews and rewrites these release facts (`source/tools/release_facts.py`).
+<!-- /facts:build_counts -->
 
 ```
 .
@@ -187,14 +209,20 @@ The device is generated, not hand-patched. `./build.sh` regenerates everything a
 
 ## Status
 
+<!-- facts:status -->
 | Area | State |
 |---|---|
-| DSP engine | 95/95 + 29/29 (v1.6) offline checks pass, running the exact gen~ code. v1.6 changes Sherman, Steiner and the BPF SVF slightly (a stability fix); every other render is bit-exact against v1.1–v1.5. See [V1.6_ENGINE.md](docs/V1.6_ENGINE.md). |
-| Compatibility | Every parameter, connection and gen~ Param is intact against all earlier releases. |
-| Interface (v1.5, plus the v1.6 ENGINE strip) | 47/47 offline checks pass: structure, wiring, layout, contrast, and the component code run outside Max. |
-| **In Max / Live** | **Not yet opened in Max or Live.** v1.6's GenExpr is about 14,000 lines; please report its compile time. Please run the checklists in [VALIDATION.md](docs/VALIDATION.md) and [UI_VALIDATION.md](docs/UI_VALIDATION.md) on first use, and open an issue with what you find. |
+| DSP engine | 99/99 DSP checks and 29/29 v1.6 engine checks pass offline, running the exact gen~ code transpiled to C. Every render that changed against v1.1–v1.5 is a documented change (see CHANGELOG). |
+| Parameters | 102 Live parameters: the 79 of v1.5 unchanged, 23 appended in v1.6. Every earlier parameter, connection and gen~ Param is intact against all earlier releases. |
+| Interface | 47/47 offline checks pass: structure, wiring, layout, contrast, and the jsui code run outside Max. |
+| **In Max / Live** | **Not yet compiled in Max or opened in Live.** The checks above run the generated gen~ code offline; they cannot prove that Max's gen~ compiler accepts it. Please run the checklists in [VALIDATION.md](docs/VALIDATION.md) and [UI_VALIDATION.md](docs/UI_VALIDATION.md) on first use, and report compile time, CPU and anything that differs. |
+<!-- /facts:status -->
 
 The panel images on this page are approximate renders generated from the patch file. They are not Max screenshots.
+
+## Licence
+
+Copyright © 2026 Echolivity. All rights reserved. The source is published for reference; no licence is granted to copy, modify or redistribute the device or its source without written permission. See [LICENSE](LICENSE).
 
 ---
 

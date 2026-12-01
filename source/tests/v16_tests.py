@@ -7,7 +7,7 @@ import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import dsp
-from dsp import run, base, tf
+from dsp import run, base, tf, LP_MODELS
 ROOT = os.path.join(HERE, "..")
 H15 = os.path.join(ROOT, "build", "harness_v15")
 SR = 48000
@@ -54,7 +54,7 @@ FAC = {1: dict(ovs_sel=0, ovs_hi=0), 2: dict(ovs_sel=1, ovs_hi=0), 4: dict(ovs_h
 rows, worst = [], -999.0
 for sr in (44100, 48000):
     q = sr / 4
-    for m in range(7):
+    for m in range(len(LP_MODELS)):
         for c in range(-100, 101, 10):
             fc = q * 2 ** (c / 1200)
             for res in (92, 96, 100):
@@ -65,7 +65,7 @@ for sr in (44100, 48000):
                 rows.append(dict(sr=sr, model=m, cents=c, res=res, peak=round(pk, 1)))
 data["fs4_sweep_lpf"] = rows
 bad = [r for r in rows if r["peak"] > 6]
-check("fs/4 sweep: all 6 LPF models, ±100 cents around fs/4, res 92-100 %, 44.1 + 48 kHz, 1x: peak <= +6 dBFS",
+check(f"fs/4 sweep: all {len(LP_MODELS)} LPF models, ±100 cents around fs/4, res 92-100 %, 44.1 + 48 kHz, 1x: peak <= +6 dBFS",
       not bad, f"{len(rows)} runs, worst {worst:.1f} dBFS" + (f"; failing: {bad[:3]}" if bad else ""))
 rows, worst = [], -999.0
 sr = 44100; q = sr / 4
