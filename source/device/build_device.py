@@ -1073,14 +1073,39 @@ boxes.insert(0, boxes.pop(_bgi))
 panel([TSX - 2, 0, 74, H], BG, rounded=0)
 panel([TSX + 1, 4, 68, H - 8], PANEL, rounded=4)
 comment("SECTION", [TSX + 4, 6, 64, 14], T.TEXT, T.F_TITLE, 1)
-tsel = box("live.tab", [1500, 1400, 70, 90], [TSX + 4, 26, 64, 100], numinlets=1, numoutlets=3,
-           outlettype=["", "", "float"], parameter_enable=0, num_lines_patching=5, num_lines_presentation=5,
-           fontsize=7.5, fontface=1, **SEG_COLOURS, varname="panel_tab")
-_tb = next(b["box"] for b in boxes if b["box"]["id"] == tsel)
-_tb["saved_attribute_attributes"] = {"valueof": {"parameter_enum": [t[0] for t in TABS], "parameter_mmax": len(TABS) - 1}}
+# Selectors are the device's own illuminated jsui buttons (df_button.js, "select" mode), each pair driven by a
+# stored [int]: a live.tab with parameter mode off draws no items in Live, so it is not used for navigation.
+sec_int = newobj("int", [1500, 1440, 40, 22], 2, 1, ["int"])
+sec_t = newobj("t i i", [1500, 1470, 40, 22], 1, 2, ["int", "int"])
+connect(sec_int, 0, sec_t, 0)
 tsel_e = newobj("sel " + " ".join(str(i) for i in range(len(TABS))), [1500, 1500, 120, 22], 1, len(TABS) + 1,
                 ["bang"] * len(TABS) + [""])
-connect(tsel, 0, tsel_e, 0)
+connect(sec_t, 0, tsel_e, 0)
+SEC_BTNS = []
+for i, (name, _, _) in enumerate(TABS):
+    jb = jsui("df_button.js", [TSX + 4, 26 + 21 * i, 64, 18], [name.replace(" ", "_"), i, "select"], 1, 1, f"secbtn_{i}")
+    connect(jb, 0, sec_int, 0)
+    connect(sec_t, 1, jb, 0)
+    SEC_BTNS.append(f"secbtn_{i}")
+    INFO.UI_DESC[f"secbtn_{i}"] = ("Section", f"Shows {name} to the right of the filters (one section at a time).")
+# the chain's TUBE / OPTO / VCA / GATE page selector, same buttons, over the (now always hidden) v1.3 edit_page tab
+_ep = BYV("edit_page")
+pg_int = newobj("int", [1600, 1440, 40, 22], 2, 1, ["int"])
+pg_t = newobj("t i i", [1600, 1470, 40, 22], 1, 2, ["int", "int"])
+connect(pg_int, 0, pg_t, 0)
+connect(pg_t, 0, esel, 0)
+er = _ep["presentation_rect"]
+PG_BTNS = []
+for i, name in enumerate(["TUBE", "OPTO", "VCA", "GATE"]):
+    jb = jsui("df_button.js", [er[0], er[1] + 17 * i, er[2], 16], [name, i, "select"], 1, 1, f"pgbtn_{i}")
+    connect(jb, 0, pg_int, 0)
+    connect(pg_t, 1, jb, 0)
+    BYV(f"pgbtn_{i}")["hidden"] = 1
+    tab_members["CHAIN"].append(f"pgbtn_{i}")
+    tab_show["CHAIN"].append(f"pgbtn_{i}")
+    PG_BTNS.append(f"pgbtn_{i}")
+    INFO.UI_DESC[f"pgbtn_{i}"] = ("Edit Page", f"Shows the {name} controls below the chain.")
+tab_show["CHAIN"].remove("edit_page")       # the v1.3 tab stays in the patch (id) but is never shown
 for i, (name, _, _) in enumerate(TABS):
     cmds = [f"script hide {v}" for t, vs in tab_members.items() if t != name for v in vs]
     cmds += [f"script show {v}" for v in tab_show[name]]
@@ -1090,10 +1115,19 @@ for i, (name, _, _) in enumerate(TABS):
     connect(tr, 1, mm, 0)
     connect(mm, 0, thisp, 0)
     if name == "CHAIN":
-        connect(tr, 0, edit, 0)      # re-send the TUBE / OPTO / VCA / GATE page so its own show / hide applies
-INFO.UI_DESC["panel_tab"] = ("Section", "Shows one section at a time to the right of the filters: band-pass, "
-                             "processing chain, filter routing, engine / K35 / Sherman options, or envelope filter.")
-TAB_MAP = {"tabs": [t[0] for t in TABS], "members": tab_members, "shown": tab_show, "selector": "panel_tab"}
+        connect(tr, 0, pg_int, 0)    # re-send the TUBE / OPTO / VCA / GATE page so its own show / hide applies
+# on load: the v1.3 page logic runs once (live.thisdevice -> edit_page); afterwards re-apply the current section so
+# nothing of a hidden section stays shown, and light the page buttons
+ld = newobj("deferlow", [1700, 1440, 60, 22], 1, 1, [""])
+connect(thisdev, 0, ld, 0)
+ldt = newobj("t b b", [1700, 1470, 40, 22], 1, 2, ["bang", "bang"])
+connect(ld, 0, ldt, 0)
+ld0 = box("message", [1760, 1500, 30, 22], text="0", numinlets=2, numoutlets=1, outlettype=[""])
+connect(ldt, 1, ld0, 0)
+for v in PG_BTNS:
+    connect(ld0, 0, BID(v), 0)
+connect(ldt, 0, sec_int, 0)
+TAB_MAP = {"tabs": [t[0] for t in TABS], "members": tab_members, "shown": tab_show, "selector_buttons": SEC_BTNS, "page_buttons": PG_BTNS}
 
 # Info View / hint text on every parameter and on the jsui controls
 for b in boxes:

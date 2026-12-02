@@ -88,7 +88,7 @@ check("no two interactive controls overlap (each section tab and edit page)", no
 # hides every other tab and shows its own; CHAIN re-sends the edit page (its own page logic)
 if TABMAP.get("tabs"):
     core_right = 702
-    right = [b for b in B if b.get("presentation") and b["presentation_rect"][0] >= core_right and b.get("varname") != TABMAP["selector"]
+    right = [b for b in B if b.get("presentation") and b["presentation_rect"][0] >= core_right and b.get("varname") not in TABMAP["selector_buttons"]
              and not (b["maxclass"] == "panel" and b["presentation_rect"][0] <= core_right)]
     untabbed = [b.get("varname", b["id"]) for b in right if b.get("varname") not in tab_of and b["presentation_rect"][0] >= core_right + 72]
     sel_ok = True
@@ -98,10 +98,16 @@ if TABMAP.get("tabs"):
             sel_ok = False; continue
         others = {v for u, vs in TABMAP["members"].items() if u != t for v in vs}
         sel_ok &= all(f"script hide {v}" in mt[0] for v in others) and all(f"script show {v}" in mt[0] for v in TABMAP["shown"][t])
-    ep = next(b for b in B if b.get("varname") == "edit_page")["id"]
-    re_sent = any(l["patchline"]["destination"][0] == ep and byid[l["patchline"]["source"][0]].get("text") == "t b b" for l in P["lines"])
+    # CHAIN re-sends the stored page: a "t b b" bangs the [int] that feeds the page selector ("sel 0 1 2 3")
+    feeds = lambda i: {l["patchline"]["destination"][0] for l in P["lines"] if l["patchline"]["source"][0] == i}
+    ints = [b["id"] for b in B if b.get("text") == "int" and any(byid[d].get("text") == "t i i" and any(byid[e].get("text") == "sel 0 1 2 3" for e in feeds(d)) for d in feeds(b["id"]))]
+    re_sent = any(l["patchline"]["destination"][0] in ints and byid[l["patchline"]["source"][0]].get("text") == "t b b" for l in P["lines"])
+    ep_hidden = next(b for b in B if b.get("varname") == "edit_page").get("hidden") == 1 and "edit_page" not in tab_shown
+    jsel = all(byv[v]["maxclass"] == "jsui" for v in TABMAP["selector_buttons"] + TABMAP["page_buttons"])
+    sel_ok = sel_ok and ep_hidden and jsel
     check("v1.6 core + tabbed panel: device <= 1600 px, every object right of the core belongs to one tab, each tab shows "
-          "itself and hides the rest, CHAIN re-sends the edit page",
+          "itself and hides the rest, CHAIN re-sends the edit page; both selectors are jsui buttons (a non-parameter "
+          "live.tab draws no items in Live) and the v1.3 edit_page tab stays hidden",
           W <= 1600 and not untabbed and sel_ok and re_sent,
           f"width {W:.0f}, objects per tab: " + ", ".join(f"{t} {len(TABMAP['members'][t])}" for t in TABMAP["tabs"])
           + (f"; untabbed {untabbed[:4]}" if untabbed else "") + ("" if re_sent else "; edit page not re-sent"))

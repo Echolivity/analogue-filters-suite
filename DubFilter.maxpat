@@ -22776,113 +22776,43 @@
    {
     "box": {
      "id": "obj-619",
-     "maxclass": "live.tab",
+     "maxclass": "newobj",
      "patching_rect": [
       1500,
-      1400,
-      70,
-      90
+      1440,
+      40,
+      22
      ],
-     "presentation": 1,
-     "presentation_rect": [
-      706,
-      26,
-      64,
-      100
-     ],
-     "numinlets": 1,
-     "numoutlets": 3,
+     "text": "int",
+     "numinlets": 2,
+     "numoutlets": 1,
      "outlettype": [
-      "",
-      "",
-      "float"
-     ],
-     "parameter_enable": 0,
-     "num_lines_patching": 5,
-     "num_lines_presentation": 5,
-     "fontsize": 7.5,
-     "fontface": 1,
-     "textcolor": [
-      0.6392,
-      0.6039,
-      0.549,
-      1.0
-     ],
-     "textoncolor": [
-      0.102,
-      0.0784,
-      0.0627,
-      1.0
-     ],
-     "inactivetextoffcolor": [
-      0.3686,
-      0.3451,
-      0.3137,
-      1.0
-     ],
-     "inactivetextoncolor": [
-      0.3686,
-      0.3451,
-      0.3137,
-      1.0
-     ],
-     "bgcolor": [
-      0.0902,
-      0.0863,
-      0.0824,
-      1.0
-     ],
-     "bgoncolor": [
-      0.4196,
-      0.2902,
-      0.1412,
-      1.0
-     ],
-     "activebgcolor": [
-      0.2039,
-      0.1922,
-      0.1765,
-      1.0
-     ],
-     "activebgoncolor": [
-      0.949,
-      0.6275,
-      0.2275,
-      1.0
-     ],
-     "bordercolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ],
-     "focusbordercolor": [
-      0.949,
-      0.6275,
-      0.2275,
-      1.0
-     ],
-     "varname": "panel_tab",
-     "saved_attribute_attributes": {
-      "valueof": {
-       "parameter_enum": [
-        "BAND-PASS",
-        "CHAIN",
-        "ROUTING",
-        "ENGINE",
-        "ENV FILTER"
-       ],
-       "parameter_mmax": 4
-      }
-     },
-     "annotation_name": "Section",
-     "annotation": "Shows one section at a time to the right of the filters: band-pass, processing chain, filter routing, engine / K35 / Sherman options, or envelope filter.",
-     "hint": "Section: Shows one section at a time to the right of the filters: band-pass, processing chain, filter routing, engine / K35 / Sherman options, or envelope filter."
+      "int"
+     ]
     }
    },
    {
     "box": {
      "id": "obj-620",
+     "maxclass": "newobj",
+     "patching_rect": [
+      1500,
+      1470,
+      40,
+      22
+     ],
+     "text": "t i i",
+     "numinlets": 1,
+     "numoutlets": 2,
+     "outlettype": [
+      "int",
+      "int"
+     ]
+    }
+   },
+   {
+    "box": {
+     "id": "obj-621",
      "maxclass": "newobj",
      "patching_rect": [
       1500,
@@ -22905,113 +22835,182 @@
    },
    {
     "box": {
-     "id": "obj-621",
-     "maxclass": "newobj",
-     "patching_rect": [
-      1500,
-      1530,
-      40,
-      22
-     ],
-     "text": "t b b",
-     "numinlets": 1,
-     "numoutlets": 2,
-     "outlettype": [
-      "bang",
-      "bang"
-     ]
-    }
-   },
-   {
-    "box": {
      "id": "obj-622",
-     "maxclass": "message",
+     "maxclass": "jsui",
      "patching_rect": [
-      1500,
-      1560,
-      200,
-      22
+      7960,
+      1600,
+      64,
+      18
      ],
-     "text": "script hide tab_chain_7, script hide tab_chain_8, script hide tab_chain_9, script hide tab_chain_10, script hide c_order, script hide preset_0, script hide preset_4, script hide preset_3, script hide tab_chain_11, script hide key_listen, script hide key_routing, script hide tab_chain_12, script hide tab_chain_13, script hide tab_chain_14, script hide tab_chain_15, script hide tab_chain_16, script hide blk_T_bg, script hide blk_T_name, script hide t_on, script hide blk_T_l0, script hide blk_T_m0, script hide blk_T_l1, script hide blk_T_m1, script hide blk_T_grip, script hide blk_O_bg, script hide blk_O_name, script hide o_on, script hide blk_O_l0, script hide blk_O_m0, script hide blk_O_l1, script hide blk_O_m1, script hide blk_O_l2, script hide blk_O_gr, script hide blk_O_db, script hide blk_O_grip, script hide blk_V_bg, script hide blk_V_name, script hide v_on, script hide blk_V_l0, script hide blk_V_m0, script hide blk_V_l1, script hide blk_V_m1, script hide blk_V_l2, script hide blk_V_gr, script hide blk_V_db, script hide blk_V_grip, script hide tab_chain_17, script hide g_on, script hide gate_meter, script hide tab_chain_18, script hide key_meter, script hide tab_chain_19, script hide tab_chain_20, script hide edit_page, script hide t_in, script hide t_drive, script hide t_bias, script hide t_tone, script hide t_mix, script hide t_out, script hide t_auto, script hide pg0_7, script hide o_in, script hide o_pr, script hide o_emph, script hide o_hpf, script hide o_link, script hide o_mix, script hide o_out, script hide o_mode, script hide pg1_8, script hide o_src, script hide pg1_10, script hide v_in, script hide v_thr, script hide v_rel, script hide v_hpf, script hide v_link, script hide v_mix, script hide v_out, script hide v_ratio, script hide v_att, script hide v_knee, script hide v_thrust, script hide v_type, script hide v_auto, script hide v_src, script hide g_thr, script hide g_att, script hide g_hold, script hide g_rel, script hide g_range, script hide g_hpf, script hide g_lpf, script hide pg3_7, script hide g_src, script hide pg3_9, script hide tab_chain_28, script hide tab_chain_30, script hide blk_T_hdr, script hide blk_T_cap, script hide blk_O_hdr, script hide blk_O_cap, script hide blk_V_hdr, script hide blk_V_cap, script hide blk_G_bg, script hide blk_G_hdr, script hide tab_chain_31, script hide tab_chain_32, script hide presetbtn_0, script hide presetbtn_4, script hide presetbtn_3, script hide v_det, script hide pg2_hw0, script hide pg2_hw1, script hide pg2_hw2, script hide pg2_hw3, script hide pg2_hw4, script hide pg2_hw5, script hide pg2_hw6, script hide pg2_hw7, script hide pg2_hw8, script hide pg2_hw9, script hide pg2_hw10, script hide pg2_hw11, script hide pg2_hw12, script hide pg2_hw13, script hide pg2_hw14, script hide pg2_hw15, script hide pg2_hw16, script hide pg2_hw17, script hide pg2_hw18, script hide pg2_hw19, script hide pg2_hw20, script hide tab_routing_21, script hide tab_routing_22, script hide tab_routing_23, script hide tab_routing_24, script hide flt_route, script hide route_flow, script hide tab_routing_25, script hide par_l, script hide par_h, script hide par_b, script hide tab_routing_26, script hide tab_routing_29, script hide route_diagram, script hide tab_engine_33, script hide tab_engine_34, script hide tab_engine_35, script hide tab_engine_36, script hide tab_engine_37, script hide eng_mode, script hide tab_engine_38, script hide ovs_hi, script hide tab_engine_39, script hide tab_engine_40, script hide tab_engine_41, script hide os_now_filters, script hide tab_engine_42, script hide os_now_tube, script hide tab_engine_43, script hide tab_engine_44, script hide tab_engine_45, script hide tab_engine_46, script hide tab_engine_47, script hide tab_engine_48, script hide k35_circ, script hide tab_engine_49, script hide tab_engine_50, script hide tab_engine_51, script hide tab_engine_52, script hide tab_engine_53, script hide tab_engine_54, script hide tab_engine_55, script hide tab_engine_56, script hide tab_engine_57, script hide tab_engine_58, script hide tab_engine_59, script hide tab_engine_60, script hide sh_mode, script hide sh_bal, script hide sh_corr, script hide tab_engine_61, script hide sh_harm, script hide tab_engine_62, script hide tab_engine_63, script hide sh_limit, script hide sh_clock, script hide tab_engine_64, script hide tab_engine_65, script hide tab_engine_66, script hide tab_engine_67, script hide tab_env_68, script hide tab_env_69, script hide tab_env_70, script hide tab_env_71, script hide ef_on, script hide ef_mode, script hide ef_range, script hide ef_sweep, script hide ef_peak, script hide ef_gain, script hide ef_att, script hide ef_rel, script hide ef_mix, script hide ef_out, script hide ef_to_l, script hide ef_to_h, script hide ef_to_b, script hide tab_env_72, script show tab_bandpass_0, script show tab_bandpass_1, script show tab_bandpass_2, script show tab_bandpass_3, script show b_on, script show b_model, script show b_arch, script show b_freq, script show tab_bandpass_4, script show b_bw, script show b_q, script show b_res, script show b_drive, script show b_comp, script show b_mix, script show tab_bandpass_5, script show b_pos, script show tab_bandpass_6, script show tab_bandpass_27, script show bpf_arch_glyph",
-     "numinlets": 2,
+     "presentation": 1,
+     "presentation_rect": [
+      706,
+      26,
+      64,
+      18
+     ],
+     "filename": "df_button.js",
+     "jsarguments": [
+      "BAND-PASS",
+      0,
+      "select"
+     ],
+     "numinlets": 1,
      "numoutlets": 1,
      "outlettype": [
       ""
-     ]
+     ],
+     "parameter_enable": 0,
+     "border": 0,
+     "varname": "secbtn_0",
+     "annotation_name": "Section",
+     "annotation": "Shows BAND-PASS to the right of the filters (one section at a time).",
+     "hint": "Section: Shows BAND-PASS to the right of the filters (one section at a time)."
     }
    },
    {
     "box": {
      "id": "obj-623",
-     "maxclass": "newobj",
+     "maxclass": "jsui",
      "patching_rect": [
-      1540,
-      1530,
-      40,
-      22
+      8000,
+      1600,
+      64,
+      18
      ],
-     "text": "t b b",
+     "presentation": 1,
+     "presentation_rect": [
+      706,
+      47,
+      64,
+      18
+     ],
+     "filename": "df_button.js",
+     "jsarguments": [
+      "CHAIN",
+      1,
+      "select"
+     ],
      "numinlets": 1,
-     "numoutlets": 2,
+     "numoutlets": 1,
      "outlettype": [
-      "bang",
-      "bang"
-     ]
+      ""
+     ],
+     "parameter_enable": 0,
+     "border": 0,
+     "varname": "secbtn_1",
+     "annotation_name": "Section",
+     "annotation": "Shows CHAIN to the right of the filters (one section at a time).",
+     "hint": "Section: Shows CHAIN to the right of the filters (one section at a time)."
     }
    },
    {
     "box": {
      "id": "obj-624",
-     "maxclass": "message",
+     "maxclass": "jsui",
      "patching_rect": [
-      1540,
-      1560,
-      200,
-      22
+      8040,
+      1600,
+      64,
+      18
      ],
-     "text": "script hide tab_bandpass_0, script hide tab_bandpass_1, script hide tab_bandpass_2, script hide tab_bandpass_3, script hide b_on, script hide b_model, script hide b_arch, script hide b_freq, script hide tab_bandpass_4, script hide b_bw, script hide b_q, script hide b_res, script hide b_drive, script hide b_comp, script hide b_mix, script hide tab_bandpass_5, script hide b_pos, script hide tab_bandpass_6, script hide tab_bandpass_27, script hide bpf_arch_glyph, script hide tab_routing_21, script hide tab_routing_22, script hide tab_routing_23, script hide tab_routing_24, script hide flt_route, script hide route_flow, script hide tab_routing_25, script hide par_l, script hide par_h, script hide par_b, script hide tab_routing_26, script hide tab_routing_29, script hide route_diagram, script hide tab_engine_33, script hide tab_engine_34, script hide tab_engine_35, script hide tab_engine_36, script hide tab_engine_37, script hide eng_mode, script hide tab_engine_38, script hide ovs_hi, script hide tab_engine_39, script hide tab_engine_40, script hide tab_engine_41, script hide os_now_filters, script hide tab_engine_42, script hide os_now_tube, script hide tab_engine_43, script hide tab_engine_44, script hide tab_engine_45, script hide tab_engine_46, script hide tab_engine_47, script hide tab_engine_48, script hide k35_circ, script hide tab_engine_49, script hide tab_engine_50, script hide tab_engine_51, script hide tab_engine_52, script hide tab_engine_53, script hide tab_engine_54, script hide tab_engine_55, script hide tab_engine_56, script hide tab_engine_57, script hide tab_engine_58, script hide tab_engine_59, script hide tab_engine_60, script hide sh_mode, script hide sh_bal, script hide sh_corr, script hide tab_engine_61, script hide sh_harm, script hide tab_engine_62, script hide tab_engine_63, script hide sh_limit, script hide sh_clock, script hide tab_engine_64, script hide tab_engine_65, script hide tab_engine_66, script hide tab_engine_67, script hide tab_env_68, script hide tab_env_69, script hide tab_env_70, script hide tab_env_71, script hide ef_on, script hide ef_mode, script hide ef_range, script hide ef_sweep, script hide ef_peak, script hide ef_gain, script hide ef_att, script hide ef_rel, script hide ef_mix, script hide ef_out, script hide ef_to_l, script hide ef_to_h, script hide ef_to_b, script hide tab_env_72, script show tab_chain_7, script show tab_chain_8, script show tab_chain_9, script show tab_chain_10, script show c_order, script show tab_chain_11, script show key_listen, script show key_routing, script show tab_chain_12, script show tab_chain_13, script show tab_chain_14, script show tab_chain_15, script show tab_chain_16, script show blk_T_bg, script show blk_T_name, script show t_on, script show blk_T_l0, script show blk_T_m0, script show blk_T_l1, script show blk_T_m1, script show blk_T_grip, script show blk_O_bg, script show blk_O_name, script show o_on, script show blk_O_l0, script show blk_O_m0, script show blk_O_l1, script show blk_O_m1, script show blk_O_l2, script show blk_O_gr, script show blk_O_db, script show blk_O_grip, script show blk_V_bg, script show blk_V_name, script show v_on, script show blk_V_l0, script show blk_V_m0, script show blk_V_l1, script show blk_V_m1, script show blk_V_l2, script show blk_V_gr, script show blk_V_db, script show blk_V_grip, script show tab_chain_17, script show g_on, script show gate_meter, script show tab_chain_18, script show key_meter, script show tab_chain_19, script show tab_chain_20, script show edit_page, script show tab_chain_28, script show tab_chain_30, script show blk_T_hdr, script show blk_T_cap, script show blk_O_hdr, script show blk_O_cap, script show blk_V_hdr, script show blk_V_cap, script show blk_G_bg, script show blk_G_hdr, script show tab_chain_31, script show tab_chain_32, script show presetbtn_0, script show presetbtn_4, script show presetbtn_3",
-     "numinlets": 2,
+     "presentation": 1,
+     "presentation_rect": [
+      706,
+      68,
+      64,
+      18
+     ],
+     "filename": "df_button.js",
+     "jsarguments": [
+      "ROUTING",
+      2,
+      "select"
+     ],
+     "numinlets": 1,
      "numoutlets": 1,
      "outlettype": [
       ""
-     ]
+     ],
+     "parameter_enable": 0,
+     "border": 0,
+     "varname": "secbtn_2",
+     "annotation_name": "Section",
+     "annotation": "Shows ROUTING to the right of the filters (one section at a time).",
+     "hint": "Section: Shows ROUTING to the right of the filters (one section at a time)."
     }
    },
    {
     "box": {
      "id": "obj-625",
-     "maxclass": "newobj",
+     "maxclass": "jsui",
      "patching_rect": [
-      1580,
-      1530,
-      40,
-      22
+      8080,
+      1600,
+      64,
+      18
      ],
-     "text": "t b b",
+     "presentation": 1,
+     "presentation_rect": [
+      706,
+      89,
+      64,
+      18
+     ],
+     "filename": "df_button.js",
+     "jsarguments": [
+      "ENGINE",
+      3,
+      "select"
+     ],
      "numinlets": 1,
-     "numoutlets": 2,
+     "numoutlets": 1,
      "outlettype": [
-      "bang",
-      "bang"
-     ]
+      ""
+     ],
+     "parameter_enable": 0,
+     "border": 0,
+     "varname": "secbtn_3",
+     "annotation_name": "Section",
+     "annotation": "Shows ENGINE to the right of the filters (one section at a time).",
+     "hint": "Section: Shows ENGINE to the right of the filters (one section at a time)."
     }
    },
    {
     "box": {
      "id": "obj-626",
-     "maxclass": "message",
+     "maxclass": "jsui",
      "patching_rect": [
-      1580,
-      1560,
-      200,
-      22
+      8120,
+      1600,
+      64,
+      18
      ],
-     "text": "script hide tab_bandpass_0, script hide tab_bandpass_1, script hide tab_bandpass_2, script hide tab_bandpass_3, script hide b_on, script hide b_model, script hide b_arch, script hide b_freq, script hide tab_bandpass_4, script hide b_bw, script hide b_q, script hide b_res, script hide b_drive, script hide b_comp, script hide b_mix, script hide tab_bandpass_5, script hide b_pos, script hide tab_bandpass_6, script hide tab_bandpass_27, script hide bpf_arch_glyph, script hide tab_chain_7, script hide tab_chain_8, script hide tab_chain_9, script hide tab_chain_10, script hide c_order, script hide preset_0, script hide preset_4, script hide preset_3, script hide tab_chain_11, script hide key_listen, script hide key_routing, script hide tab_chain_12, script hide tab_chain_13, script hide tab_chain_14, script hide tab_chain_15, script hide tab_chain_16, script hide blk_T_bg, script hide blk_T_name, script hide t_on, script hide blk_T_l0, script hide blk_T_m0, script hide blk_T_l1, script hide blk_T_m1, script hide blk_T_grip, script hide blk_O_bg, script hide blk_O_name, script hide o_on, script hide blk_O_l0, script hide blk_O_m0, script hide blk_O_l1, script hide blk_O_m1, script hide blk_O_l2, script hide blk_O_gr, script hide blk_O_db, script hide blk_O_grip, script hide blk_V_bg, script hide blk_V_name, script hide v_on, script hide blk_V_l0, script hide blk_V_m0, script hide blk_V_l1, script hide blk_V_m1, script hide blk_V_l2, script hide blk_V_gr, script hide blk_V_db, script hide blk_V_grip, script hide tab_chain_17, script hide g_on, script hide gate_meter, script hide tab_chain_18, script hide key_meter, script hide tab_chain_19, script hide tab_chain_20, script hide edit_page, script hide t_in, script hide t_drive, script hide t_bias, script hide t_tone, script hide t_mix, script hide t_out, script hide t_auto, script hide pg0_7, script hide o_in, script hide o_pr, script hide o_emph, script hide o_hpf, script hide o_link, script hide o_mix, script hide o_out, script hide o_mode, script hide pg1_8, script hide o_src, script hide pg1_10, script hide v_in, script hide v_thr, script hide v_rel, script hide v_hpf, script hide v_link, script hide v_mix, script hide v_out, script hide v_ratio, script hide v_att, script hide v_knee, script hide v_thrust, script hide v_type, script hide v_auto, script hide v_src, script hide g_thr, script hide g_att, script hide g_hold, script hide g_rel, script hide g_range, script hide g_hpf, script hide g_lpf, script hide pg3_7, script hide g_src, script hide pg3_9, script hide tab_chain_28, script hide tab_chain_30, script hide blk_T_hdr, script hide blk_T_cap, script hide blk_O_hdr, script hide blk_O_cap, script hide blk_V_hdr, script hide blk_V_cap, script hide blk_G_bg, script hide blk_G_hdr, script hide tab_chain_31, script hide tab_chain_32, script hide presetbtn_0, script hide presetbtn_4, script hide presetbtn_3, script hide v_det, script hide pg2_hw0, script hide pg2_hw1, script hide pg2_hw2, script hide pg2_hw3, script hide pg2_hw4, script hide pg2_hw5, script hide pg2_hw6, script hide pg2_hw7, script hide pg2_hw8, script hide pg2_hw9, script hide pg2_hw10, script hide pg2_hw11, script hide pg2_hw12, script hide pg2_hw13, script hide pg2_hw14, script hide pg2_hw15, script hide pg2_hw16, script hide pg2_hw17, script hide pg2_hw18, script hide pg2_hw19, script hide pg2_hw20, script hide tab_engine_33, script hide tab_engine_34, script hide tab_engine_35, script hide tab_engine_36, script hide tab_engine_37, script hide eng_mode, script hide tab_engine_38, script hide ovs_hi, script hide tab_engine_39, script hide tab_engine_40, script hide tab_engine_41, script hide os_now_filters, script hide tab_engine_42, script hide os_now_tube, script hide tab_engine_43, script hide tab_engine_44, script hide tab_engine_45, script hide tab_engine_46, script hide tab_engine_47, script hide tab_engine_48, script hide k35_circ, script hide tab_engine_49, script hide tab_engine_50, script hide tab_engine_51, script hide tab_engine_52, script hide tab_engine_53, script hide tab_engine_54, script hide tab_engine_55, script hide tab_engine_56, script hide tab_engine_57, script hide tab_engine_58, script hide tab_engine_59, script hide tab_engine_60, script hide sh_mode, script hide sh_bal, script hide sh_corr, script hide tab_engine_61, script hide sh_harm, script hide tab_engine_62, script hide tab_engine_63, script hide sh_limit, script hide sh_clock, script hide tab_engine_64, script hide tab_engine_65, script hide tab_engine_66, script hide tab_engine_67, script hide tab_env_68, script hide tab_env_69, script hide tab_env_70, script hide tab_env_71, script hide ef_on, script hide ef_mode, script hide ef_range, script hide ef_sweep, script hide ef_peak, script hide ef_gain, script hide ef_att, script hide ef_rel, script hide ef_mix, script hide ef_out, script hide ef_to_l, script hide ef_to_h, script hide ef_to_b, script hide tab_env_72, script show tab_routing_21, script show tab_routing_22, script show tab_routing_23, script show tab_routing_24, script show flt_route, script show route_flow, script show tab_routing_25, script show par_l, script show par_h, script show par_b, script show tab_routing_29, script show route_diagram",
-     "numinlets": 2,
+     "presentation": 1,
+     "presentation_rect": [
+      706,
+      110,
+      64,
+      18
+     ],
+     "filename": "df_button.js",
+     "jsarguments": [
+      "ENV_FILTER",
+      4,
+      "select"
+     ],
+     "numinlets": 1,
      "numoutlets": 1,
      "outlettype": [
       ""
-     ]
+     ],
+     "parameter_enable": 0,
+     "border": 0,
+     "varname": "secbtn_4",
+     "annotation_name": "Section",
+     "annotation": "Shows ENV FILTER to the right of the filters (one section at a time).",
+     "hint": "Section: Shows ENV FILTER to the right of the filters (one section at a time)."
     }
    },
    {
@@ -23019,6 +23018,302 @@
      "id": "obj-627",
      "maxclass": "newobj",
      "patching_rect": [
+      1600,
+      1440,
+      40,
+      22
+     ],
+     "text": "int",
+     "numinlets": 2,
+     "numoutlets": 1,
+     "outlettype": [
+      "int"
+     ]
+    }
+   },
+   {
+    "box": {
+     "id": "obj-628",
+     "maxclass": "newobj",
+     "patching_rect": [
+      1600,
+      1470,
+      40,
+      22
+     ],
+     "text": "t i i",
+     "numinlets": 1,
+     "numoutlets": 2,
+     "outlettype": [
+      "int",
+      "int"
+     ]
+    }
+   },
+   {
+    "box": {
+     "id": "obj-629",
+     "maxclass": "jsui",
+     "patching_rect": [
+      8160,
+      1600,
+      70,
+      16
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      782,
+      93,
+      70,
+      16
+     ],
+     "filename": "df_button.js",
+     "jsarguments": [
+      "TUBE",
+      0,
+      "select"
+     ],
+     "numinlets": 1,
+     "numoutlets": 1,
+     "outlettype": [
+      ""
+     ],
+     "parameter_enable": 0,
+     "border": 0,
+     "varname": "pgbtn_0",
+     "hidden": 1,
+     "annotation_name": "Edit Page",
+     "annotation": "Shows the TUBE controls below the chain.",
+     "hint": "Edit Page: Shows the TUBE controls below the chain."
+    }
+   },
+   {
+    "box": {
+     "id": "obj-630",
+     "maxclass": "jsui",
+     "patching_rect": [
+      8200,
+      1600,
+      70,
+      16
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      782,
+      110,
+      70,
+      16
+     ],
+     "filename": "df_button.js",
+     "jsarguments": [
+      "OPTO",
+      1,
+      "select"
+     ],
+     "numinlets": 1,
+     "numoutlets": 1,
+     "outlettype": [
+      ""
+     ],
+     "parameter_enable": 0,
+     "border": 0,
+     "varname": "pgbtn_1",
+     "hidden": 1,
+     "annotation_name": "Edit Page",
+     "annotation": "Shows the OPTO controls below the chain.",
+     "hint": "Edit Page: Shows the OPTO controls below the chain."
+    }
+   },
+   {
+    "box": {
+     "id": "obj-631",
+     "maxclass": "jsui",
+     "patching_rect": [
+      8240,
+      1600,
+      70,
+      16
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      782,
+      127,
+      70,
+      16
+     ],
+     "filename": "df_button.js",
+     "jsarguments": [
+      "VCA",
+      2,
+      "select"
+     ],
+     "numinlets": 1,
+     "numoutlets": 1,
+     "outlettype": [
+      ""
+     ],
+     "parameter_enable": 0,
+     "border": 0,
+     "varname": "pgbtn_2",
+     "hidden": 1,
+     "annotation_name": "Edit Page",
+     "annotation": "Shows the VCA controls below the chain.",
+     "hint": "Edit Page: Shows the VCA controls below the chain."
+    }
+   },
+   {
+    "box": {
+     "id": "obj-632",
+     "maxclass": "jsui",
+     "patching_rect": [
+      8280,
+      1600,
+      70,
+      16
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      782,
+      144,
+      70,
+      16
+     ],
+     "filename": "df_button.js",
+     "jsarguments": [
+      "GATE",
+      3,
+      "select"
+     ],
+     "numinlets": 1,
+     "numoutlets": 1,
+     "outlettype": [
+      ""
+     ],
+     "parameter_enable": 0,
+     "border": 0,
+     "varname": "pgbtn_3",
+     "hidden": 1,
+     "annotation_name": "Edit Page",
+     "annotation": "Shows the GATE controls below the chain.",
+     "hint": "Edit Page: Shows the GATE controls below the chain."
+    }
+   },
+   {
+    "box": {
+     "id": "obj-633",
+     "maxclass": "newobj",
+     "patching_rect": [
+      1500,
+      1530,
+      40,
+      22
+     ],
+     "text": "t b b",
+     "numinlets": 1,
+     "numoutlets": 2,
+     "outlettype": [
+      "bang",
+      "bang"
+     ]
+    }
+   },
+   {
+    "box": {
+     "id": "obj-634",
+     "maxclass": "message",
+     "patching_rect": [
+      1500,
+      1560,
+      200,
+      22
+     ],
+     "text": "script hide tab_chain_7, script hide tab_chain_8, script hide tab_chain_9, script hide tab_chain_10, script hide c_order, script hide preset_0, script hide preset_4, script hide preset_3, script hide tab_chain_11, script hide key_listen, script hide key_routing, script hide tab_chain_12, script hide tab_chain_13, script hide tab_chain_14, script hide tab_chain_15, script hide tab_chain_16, script hide blk_T_bg, script hide blk_T_name, script hide t_on, script hide blk_T_l0, script hide blk_T_m0, script hide blk_T_l1, script hide blk_T_m1, script hide blk_T_grip, script hide blk_O_bg, script hide blk_O_name, script hide o_on, script hide blk_O_l0, script hide blk_O_m0, script hide blk_O_l1, script hide blk_O_m1, script hide blk_O_l2, script hide blk_O_gr, script hide blk_O_db, script hide blk_O_grip, script hide blk_V_bg, script hide blk_V_name, script hide v_on, script hide blk_V_l0, script hide blk_V_m0, script hide blk_V_l1, script hide blk_V_m1, script hide blk_V_l2, script hide blk_V_gr, script hide blk_V_db, script hide blk_V_grip, script hide tab_chain_17, script hide g_on, script hide gate_meter, script hide tab_chain_18, script hide key_meter, script hide tab_chain_19, script hide tab_chain_20, script hide edit_page, script hide t_in, script hide t_drive, script hide t_bias, script hide t_tone, script hide t_mix, script hide t_out, script hide t_auto, script hide pg0_7, script hide o_in, script hide o_pr, script hide o_emph, script hide o_hpf, script hide o_link, script hide o_mix, script hide o_out, script hide o_mode, script hide pg1_8, script hide o_src, script hide pg1_10, script hide v_in, script hide v_thr, script hide v_rel, script hide v_hpf, script hide v_link, script hide v_mix, script hide v_out, script hide v_ratio, script hide v_att, script hide v_knee, script hide v_thrust, script hide v_type, script hide v_auto, script hide v_src, script hide g_thr, script hide g_att, script hide g_hold, script hide g_rel, script hide g_range, script hide g_hpf, script hide g_lpf, script hide pg3_7, script hide g_src, script hide pg3_9, script hide tab_chain_28, script hide tab_chain_30, script hide blk_T_hdr, script hide blk_T_cap, script hide blk_O_hdr, script hide blk_O_cap, script hide blk_V_hdr, script hide blk_V_cap, script hide blk_G_bg, script hide blk_G_hdr, script hide tab_chain_31, script hide tab_chain_32, script hide presetbtn_0, script hide presetbtn_4, script hide presetbtn_3, script hide v_det, script hide pg2_hw0, script hide pg2_hw1, script hide pg2_hw2, script hide pg2_hw3, script hide pg2_hw4, script hide pg2_hw5, script hide pg2_hw6, script hide pg2_hw7, script hide pg2_hw8, script hide pg2_hw9, script hide pg2_hw10, script hide pg2_hw11, script hide pg2_hw12, script hide pg2_hw13, script hide pg2_hw14, script hide pg2_hw15, script hide pg2_hw16, script hide pg2_hw17, script hide pg2_hw18, script hide pg2_hw19, script hide pg2_hw20, script hide pgbtn_0, script hide pgbtn_1, script hide pgbtn_2, script hide pgbtn_3, script hide tab_routing_21, script hide tab_routing_22, script hide tab_routing_23, script hide tab_routing_24, script hide flt_route, script hide route_flow, script hide tab_routing_25, script hide par_l, script hide par_h, script hide par_b, script hide tab_routing_26, script hide tab_routing_29, script hide route_diagram, script hide tab_engine_33, script hide tab_engine_34, script hide tab_engine_35, script hide tab_engine_36, script hide tab_engine_37, script hide eng_mode, script hide tab_engine_38, script hide ovs_hi, script hide tab_engine_39, script hide tab_engine_40, script hide tab_engine_41, script hide os_now_filters, script hide tab_engine_42, script hide os_now_tube, script hide tab_engine_43, script hide tab_engine_44, script hide tab_engine_45, script hide tab_engine_46, script hide tab_engine_47, script hide tab_engine_48, script hide k35_circ, script hide tab_engine_49, script hide tab_engine_50, script hide tab_engine_51, script hide tab_engine_52, script hide tab_engine_53, script hide tab_engine_54, script hide tab_engine_55, script hide tab_engine_56, script hide tab_engine_57, script hide tab_engine_58, script hide tab_engine_59, script hide tab_engine_60, script hide sh_mode, script hide sh_bal, script hide sh_corr, script hide tab_engine_61, script hide sh_harm, script hide tab_engine_62, script hide tab_engine_63, script hide sh_limit, script hide sh_clock, script hide tab_engine_64, script hide tab_engine_65, script hide tab_engine_66, script hide tab_engine_67, script hide tab_env_68, script hide tab_env_69, script hide tab_env_70, script hide tab_env_71, script hide ef_on, script hide ef_mode, script hide ef_range, script hide ef_sweep, script hide ef_peak, script hide ef_gain, script hide ef_att, script hide ef_rel, script hide ef_mix, script hide ef_out, script hide ef_to_l, script hide ef_to_h, script hide ef_to_b, script hide tab_env_72, script show tab_bandpass_0, script show tab_bandpass_1, script show tab_bandpass_2, script show tab_bandpass_3, script show b_on, script show b_model, script show b_arch, script show b_freq, script show tab_bandpass_4, script show b_bw, script show b_q, script show b_res, script show b_drive, script show b_comp, script show b_mix, script show tab_bandpass_5, script show b_pos, script show tab_bandpass_6, script show tab_bandpass_27, script show bpf_arch_glyph",
+     "numinlets": 2,
+     "numoutlets": 1,
+     "outlettype": [
+      ""
+     ]
+    }
+   },
+   {
+    "box": {
+     "id": "obj-635",
+     "maxclass": "newobj",
+     "patching_rect": [
+      1540,
+      1530,
+      40,
+      22
+     ],
+     "text": "t b b",
+     "numinlets": 1,
+     "numoutlets": 2,
+     "outlettype": [
+      "bang",
+      "bang"
+     ]
+    }
+   },
+   {
+    "box": {
+     "id": "obj-636",
+     "maxclass": "message",
+     "patching_rect": [
+      1540,
+      1560,
+      200,
+      22
+     ],
+     "text": "script hide tab_bandpass_0, script hide tab_bandpass_1, script hide tab_bandpass_2, script hide tab_bandpass_3, script hide b_on, script hide b_model, script hide b_arch, script hide b_freq, script hide tab_bandpass_4, script hide b_bw, script hide b_q, script hide b_res, script hide b_drive, script hide b_comp, script hide b_mix, script hide tab_bandpass_5, script hide b_pos, script hide tab_bandpass_6, script hide tab_bandpass_27, script hide bpf_arch_glyph, script hide tab_routing_21, script hide tab_routing_22, script hide tab_routing_23, script hide tab_routing_24, script hide flt_route, script hide route_flow, script hide tab_routing_25, script hide par_l, script hide par_h, script hide par_b, script hide tab_routing_26, script hide tab_routing_29, script hide route_diagram, script hide tab_engine_33, script hide tab_engine_34, script hide tab_engine_35, script hide tab_engine_36, script hide tab_engine_37, script hide eng_mode, script hide tab_engine_38, script hide ovs_hi, script hide tab_engine_39, script hide tab_engine_40, script hide tab_engine_41, script hide os_now_filters, script hide tab_engine_42, script hide os_now_tube, script hide tab_engine_43, script hide tab_engine_44, script hide tab_engine_45, script hide tab_engine_46, script hide tab_engine_47, script hide tab_engine_48, script hide k35_circ, script hide tab_engine_49, script hide tab_engine_50, script hide tab_engine_51, script hide tab_engine_52, script hide tab_engine_53, script hide tab_engine_54, script hide tab_engine_55, script hide tab_engine_56, script hide tab_engine_57, script hide tab_engine_58, script hide tab_engine_59, script hide tab_engine_60, script hide sh_mode, script hide sh_bal, script hide sh_corr, script hide tab_engine_61, script hide sh_harm, script hide tab_engine_62, script hide tab_engine_63, script hide sh_limit, script hide sh_clock, script hide tab_engine_64, script hide tab_engine_65, script hide tab_engine_66, script hide tab_engine_67, script hide tab_env_68, script hide tab_env_69, script hide tab_env_70, script hide tab_env_71, script hide ef_on, script hide ef_mode, script hide ef_range, script hide ef_sweep, script hide ef_peak, script hide ef_gain, script hide ef_att, script hide ef_rel, script hide ef_mix, script hide ef_out, script hide ef_to_l, script hide ef_to_h, script hide ef_to_b, script hide tab_env_72, script show tab_chain_7, script show tab_chain_8, script show tab_chain_9, script show tab_chain_10, script show c_order, script show tab_chain_11, script show key_listen, script show key_routing, script show tab_chain_12, script show tab_chain_13, script show tab_chain_14, script show tab_chain_15, script show tab_chain_16, script show blk_T_bg, script show blk_T_name, script show t_on, script show blk_T_l0, script show blk_T_m0, script show blk_T_l1, script show blk_T_m1, script show blk_T_grip, script show blk_O_bg, script show blk_O_name, script show o_on, script show blk_O_l0, script show blk_O_m0, script show blk_O_l1, script show blk_O_m1, script show blk_O_l2, script show blk_O_gr, script show blk_O_db, script show blk_O_grip, script show blk_V_bg, script show blk_V_name, script show v_on, script show blk_V_l0, script show blk_V_m0, script show blk_V_l1, script show blk_V_m1, script show blk_V_l2, script show blk_V_gr, script show blk_V_db, script show blk_V_grip, script show tab_chain_17, script show g_on, script show gate_meter, script show tab_chain_18, script show key_meter, script show tab_chain_19, script show tab_chain_20, script show tab_chain_28, script show tab_chain_30, script show blk_T_hdr, script show blk_T_cap, script show blk_O_hdr, script show blk_O_cap, script show blk_V_hdr, script show blk_V_cap, script show blk_G_bg, script show blk_G_hdr, script show tab_chain_31, script show tab_chain_32, script show presetbtn_0, script show presetbtn_4, script show presetbtn_3, script show pgbtn_0, script show pgbtn_1, script show pgbtn_2, script show pgbtn_3",
+     "numinlets": 2,
+     "numoutlets": 1,
+     "outlettype": [
+      ""
+     ]
+    }
+   },
+   {
+    "box": {
+     "id": "obj-637",
+     "maxclass": "newobj",
+     "patching_rect": [
+      1580,
+      1530,
+      40,
+      22
+     ],
+     "text": "t b b",
+     "numinlets": 1,
+     "numoutlets": 2,
+     "outlettype": [
+      "bang",
+      "bang"
+     ]
+    }
+   },
+   {
+    "box": {
+     "id": "obj-638",
+     "maxclass": "message",
+     "patching_rect": [
+      1580,
+      1560,
+      200,
+      22
+     ],
+     "text": "script hide tab_bandpass_0, script hide tab_bandpass_1, script hide tab_bandpass_2, script hide tab_bandpass_3, script hide b_on, script hide b_model, script hide b_arch, script hide b_freq, script hide tab_bandpass_4, script hide b_bw, script hide b_q, script hide b_res, script hide b_drive, script hide b_comp, script hide b_mix, script hide tab_bandpass_5, script hide b_pos, script hide tab_bandpass_6, script hide tab_bandpass_27, script hide bpf_arch_glyph, script hide tab_chain_7, script hide tab_chain_8, script hide tab_chain_9, script hide tab_chain_10, script hide c_order, script hide preset_0, script hide preset_4, script hide preset_3, script hide tab_chain_11, script hide key_listen, script hide key_routing, script hide tab_chain_12, script hide tab_chain_13, script hide tab_chain_14, script hide tab_chain_15, script hide tab_chain_16, script hide blk_T_bg, script hide blk_T_name, script hide t_on, script hide blk_T_l0, script hide blk_T_m0, script hide blk_T_l1, script hide blk_T_m1, script hide blk_T_grip, script hide blk_O_bg, script hide blk_O_name, script hide o_on, script hide blk_O_l0, script hide blk_O_m0, script hide blk_O_l1, script hide blk_O_m1, script hide blk_O_l2, script hide blk_O_gr, script hide blk_O_db, script hide blk_O_grip, script hide blk_V_bg, script hide blk_V_name, script hide v_on, script hide blk_V_l0, script hide blk_V_m0, script hide blk_V_l1, script hide blk_V_m1, script hide blk_V_l2, script hide blk_V_gr, script hide blk_V_db, script hide blk_V_grip, script hide tab_chain_17, script hide g_on, script hide gate_meter, script hide tab_chain_18, script hide key_meter, script hide tab_chain_19, script hide tab_chain_20, script hide edit_page, script hide t_in, script hide t_drive, script hide t_bias, script hide t_tone, script hide t_mix, script hide t_out, script hide t_auto, script hide pg0_7, script hide o_in, script hide o_pr, script hide o_emph, script hide o_hpf, script hide o_link, script hide o_mix, script hide o_out, script hide o_mode, script hide pg1_8, script hide o_src, script hide pg1_10, script hide v_in, script hide v_thr, script hide v_rel, script hide v_hpf, script hide v_link, script hide v_mix, script hide v_out, script hide v_ratio, script hide v_att, script hide v_knee, script hide v_thrust, script hide v_type, script hide v_auto, script hide v_src, script hide g_thr, script hide g_att, script hide g_hold, script hide g_rel, script hide g_range, script hide g_hpf, script hide g_lpf, script hide pg3_7, script hide g_src, script hide pg3_9, script hide tab_chain_28, script hide tab_chain_30, script hide blk_T_hdr, script hide blk_T_cap, script hide blk_O_hdr, script hide blk_O_cap, script hide blk_V_hdr, script hide blk_V_cap, script hide blk_G_bg, script hide blk_G_hdr, script hide tab_chain_31, script hide tab_chain_32, script hide presetbtn_0, script hide presetbtn_4, script hide presetbtn_3, script hide v_det, script hide pg2_hw0, script hide pg2_hw1, script hide pg2_hw2, script hide pg2_hw3, script hide pg2_hw4, script hide pg2_hw5, script hide pg2_hw6, script hide pg2_hw7, script hide pg2_hw8, script hide pg2_hw9, script hide pg2_hw10, script hide pg2_hw11, script hide pg2_hw12, script hide pg2_hw13, script hide pg2_hw14, script hide pg2_hw15, script hide pg2_hw16, script hide pg2_hw17, script hide pg2_hw18, script hide pg2_hw19, script hide pg2_hw20, script hide pgbtn_0, script hide pgbtn_1, script hide pgbtn_2, script hide pgbtn_3, script hide tab_engine_33, script hide tab_engine_34, script hide tab_engine_35, script hide tab_engine_36, script hide tab_engine_37, script hide eng_mode, script hide tab_engine_38, script hide ovs_hi, script hide tab_engine_39, script hide tab_engine_40, script hide tab_engine_41, script hide os_now_filters, script hide tab_engine_42, script hide os_now_tube, script hide tab_engine_43, script hide tab_engine_44, script hide tab_engine_45, script hide tab_engine_46, script hide tab_engine_47, script hide tab_engine_48, script hide k35_circ, script hide tab_engine_49, script hide tab_engine_50, script hide tab_engine_51, script hide tab_engine_52, script hide tab_engine_53, script hide tab_engine_54, script hide tab_engine_55, script hide tab_engine_56, script hide tab_engine_57, script hide tab_engine_58, script hide tab_engine_59, script hide tab_engine_60, script hide sh_mode, script hide sh_bal, script hide sh_corr, script hide tab_engine_61, script hide sh_harm, script hide tab_engine_62, script hide tab_engine_63, script hide sh_limit, script hide sh_clock, script hide tab_engine_64, script hide tab_engine_65, script hide tab_engine_66, script hide tab_engine_67, script hide tab_env_68, script hide tab_env_69, script hide tab_env_70, script hide tab_env_71, script hide ef_on, script hide ef_mode, script hide ef_range, script hide ef_sweep, script hide ef_peak, script hide ef_gain, script hide ef_att, script hide ef_rel, script hide ef_mix, script hide ef_out, script hide ef_to_l, script hide ef_to_h, script hide ef_to_b, script hide tab_env_72, script show tab_routing_21, script show tab_routing_22, script show tab_routing_23, script show tab_routing_24, script show flt_route, script show route_flow, script show tab_routing_25, script show par_l, script show par_h, script show par_b, script show tab_routing_29, script show route_diagram",
+     "numinlets": 2,
+     "numoutlets": 1,
+     "outlettype": [
+      ""
+     ]
+    }
+   },
+   {
+    "box": {
+     "id": "obj-639",
+     "maxclass": "newobj",
+     "patching_rect": [
       1620,
       1530,
       40,
@@ -23035,7 +23330,7 @@
    },
    {
     "box": {
-     "id": "obj-628",
+     "id": "obj-640",
      "maxclass": "message",
      "patching_rect": [
       1620,
@@ -23043,7 +23338,7 @@
       200,
       22
      ],
-     "text": "script hide tab_bandpass_0, script hide tab_bandpass_1, script hide tab_bandpass_2, script hide tab_bandpass_3, script hide b_on, script hide b_model, script hide b_arch, script hide b_freq, script hide tab_bandpass_4, script hide b_bw, script hide b_q, script hide b_res, script hide b_drive, script hide b_comp, script hide b_mix, script hide tab_bandpass_5, script hide b_pos, script hide tab_bandpass_6, script hide tab_bandpass_27, script hide bpf_arch_glyph, script hide tab_chain_7, script hide tab_chain_8, script hide tab_chain_9, script hide tab_chain_10, script hide c_order, script hide preset_0, script hide preset_4, script hide preset_3, script hide tab_chain_11, script hide key_listen, script hide key_routing, script hide tab_chain_12, script hide tab_chain_13, script hide tab_chain_14, script hide tab_chain_15, script hide tab_chain_16, script hide blk_T_bg, script hide blk_T_name, script hide t_on, script hide blk_T_l0, script hide blk_T_m0, script hide blk_T_l1, script hide blk_T_m1, script hide blk_T_grip, script hide blk_O_bg, script hide blk_O_name, script hide o_on, script hide blk_O_l0, script hide blk_O_m0, script hide blk_O_l1, script hide blk_O_m1, script hide blk_O_l2, script hide blk_O_gr, script hide blk_O_db, script hide blk_O_grip, script hide blk_V_bg, script hide blk_V_name, script hide v_on, script hide blk_V_l0, script hide blk_V_m0, script hide blk_V_l1, script hide blk_V_m1, script hide blk_V_l2, script hide blk_V_gr, script hide blk_V_db, script hide blk_V_grip, script hide tab_chain_17, script hide g_on, script hide gate_meter, script hide tab_chain_18, script hide key_meter, script hide tab_chain_19, script hide tab_chain_20, script hide edit_page, script hide t_in, script hide t_drive, script hide t_bias, script hide t_tone, script hide t_mix, script hide t_out, script hide t_auto, script hide pg0_7, script hide o_in, script hide o_pr, script hide o_emph, script hide o_hpf, script hide o_link, script hide o_mix, script hide o_out, script hide o_mode, script hide pg1_8, script hide o_src, script hide pg1_10, script hide v_in, script hide v_thr, script hide v_rel, script hide v_hpf, script hide v_link, script hide v_mix, script hide v_out, script hide v_ratio, script hide v_att, script hide v_knee, script hide v_thrust, script hide v_type, script hide v_auto, script hide v_src, script hide g_thr, script hide g_att, script hide g_hold, script hide g_rel, script hide g_range, script hide g_hpf, script hide g_lpf, script hide pg3_7, script hide g_src, script hide pg3_9, script hide tab_chain_28, script hide tab_chain_30, script hide blk_T_hdr, script hide blk_T_cap, script hide blk_O_hdr, script hide blk_O_cap, script hide blk_V_hdr, script hide blk_V_cap, script hide blk_G_bg, script hide blk_G_hdr, script hide tab_chain_31, script hide tab_chain_32, script hide presetbtn_0, script hide presetbtn_4, script hide presetbtn_3, script hide v_det, script hide pg2_hw0, script hide pg2_hw1, script hide pg2_hw2, script hide pg2_hw3, script hide pg2_hw4, script hide pg2_hw5, script hide pg2_hw6, script hide pg2_hw7, script hide pg2_hw8, script hide pg2_hw9, script hide pg2_hw10, script hide pg2_hw11, script hide pg2_hw12, script hide pg2_hw13, script hide pg2_hw14, script hide pg2_hw15, script hide pg2_hw16, script hide pg2_hw17, script hide pg2_hw18, script hide pg2_hw19, script hide pg2_hw20, script hide tab_routing_21, script hide tab_routing_22, script hide tab_routing_23, script hide tab_routing_24, script hide flt_route, script hide route_flow, script hide tab_routing_25, script hide par_l, script hide par_h, script hide par_b, script hide tab_routing_26, script hide tab_routing_29, script hide route_diagram, script hide tab_env_68, script hide tab_env_69, script hide tab_env_70, script hide tab_env_71, script hide ef_on, script hide ef_mode, script hide ef_range, script hide ef_sweep, script hide ef_peak, script hide ef_gain, script hide ef_att, script hide ef_rel, script hide ef_mix, script hide ef_out, script hide ef_to_l, script hide ef_to_h, script hide ef_to_b, script hide tab_env_72, script show tab_engine_33, script show tab_engine_34, script show tab_engine_35, script show tab_engine_36, script show tab_engine_37, script show eng_mode, script show tab_engine_38, script show ovs_hi, script show tab_engine_39, script show tab_engine_40, script show tab_engine_41, script show os_now_filters, script show tab_engine_42, script show os_now_tube, script show tab_engine_43, script show tab_engine_44, script show tab_engine_45, script show tab_engine_46, script show tab_engine_47, script show tab_engine_48, script show k35_circ, script show tab_engine_49, script show tab_engine_50, script show tab_engine_51, script show tab_engine_52, script show tab_engine_53, script show tab_engine_54, script show tab_engine_55, script show tab_engine_56, script show tab_engine_57, script show tab_engine_58, script show tab_engine_59, script show tab_engine_60, script show sh_mode, script show sh_bal, script show sh_corr, script show tab_engine_61, script show sh_harm, script show tab_engine_62, script show tab_engine_63, script show sh_limit, script show sh_clock, script show tab_engine_64, script show tab_engine_65, script show tab_engine_66, script show tab_engine_67",
+     "text": "script hide tab_bandpass_0, script hide tab_bandpass_1, script hide tab_bandpass_2, script hide tab_bandpass_3, script hide b_on, script hide b_model, script hide b_arch, script hide b_freq, script hide tab_bandpass_4, script hide b_bw, script hide b_q, script hide b_res, script hide b_drive, script hide b_comp, script hide b_mix, script hide tab_bandpass_5, script hide b_pos, script hide tab_bandpass_6, script hide tab_bandpass_27, script hide bpf_arch_glyph, script hide tab_chain_7, script hide tab_chain_8, script hide tab_chain_9, script hide tab_chain_10, script hide c_order, script hide preset_0, script hide preset_4, script hide preset_3, script hide tab_chain_11, script hide key_listen, script hide key_routing, script hide tab_chain_12, script hide tab_chain_13, script hide tab_chain_14, script hide tab_chain_15, script hide tab_chain_16, script hide blk_T_bg, script hide blk_T_name, script hide t_on, script hide blk_T_l0, script hide blk_T_m0, script hide blk_T_l1, script hide blk_T_m1, script hide blk_T_grip, script hide blk_O_bg, script hide blk_O_name, script hide o_on, script hide blk_O_l0, script hide blk_O_m0, script hide blk_O_l1, script hide blk_O_m1, script hide blk_O_l2, script hide blk_O_gr, script hide blk_O_db, script hide blk_O_grip, script hide blk_V_bg, script hide blk_V_name, script hide v_on, script hide blk_V_l0, script hide blk_V_m0, script hide blk_V_l1, script hide blk_V_m1, script hide blk_V_l2, script hide blk_V_gr, script hide blk_V_db, script hide blk_V_grip, script hide tab_chain_17, script hide g_on, script hide gate_meter, script hide tab_chain_18, script hide key_meter, script hide tab_chain_19, script hide tab_chain_20, script hide edit_page, script hide t_in, script hide t_drive, script hide t_bias, script hide t_tone, script hide t_mix, script hide t_out, script hide t_auto, script hide pg0_7, script hide o_in, script hide o_pr, script hide o_emph, script hide o_hpf, script hide o_link, script hide o_mix, script hide o_out, script hide o_mode, script hide pg1_8, script hide o_src, script hide pg1_10, script hide v_in, script hide v_thr, script hide v_rel, script hide v_hpf, script hide v_link, script hide v_mix, script hide v_out, script hide v_ratio, script hide v_att, script hide v_knee, script hide v_thrust, script hide v_type, script hide v_auto, script hide v_src, script hide g_thr, script hide g_att, script hide g_hold, script hide g_rel, script hide g_range, script hide g_hpf, script hide g_lpf, script hide pg3_7, script hide g_src, script hide pg3_9, script hide tab_chain_28, script hide tab_chain_30, script hide blk_T_hdr, script hide blk_T_cap, script hide blk_O_hdr, script hide blk_O_cap, script hide blk_V_hdr, script hide blk_V_cap, script hide blk_G_bg, script hide blk_G_hdr, script hide tab_chain_31, script hide tab_chain_32, script hide presetbtn_0, script hide presetbtn_4, script hide presetbtn_3, script hide v_det, script hide pg2_hw0, script hide pg2_hw1, script hide pg2_hw2, script hide pg2_hw3, script hide pg2_hw4, script hide pg2_hw5, script hide pg2_hw6, script hide pg2_hw7, script hide pg2_hw8, script hide pg2_hw9, script hide pg2_hw10, script hide pg2_hw11, script hide pg2_hw12, script hide pg2_hw13, script hide pg2_hw14, script hide pg2_hw15, script hide pg2_hw16, script hide pg2_hw17, script hide pg2_hw18, script hide pg2_hw19, script hide pg2_hw20, script hide pgbtn_0, script hide pgbtn_1, script hide pgbtn_2, script hide pgbtn_3, script hide tab_routing_21, script hide tab_routing_22, script hide tab_routing_23, script hide tab_routing_24, script hide flt_route, script hide route_flow, script hide tab_routing_25, script hide par_l, script hide par_h, script hide par_b, script hide tab_routing_26, script hide tab_routing_29, script hide route_diagram, script hide tab_env_68, script hide tab_env_69, script hide tab_env_70, script hide tab_env_71, script hide ef_on, script hide ef_mode, script hide ef_range, script hide ef_sweep, script hide ef_peak, script hide ef_gain, script hide ef_att, script hide ef_rel, script hide ef_mix, script hide ef_out, script hide ef_to_l, script hide ef_to_h, script hide ef_to_b, script hide tab_env_72, script show tab_engine_33, script show tab_engine_34, script show tab_engine_35, script show tab_engine_36, script show tab_engine_37, script show eng_mode, script show tab_engine_38, script show ovs_hi, script show tab_engine_39, script show tab_engine_40, script show tab_engine_41, script show os_now_filters, script show tab_engine_42, script show os_now_tube, script show tab_engine_43, script show tab_engine_44, script show tab_engine_45, script show tab_engine_46, script show tab_engine_47, script show tab_engine_48, script show k35_circ, script show tab_engine_49, script show tab_engine_50, script show tab_engine_51, script show tab_engine_52, script show tab_engine_53, script show tab_engine_54, script show tab_engine_55, script show tab_engine_56, script show tab_engine_57, script show tab_engine_58, script show tab_engine_59, script show tab_engine_60, script show sh_mode, script show sh_bal, script show sh_corr, script show tab_engine_61, script show sh_harm, script show tab_engine_62, script show tab_engine_63, script show sh_limit, script show sh_clock, script show tab_engine_64, script show tab_engine_65, script show tab_engine_66, script show tab_engine_67",
      "numinlets": 2,
      "numoutlets": 1,
      "outlettype": [
@@ -23053,7 +23348,7 @@
    },
    {
     "box": {
-     "id": "obj-629",
+     "id": "obj-641",
      "maxclass": "newobj",
      "patching_rect": [
       1660,
@@ -23072,7 +23367,7 @@
    },
    {
     "box": {
-     "id": "obj-630",
+     "id": "obj-642",
      "maxclass": "message",
      "patching_rect": [
       1660,
@@ -23080,7 +23375,62 @@
       200,
       22
      ],
-     "text": "script hide tab_bandpass_0, script hide tab_bandpass_1, script hide tab_bandpass_2, script hide tab_bandpass_3, script hide b_on, script hide b_model, script hide b_arch, script hide b_freq, script hide tab_bandpass_4, script hide b_bw, script hide b_q, script hide b_res, script hide b_drive, script hide b_comp, script hide b_mix, script hide tab_bandpass_5, script hide b_pos, script hide tab_bandpass_6, script hide tab_bandpass_27, script hide bpf_arch_glyph, script hide tab_chain_7, script hide tab_chain_8, script hide tab_chain_9, script hide tab_chain_10, script hide c_order, script hide preset_0, script hide preset_4, script hide preset_3, script hide tab_chain_11, script hide key_listen, script hide key_routing, script hide tab_chain_12, script hide tab_chain_13, script hide tab_chain_14, script hide tab_chain_15, script hide tab_chain_16, script hide blk_T_bg, script hide blk_T_name, script hide t_on, script hide blk_T_l0, script hide blk_T_m0, script hide blk_T_l1, script hide blk_T_m1, script hide blk_T_grip, script hide blk_O_bg, script hide blk_O_name, script hide o_on, script hide blk_O_l0, script hide blk_O_m0, script hide blk_O_l1, script hide blk_O_m1, script hide blk_O_l2, script hide blk_O_gr, script hide blk_O_db, script hide blk_O_grip, script hide blk_V_bg, script hide blk_V_name, script hide v_on, script hide blk_V_l0, script hide blk_V_m0, script hide blk_V_l1, script hide blk_V_m1, script hide blk_V_l2, script hide blk_V_gr, script hide blk_V_db, script hide blk_V_grip, script hide tab_chain_17, script hide g_on, script hide gate_meter, script hide tab_chain_18, script hide key_meter, script hide tab_chain_19, script hide tab_chain_20, script hide edit_page, script hide t_in, script hide t_drive, script hide t_bias, script hide t_tone, script hide t_mix, script hide t_out, script hide t_auto, script hide pg0_7, script hide o_in, script hide o_pr, script hide o_emph, script hide o_hpf, script hide o_link, script hide o_mix, script hide o_out, script hide o_mode, script hide pg1_8, script hide o_src, script hide pg1_10, script hide v_in, script hide v_thr, script hide v_rel, script hide v_hpf, script hide v_link, script hide v_mix, script hide v_out, script hide v_ratio, script hide v_att, script hide v_knee, script hide v_thrust, script hide v_type, script hide v_auto, script hide v_src, script hide g_thr, script hide g_att, script hide g_hold, script hide g_rel, script hide g_range, script hide g_hpf, script hide g_lpf, script hide pg3_7, script hide g_src, script hide pg3_9, script hide tab_chain_28, script hide tab_chain_30, script hide blk_T_hdr, script hide blk_T_cap, script hide blk_O_hdr, script hide blk_O_cap, script hide blk_V_hdr, script hide blk_V_cap, script hide blk_G_bg, script hide blk_G_hdr, script hide tab_chain_31, script hide tab_chain_32, script hide presetbtn_0, script hide presetbtn_4, script hide presetbtn_3, script hide v_det, script hide pg2_hw0, script hide pg2_hw1, script hide pg2_hw2, script hide pg2_hw3, script hide pg2_hw4, script hide pg2_hw5, script hide pg2_hw6, script hide pg2_hw7, script hide pg2_hw8, script hide pg2_hw9, script hide pg2_hw10, script hide pg2_hw11, script hide pg2_hw12, script hide pg2_hw13, script hide pg2_hw14, script hide pg2_hw15, script hide pg2_hw16, script hide pg2_hw17, script hide pg2_hw18, script hide pg2_hw19, script hide pg2_hw20, script hide tab_routing_21, script hide tab_routing_22, script hide tab_routing_23, script hide tab_routing_24, script hide flt_route, script hide route_flow, script hide tab_routing_25, script hide par_l, script hide par_h, script hide par_b, script hide tab_routing_26, script hide tab_routing_29, script hide route_diagram, script hide tab_engine_33, script hide tab_engine_34, script hide tab_engine_35, script hide tab_engine_36, script hide tab_engine_37, script hide eng_mode, script hide tab_engine_38, script hide ovs_hi, script hide tab_engine_39, script hide tab_engine_40, script hide tab_engine_41, script hide os_now_filters, script hide tab_engine_42, script hide os_now_tube, script hide tab_engine_43, script hide tab_engine_44, script hide tab_engine_45, script hide tab_engine_46, script hide tab_engine_47, script hide tab_engine_48, script hide k35_circ, script hide tab_engine_49, script hide tab_engine_50, script hide tab_engine_51, script hide tab_engine_52, script hide tab_engine_53, script hide tab_engine_54, script hide tab_engine_55, script hide tab_engine_56, script hide tab_engine_57, script hide tab_engine_58, script hide tab_engine_59, script hide tab_engine_60, script hide sh_mode, script hide sh_bal, script hide sh_corr, script hide tab_engine_61, script hide sh_harm, script hide tab_engine_62, script hide tab_engine_63, script hide sh_limit, script hide sh_clock, script hide tab_engine_64, script hide tab_engine_65, script hide tab_engine_66, script hide tab_engine_67, script show tab_env_68, script show tab_env_69, script show tab_env_70, script show tab_env_71, script show ef_on, script show ef_mode, script show ef_range, script show ef_sweep, script show ef_peak, script show ef_gain, script show ef_att, script show ef_rel, script show ef_mix, script show ef_out, script show ef_to_l, script show ef_to_h, script show ef_to_b, script show tab_env_72",
+     "text": "script hide tab_bandpass_0, script hide tab_bandpass_1, script hide tab_bandpass_2, script hide tab_bandpass_3, script hide b_on, script hide b_model, script hide b_arch, script hide b_freq, script hide tab_bandpass_4, script hide b_bw, script hide b_q, script hide b_res, script hide b_drive, script hide b_comp, script hide b_mix, script hide tab_bandpass_5, script hide b_pos, script hide tab_bandpass_6, script hide tab_bandpass_27, script hide bpf_arch_glyph, script hide tab_chain_7, script hide tab_chain_8, script hide tab_chain_9, script hide tab_chain_10, script hide c_order, script hide preset_0, script hide preset_4, script hide preset_3, script hide tab_chain_11, script hide key_listen, script hide key_routing, script hide tab_chain_12, script hide tab_chain_13, script hide tab_chain_14, script hide tab_chain_15, script hide tab_chain_16, script hide blk_T_bg, script hide blk_T_name, script hide t_on, script hide blk_T_l0, script hide blk_T_m0, script hide blk_T_l1, script hide blk_T_m1, script hide blk_T_grip, script hide blk_O_bg, script hide blk_O_name, script hide o_on, script hide blk_O_l0, script hide blk_O_m0, script hide blk_O_l1, script hide blk_O_m1, script hide blk_O_l2, script hide blk_O_gr, script hide blk_O_db, script hide blk_O_grip, script hide blk_V_bg, script hide blk_V_name, script hide v_on, script hide blk_V_l0, script hide blk_V_m0, script hide blk_V_l1, script hide blk_V_m1, script hide blk_V_l2, script hide blk_V_gr, script hide blk_V_db, script hide blk_V_grip, script hide tab_chain_17, script hide g_on, script hide gate_meter, script hide tab_chain_18, script hide key_meter, script hide tab_chain_19, script hide tab_chain_20, script hide edit_page, script hide t_in, script hide t_drive, script hide t_bias, script hide t_tone, script hide t_mix, script hide t_out, script hide t_auto, script hide pg0_7, script hide o_in, script hide o_pr, script hide o_emph, script hide o_hpf, script hide o_link, script hide o_mix, script hide o_out, script hide o_mode, script hide pg1_8, script hide o_src, script hide pg1_10, script hide v_in, script hide v_thr, script hide v_rel, script hide v_hpf, script hide v_link, script hide v_mix, script hide v_out, script hide v_ratio, script hide v_att, script hide v_knee, script hide v_thrust, script hide v_type, script hide v_auto, script hide v_src, script hide g_thr, script hide g_att, script hide g_hold, script hide g_rel, script hide g_range, script hide g_hpf, script hide g_lpf, script hide pg3_7, script hide g_src, script hide pg3_9, script hide tab_chain_28, script hide tab_chain_30, script hide blk_T_hdr, script hide blk_T_cap, script hide blk_O_hdr, script hide blk_O_cap, script hide blk_V_hdr, script hide blk_V_cap, script hide blk_G_bg, script hide blk_G_hdr, script hide tab_chain_31, script hide tab_chain_32, script hide presetbtn_0, script hide presetbtn_4, script hide presetbtn_3, script hide v_det, script hide pg2_hw0, script hide pg2_hw1, script hide pg2_hw2, script hide pg2_hw3, script hide pg2_hw4, script hide pg2_hw5, script hide pg2_hw6, script hide pg2_hw7, script hide pg2_hw8, script hide pg2_hw9, script hide pg2_hw10, script hide pg2_hw11, script hide pg2_hw12, script hide pg2_hw13, script hide pg2_hw14, script hide pg2_hw15, script hide pg2_hw16, script hide pg2_hw17, script hide pg2_hw18, script hide pg2_hw19, script hide pg2_hw20, script hide pgbtn_0, script hide pgbtn_1, script hide pgbtn_2, script hide pgbtn_3, script hide tab_routing_21, script hide tab_routing_22, script hide tab_routing_23, script hide tab_routing_24, script hide flt_route, script hide route_flow, script hide tab_routing_25, script hide par_l, script hide par_h, script hide par_b, script hide tab_routing_26, script hide tab_routing_29, script hide route_diagram, script hide tab_engine_33, script hide tab_engine_34, script hide tab_engine_35, script hide tab_engine_36, script hide tab_engine_37, script hide eng_mode, script hide tab_engine_38, script hide ovs_hi, script hide tab_engine_39, script hide tab_engine_40, script hide tab_engine_41, script hide os_now_filters, script hide tab_engine_42, script hide os_now_tube, script hide tab_engine_43, script hide tab_engine_44, script hide tab_engine_45, script hide tab_engine_46, script hide tab_engine_47, script hide tab_engine_48, script hide k35_circ, script hide tab_engine_49, script hide tab_engine_50, script hide tab_engine_51, script hide tab_engine_52, script hide tab_engine_53, script hide tab_engine_54, script hide tab_engine_55, script hide tab_engine_56, script hide tab_engine_57, script hide tab_engine_58, script hide tab_engine_59, script hide tab_engine_60, script hide sh_mode, script hide sh_bal, script hide sh_corr, script hide tab_engine_61, script hide sh_harm, script hide tab_engine_62, script hide tab_engine_63, script hide sh_limit, script hide sh_clock, script hide tab_engine_64, script hide tab_engine_65, script hide tab_engine_66, script hide tab_engine_67, script show tab_env_68, script show tab_env_69, script show tab_env_70, script show tab_env_71, script show ef_on, script show ef_mode, script show ef_range, script show ef_sweep, script show ef_peak, script show ef_gain, script show ef_att, script show ef_rel, script show ef_mix, script show ef_out, script show ef_to_l, script show ef_to_h, script show ef_to_b, script show tab_env_72",
+     "numinlets": 2,
+     "numoutlets": 1,
+     "outlettype": [
+      ""
+     ]
+    }
+   },
+   {
+    "box": {
+     "id": "obj-643",
+     "maxclass": "newobj",
+     "patching_rect": [
+      1700,
+      1440,
+      60,
+      22
+     ],
+     "text": "deferlow",
+     "numinlets": 1,
+     "numoutlets": 1,
+     "outlettype": [
+      ""
+     ]
+    }
+   },
+   {
+    "box": {
+     "id": "obj-644",
+     "maxclass": "newobj",
+     "patching_rect": [
+      1700,
+      1470,
+      40,
+      22
+     ],
+     "text": "t b b",
+     "numinlets": 1,
+     "numoutlets": 2,
+     "outlettype": [
+      "bang",
+      "bang"
+     ]
+    }
+   },
+   {
+    "box": {
+     "id": "obj-645",
+     "maxclass": "message",
+     "patching_rect": [
+      1760,
+      1500,
+      30,
+      22
+     ],
+     "text": "0",
      "numinlets": 2,
      "numoutlets": 1,
      "outlettype": [
@@ -32957,11 +33307,287 @@
    {
     "patchline": {
      "source": [
+      "obj-622",
+      0
+     ],
+     "destination": [
+      "obj-619",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-620",
+      1
+     ],
+     "destination": [
+      "obj-622",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-623",
+      0
+     ],
+     "destination": [
+      "obj-619",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-620",
+      1
+     ],
+     "destination": [
+      "obj-623",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-624",
+      0
+     ],
+     "destination": [
+      "obj-619",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-620",
+      1
+     ],
+     "destination": [
+      "obj-624",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-625",
+      0
+     ],
+     "destination": [
+      "obj-619",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-620",
+      1
+     ],
+     "destination": [
+      "obj-625",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-626",
+      0
+     ],
+     "destination": [
+      "obj-619",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-620",
+      1
+     ],
+     "destination": [
+      "obj-626",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-627",
+      0
+     ],
+     "destination": [
+      "obj-628",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-628",
+      0
+     ],
+     "destination": [
+      "obj-318",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-629",
+      0
+     ],
+     "destination": [
+      "obj-627",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-628",
+      1
+     ],
+     "destination": [
+      "obj-629",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-630",
+      0
+     ],
+     "destination": [
+      "obj-627",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-628",
+      1
+     ],
+     "destination": [
+      "obj-630",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-631",
+      0
+     ],
+     "destination": [
+      "obj-627",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-628",
+      1
+     ],
+     "destination": [
+      "obj-631",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-632",
+      0
+     ],
+     "destination": [
+      "obj-627",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-628",
+      1
+     ],
+     "destination": [
+      "obj-632",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-621",
+      0
+     ],
+     "destination": [
+      "obj-633",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-633",
+      1
+     ],
+     "destination": [
+      "obj-634",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-634",
+      0
+     ],
+     "destination": [
+      "obj-142",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
       "obj-621",
       1
      ],
      "destination": [
-      "obj-622",
+      "obj-635",
       0
      ]
     }
@@ -32969,7 +33595,19 @@
    {
     "patchline": {
      "source": [
-      "obj-622",
+      "obj-635",
+      1
+     ],
+     "destination": [
+      "obj-636",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-636",
       0
      ],
      "destination": [
@@ -32981,11 +33619,11 @@
    {
     "patchline": {
      "source": [
-      "obj-620",
-      1
+      "obj-635",
+      0
      ],
      "destination": [
-      "obj-623",
+      "obj-627",
       0
      ]
     }
@@ -32993,47 +33631,11 @@
    {
     "patchline": {
      "source": [
-      "obj-623",
-      1
-     ],
-     "destination": [
-      "obj-624",
-      0
-     ]
-    }
-   },
-   {
-    "patchline": {
-     "source": [
-      "obj-624",
-      0
-     ],
-     "destination": [
-      "obj-142",
-      0
-     ]
-    }
-   },
-   {
-    "patchline": {
-     "source": [
-      "obj-623",
-      0
-     ],
-     "destination": [
-      "obj-236",
-      0
-     ]
-    }
-   },
-   {
-    "patchline": {
-     "source": [
-      "obj-620",
+      "obj-621",
       2
      ],
      "destination": [
-      "obj-625",
+      "obj-637",
       0
      ]
     }
@@ -33041,11 +33643,11 @@
    {
     "patchline": {
      "source": [
-      "obj-625",
+      "obj-637",
       1
      ],
      "destination": [
-      "obj-626",
+      "obj-638",
       0
      ]
     }
@@ -33053,7 +33655,7 @@
    {
     "patchline": {
      "source": [
-      "obj-626",
+      "obj-638",
       0
      ],
      "destination": [
@@ -33065,11 +33667,11 @@
    {
     "patchline": {
      "source": [
-      "obj-620",
+      "obj-621",
       3
      ],
      "destination": [
-      "obj-627",
+      "obj-639",
       0
      ]
     }
@@ -33077,11 +33679,11 @@
    {
     "patchline": {
      "source": [
-      "obj-627",
+      "obj-639",
       1
      ],
      "destination": [
-      "obj-628",
+      "obj-640",
       0
      ]
     }
@@ -33089,7 +33691,7 @@
    {
     "patchline": {
      "source": [
-      "obj-628",
+      "obj-640",
       0
      ],
      "destination": [
@@ -33101,11 +33703,11 @@
    {
     "patchline": {
      "source": [
-      "obj-620",
+      "obj-621",
       4
      ],
      "destination": [
-      "obj-629",
+      "obj-641",
       0
      ]
     }
@@ -33113,11 +33715,11 @@
    {
     "patchline": {
      "source": [
-      "obj-629",
+      "obj-641",
       1
      ],
      "destination": [
-      "obj-630",
+      "obj-642",
       0
      ]
     }
@@ -33125,11 +33727,107 @@
    {
     "patchline": {
      "source": [
-      "obj-630",
+      "obj-642",
       0
      ],
      "destination": [
       "obj-142",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-4",
+      0
+     ],
+     "destination": [
+      "obj-643",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-643",
+      0
+     ],
+     "destination": [
+      "obj-644",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-644",
+      1
+     ],
+     "destination": [
+      "obj-645",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-645",
+      0
+     ],
+     "destination": [
+      "obj-629",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-645",
+      0
+     ],
+     "destination": [
+      "obj-630",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-645",
+      0
+     ],
+     "destination": [
+      "obj-631",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-645",
+      0
+     ],
+     "destination": [
+      "obj-632",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-644",
+      0
+     ],
+     "destination": [
+      "obj-619",
       0
      ]
     }

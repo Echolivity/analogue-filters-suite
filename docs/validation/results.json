@@ -3105,39 +3105,39 @@
   {
    "name": "CPU benchmark (transpiled C, gcc -O2, this machine)",
    "passed": true,
-   "detail": "Both stages off (pass-through): 5.65%; Default device (Ladder LPF 24 dB + K35 HPF), 1x: 8.1%; Diode LPF 48 dB + Sherman HPF 48 dB, 1x: 9.49%; Default device, 2x oversampling: 10.26%; Worst case: Diode+Sherman 48 dB, 2x, both mid-crossfade: 14.27%",
+   "detail": "Both stages off (pass-through): 6.05%; Default device (Ladder LPF 24 dB + K35 HPF), 1x: 8.29%; Diode LPF 48 dB + Sherman HPF 48 dB, 1x: 8.71%; Default device, 2x oversampling: 10.27%; Worst case: Diode+Sherman 48 dB, 2x, both mid-crossfade: 13.94%",
    "rows": [
     {
      "config": "Both stages off (pass-through)",
-     "ns_per_frame": 1176.8,
-     "pct_of_one_core_48k": 5.65
+     "ns_per_frame": 1259.5,
+     "pct_of_one_core_48k": 6.05
     },
     {
      "config": "Default device (Ladder LPF 24 dB + K35 HPF), 1x",
-     "ns_per_frame": 1686.5,
-     "pct_of_one_core_48k": 8.1
+     "ns_per_frame": 1728.1,
+     "pct_of_one_core_48k": 8.29
     },
     {
      "config": "Diode LPF 48 dB + Sherman HPF 48 dB, 1x",
-     "ns_per_frame": 1976.3,
-     "pct_of_one_core_48k": 9.49
+     "ns_per_frame": 1815.2,
+     "pct_of_one_core_48k": 8.71
     },
     {
      "config": "Default device, 2x oversampling",
-     "ns_per_frame": 2138.3,
-     "pct_of_one_core_48k": 10.26
+     "ns_per_frame": 2140.4,
+     "pct_of_one_core_48k": 10.27
     },
     {
      "config": "Worst case: Diode+Sherman 48 dB, 2x, both mid-crossfade",
-     "ns_per_frame": 2972.6,
-     "pct_of_one_core_48k": 14.27
+     "ns_per_frame": 2905.1,
+     "pct_of_one_core_48k": 13.94
     }
    ]
   },
   {
    "name": "Denormals: decay tails flush to zero; silence costs no more than signal",
    "passed": true,
-   "detail": "silence/signal CPU ratio 0.72"
+   "detail": "silence/signal CPU ratio 0.94"
   },
   {
    "name": "DC offset at output with asymmetric saturation (drive 100%, hot input)",
@@ -4481,32 +4481,32 @@
   {
    "name": "CPU with BPF (transpiled C, gcc -O2, this machine)",
    "passed": true,
-   "detail": "v1.1 default device (LPF+HPF), BPF off: 8.1%; + BPF SVF: 9.08%; + BPF CASCADE: 8.95%; + BPF MULTIMODE (ARP): 9.8%; worst: all three, 48 dB slopes, 2x, BPF mid-crossfade: 16.38%",
+   "detail": "v1.1 default device (LPF+HPF), BPF off: 8.18%; + BPF SVF: 8.52%; + BPF CASCADE: 8.61%; + BPF MULTIMODE (ARP): 10.54%; worst: all three, 48 dB slopes, 2x, BPF mid-crossfade: 16.35%",
    "rows": [
     {
      "config": "v1.1 default device (LPF+HPF), BPF off",
-     "ns_per_frame": 1688.3,
-     "pct_of_one_core_48k": 8.1
+     "ns_per_frame": 1703.8,
+     "pct_of_one_core_48k": 8.18
     },
     {
      "config": "+ BPF SVF",
-     "ns_per_frame": 1892.2,
-     "pct_of_one_core_48k": 9.08
+     "ns_per_frame": 1774.4,
+     "pct_of_one_core_48k": 8.52
     },
     {
      "config": "+ BPF CASCADE",
-     "ns_per_frame": 1864.2,
-     "pct_of_one_core_48k": 8.95
+     "ns_per_frame": 1793.8,
+     "pct_of_one_core_48k": 8.61
     },
     {
      "config": "+ BPF MULTIMODE (ARP)",
-     "ns_per_frame": 2042.3,
-     "pct_of_one_core_48k": 9.8
+     "ns_per_frame": 2196.5,
+     "pct_of_one_core_48k": 10.54
     },
     {
      "config": "worst: all three, 48 dB slopes, 2x, BPF mid-crossfade",
-     "ns_per_frame": 3412.9,
-     "pct_of_one_core_48k": 16.38
+     "ns_per_frame": 3406.9,
+     "pct_of_one_core_48k": 16.35
     }
    ]
   },
@@ -6204,37 +6204,37 @@
   {
    "name": "CPU with the dynamics chain (transpiled C, gcc -O2, this machine)",
    "passed": true,
-   "detail": "v1.2 device, dynamics off: 8.93%; + TUBE: 9.02%; + OPTO: 9.3%; + VCA: 13.39%; + all three + gate: 15.59%; worst: LPF+HPF+BPF 2x + all dynamics, reordering every 20 ms: 19.0%",
+   "detail": "v1.2 device, dynamics off: 7.67%; + TUBE: 9.34%; + OPTO: 9.38%; + VCA: 13.91%; + all three + gate: 14.72%; worst: LPF+HPF+BPF 2x + all dynamics, reordering every 20 ms: 19.18%",
    "rows": [
     {
      "config": "v1.2 device, dynamics off",
-     "ns_per_frame": 1861.0,
-     "pct_of_one_core_48k": 8.93
+     "ns_per_frame": 1597.4,
+     "pct_of_one_core_48k": 7.67
     },
     {
      "config": "+ TUBE",
-     "ns_per_frame": 1878.6,
-     "pct_of_one_core_48k": 9.02
+     "ns_per_frame": 1945.2,
+     "pct_of_one_core_48k": 9.34
     },
     {
      "config": "+ OPTO",
-     "ns_per_frame": 1938.3,
-     "pct_of_one_core_48k": 9.3
+     "ns_per_frame": 1953.8,
+     "pct_of_one_core_48k": 9.38
     },
     {
      "config": "+ VCA",
-     "ns_per_frame": 2790.2,
-     "pct_of_one_core_48k": 13.39
+     "ns_per_frame": 2898.9,
+     "pct_of_one_core_48k": 13.91
     },
     {
      "config": "+ all three + gate",
-     "ns_per_frame": 3247.6,
-     "pct_of_one_core_48k": 15.59
+     "ns_per_frame": 3067.0,
+     "pct_of_one_core_48k": 14.72
     },
     {
      "config": "worst: LPF+HPF+BPF 2x + all dynamics, reordering every 20 ms",
-     "ns_per_frame": 3957.3,
-     "pct_of_one_core_48k": 19.0
+     "ns_per_frame": 3996.6,
+     "pct_of_one_core_48k": 19.18
     }
    ]
   },
@@ -6435,19 +6435,19 @@
   {
    "name": "CPU by routing mode (LPF + HPF + BPF on)",
    "passed": true,
-   "detail": "LPF + HPF + BPF, SERIES: 9.85%; LPF + HPF + BPF, PARALLEL: 10.28%; LPF + HPF + BPF, HYBRID: 9.28%",
+   "detail": "LPF + HPF + BPF, SERIES: 10.33%; LPF + HPF + BPF, PARALLEL: 9.03%; LPF + HPF + BPF, HYBRID: 9.58%",
    "rows": [
     {
      "config": "LPF + HPF + BPF, SERIES",
-     "pct_of_one_core_48k": 9.85
+     "pct_of_one_core_48k": 10.33
     },
     {
      "config": "LPF + HPF + BPF, PARALLEL",
-     "pct_of_one_core_48k": 10.28
+     "pct_of_one_core_48k": 9.03
     },
     {
      "config": "LPF + HPF + BPF, HYBRID",
-     "pct_of_one_core_48k": 9.28
+     "pct_of_one_core_48k": 9.58
     }
    ]
   },
@@ -6460,6 +6460,6 @@
  "summary": {
   "total": 99,
   "passed": 99,
-  "seconds": 507.5
+  "seconds": 500.6
  }
 }
