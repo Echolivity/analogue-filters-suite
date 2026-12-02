@@ -18,7 +18,7 @@
   "openrect": [
    0,
    0,
-   2748,
+   1580,
    169
   ],
   "bglocked": 0,
@@ -44,7 +44,7 @@
   "boxanimatetime": 500,
   "enablehscroll": 1,
   "enablevscroll": 1,
-  "devicewidth": 2748.0,
+  "devicewidth": 1580.0,
   "description": "Dub Filter - multi-model analogue-inspired LPF/HPF/BPF (series/parallel) + dynamics chain",
   "digest": "",
   "tags": "",
@@ -52,6 +52,35 @@
   "subpatcher_template": "",
   "assistshowspatchername": 0,
   "boxes": [
+   {
+    "box": {
+     "id": "obj-615",
+     "maxclass": "panel",
+     "patching_rect": [
+      700,
+      900,
+      880,
+      169
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      700,
+      0,
+      880,
+      169
+     ],
+     "bgcolor": [
+      0.0784,
+      0.0745,
+      0.0706,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "background": 1
+    }
+   },
    {
     "box": {
      "id": "obj-1",
@@ -4117,7 +4146,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      700,
+      774,
       0,
       424,
       169
@@ -4131,7 +4160,8 @@
      "rounded": 0,
      "numinlets": 1,
      "numoutlets": 0,
-     "background": 1
+     "background": 1,
+     "varname": "tab_bandpass_0"
     }
    },
    {
@@ -4146,7 +4176,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      702,
+      776,
       4,
       418,
       161
@@ -4167,7 +4197,8 @@
       0.2824,
       0.2549,
       1.0
-     ]
+     ],
+     "varname": "tab_bandpass_1"
     }
    },
    {
@@ -4182,7 +4213,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      703,
+      777,
       22,
       416,
       1
@@ -4195,7 +4226,8 @@
      ],
      "rounded": 0,
      "numinlets": 1,
-     "numoutlets": 0
+     "numoutlets": 0,
+     "varname": "tab_bandpass_2"
     }
    },
    {
@@ -4210,7 +4242,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      710,
+      784,
       6,
       150,
       14
@@ -4226,7 +4258,8 @@
      "fontface": 1,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_bandpass_3"
     }
    },
    {
@@ -4241,7 +4274,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1078,
+      1152,
       6,
       36,
       14
@@ -4372,7 +4405,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      708,
+      782,
       27,
       200,
       16
@@ -4467,7 +4500,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      912,
+      986,
       27,
       136,
       16
@@ -4599,7 +4632,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      706,
+      780,
       48,
       108,
       100
@@ -4703,7 +4736,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      706,
+      780,
       150,
       108,
       11
@@ -4719,7 +4752,8 @@
      "fontface": 0,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 1
+     "textjustification": 1,
+     "varname": "tab_bandpass_4"
     }
    },
    {
@@ -4734,7 +4768,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      820,
+      894,
       48,
       54,
       50
@@ -4837,7 +4871,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      878,
+      952,
       48,
       54,
       50
@@ -4940,7 +4974,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      936,
+      1010,
       48,
       54,
       50
@@ -5042,7 +5076,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      994,
+      1068,
       48,
       54,
       50
@@ -5144,7 +5178,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      820,
+      894,
       102,
       54,
       46
@@ -5246,7 +5280,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      878,
+      952,
       102,
       54,
       46
@@ -5348,7 +5382,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      938,
+      1012,
       101,
       110,
       11
@@ -5364,7 +5398,8 @@
      "fontface": 0,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_bandpass_5"
     }
    },
    {
@@ -5379,7 +5414,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      938,
+      1012,
       113,
       110,
       15
@@ -5510,7 +5545,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      938,
+      1012,
       131,
       112,
       30
@@ -5526,7 +5561,8 @@
      "fontface": 0,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_bandpass_6"
     }
    },
    {
@@ -5899,7 +5935,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1122,
+      774,
       0,
       806,
       169
@@ -5913,7 +5949,9 @@
      "rounded": 0,
      "numinlets": 1,
      "numoutlets": 0,
-     "background": 1
+     "background": 1,
+     "varname": "tab_chain_7",
+     "hidden": 1
     }
    },
    {
@@ -5928,7 +5966,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1124,
+      776,
       4,
       800,
       161
@@ -5949,7 +5987,9 @@
       0.2824,
       0.2549,
       1.0
-     ]
+     ],
+     "varname": "tab_chain_8",
+     "hidden": 1
     }
    },
    {
@@ -5964,7 +6004,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1132,
+      784,
       6,
       122,
       14
@@ -5980,7 +6020,9 @@
      "fontface": 1,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_chain_9",
+     "hidden": 1
     }
    },
    {
@@ -5995,7 +6037,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1125,
+      777,
       22,
       798,
       1
@@ -6008,7 +6050,9 @@
      ],
      "rounded": 0,
      "numinlets": 1,
-     "numoutlets": 0
+     "numoutlets": 0,
+     "varname": "tab_chain_10",
+     "hidden": 1
     }
    },
    {
@@ -6042,7 +6086,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1256,
+      908,
       5,
       140,
       15
@@ -6103,6 +6147,7 @@
        ]
       }
      },
+     "hidden": 1,
      "annotation_name": "Chain Order",
      "annotation": "Order of TUBE, OPTO and VCA. Also set by dragging a block's grip or by the three suggested orders. Options: TUBE > OPTO > VCA, TUBE > VCA > OPTO, OPTO > TUBE > VCA, OPTO > VCA > TUBE, VCA > TUBE > OPTO, VCA > OPTO > TUBE. Default: TUBE > OPTO > VCA.",
      "hint": "Chain Order: Order of TUBE, OPTO and VCA. Also set by dragging a block's grip or by the three suggested orders."
@@ -6138,7 +6183,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1404,
+      1056,
       5,
       58,
       15
@@ -6250,7 +6295,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1466,
+      1118,
       5,
       82,
       15
@@ -6362,7 +6407,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1552,
+      1204,
       5,
       58,
       15
@@ -6474,7 +6519,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1666,
+      1318,
       8,
       52,
       10
@@ -6490,7 +6535,9 @@
      "fontface": 1,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_chain_11",
+     "hidden": 1
     }
    },
    {
@@ -6505,7 +6552,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1720,
+      1372,
       5,
       198,
       15
@@ -6603,6 +6650,7 @@
        ]
       }
      },
+     "hidden": 1,
      "annotation_name": "Key Listen",
      "annotation": "Solo the sidechain key of the opto, VCA or gate so you can hear what the detector hears. Options: OFF, OPTO, VCA, GATE. Default: OFF.",
      "hint": "Key Listen: Solo the sidechain key of the opto, VCA or gate so you can hear what the detector hears."
@@ -6638,7 +6686,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1764,
+      1416,
       120,
       152,
       34
@@ -6655,7 +6703,8 @@
       0.8941,
       0.8314,
       1.0
-     ]
+     ],
+     "hidden": 1
     }
    },
    {
@@ -6670,7 +6719,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1764,
+      1416,
       107,
       152,
       10
@@ -6686,7 +6735,9 @@
      "fontface": 1,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_chain_12",
+     "hidden": 1
     }
    },
    {
@@ -6701,7 +6752,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1129,
+      781,
       50,
       18,
       12
@@ -6717,7 +6768,9 @@
      "fontface": 1,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_chain_13",
+     "hidden": 1
     }
    },
    {
@@ -6732,7 +6785,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1322,
+      974,
       49,
       12,
       12
@@ -6748,7 +6801,9 @@
      "fontface": 1,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_chain_14",
+     "hidden": 1
     }
    },
    {
@@ -6763,7 +6818,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1512,
+      1164,
       49,
       12,
       12
@@ -6779,7 +6834,9 @@
      "fontface": 1,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_chain_15",
+     "hidden": 1
     }
    },
    {
@@ -6794,7 +6851,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1702,
+      1354,
       49,
       12,
       12
@@ -6810,7 +6867,9 @@
      "fontface": 1,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_chain_16",
+     "hidden": 1
     }
    },
    {
@@ -6825,7 +6884,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1146,
+      798,
       26,
       172,
       60
@@ -6847,7 +6906,8 @@
       0.2549,
       1.0
      ],
-     "varname": "blk_T_bg"
+     "varname": "blk_T_bg",
+     "hidden": 1
     }
    },
    {
@@ -6862,7 +6922,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1152,
+      804,
       28,
       120,
       12
@@ -6879,7 +6939,8 @@
      "numinlets": 1,
      "numoutlets": 0,
      "textjustification": 0,
-     "varname": "blk_T_name"
+     "varname": "blk_T_name",
+     "hidden": 1
     }
    },
    {
@@ -6894,7 +6955,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1278,
+      930,
       28,
       36,
       13
@@ -6990,6 +7051,7 @@
        ]
       }
      },
+     "hidden": 1,
      "annotation_name": "Tube On",
      "annotation": "Switches the tube stage in or out. Options: off, on. Default: off.",
      "hint": "Tube On: Switches the tube stage in or out."
@@ -7025,7 +7087,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1152,
+      804,
       44,
       24,
       9
@@ -7042,7 +7104,8 @@
      "numinlets": 1,
      "numoutlets": 0,
      "textjustification": 0,
-     "varname": "blk_T_l0"
+     "varname": "blk_T_l0",
+     "hidden": 1
     }
    },
    {
@@ -7057,7 +7120,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1176,
+      828,
       46,
       136,
       5
@@ -7092,7 +7155,8 @@
       0.1647,
       1.0
      ],
-     "varname": "blk_T_m0"
+     "varname": "blk_T_m0",
+     "hidden": 1
     }
    },
    {
@@ -7107,7 +7171,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1152,
+      804,
       53,
       24,
       9
@@ -7124,7 +7188,8 @@
      "numinlets": 1,
      "numoutlets": 0,
      "textjustification": 0,
-     "varname": "blk_T_l1"
+     "varname": "blk_T_l1",
+     "hidden": 1
     }
    },
    {
@@ -7139,7 +7204,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1176,
+      828,
       55,
       136,
       5
@@ -7174,7 +7239,8 @@
       0.1647,
       1.0
      ],
-     "varname": "blk_T_m1"
+     "varname": "blk_T_m1",
+     "hidden": 1
     }
    },
    {
@@ -7189,7 +7255,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1152,
+      804,
       74,
       160,
       9
@@ -7230,7 +7296,8 @@
       0.549,
       1.0
      ],
-     "varname": "blk_T_grip"
+     "varname": "blk_T_grip",
+     "hidden": 1
     }
    },
    {
@@ -7245,7 +7312,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1336,
+      988,
       26,
       172,
       60
@@ -7267,7 +7334,8 @@
       0.2549,
       1.0
      ],
-     "varname": "blk_O_bg"
+     "varname": "blk_O_bg",
+     "hidden": 1
     }
    },
    {
@@ -7282,7 +7350,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1342,
+      994,
       28,
       120,
       12
@@ -7299,7 +7367,8 @@
      "numinlets": 1,
      "numoutlets": 0,
      "textjustification": 0,
-     "varname": "blk_O_name"
+     "varname": "blk_O_name",
+     "hidden": 1
     }
    },
    {
@@ -7314,7 +7383,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1468,
+      1120,
       28,
       36,
       13
@@ -7410,6 +7479,7 @@
        ]
       }
      },
+     "hidden": 1,
      "annotation_name": "Opto On",
      "annotation": "Switches the opto compressor in or out. Options: off, on. Default: off.",
      "hint": "Opto On: Switches the opto compressor in or out."
@@ -7445,7 +7515,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1342,
+      994,
       44,
       24,
       9
@@ -7462,7 +7532,8 @@
      "numinlets": 1,
      "numoutlets": 0,
      "textjustification": 0,
-     "varname": "blk_O_l0"
+     "varname": "blk_O_l0",
+     "hidden": 1
     }
    },
    {
@@ -7477,7 +7548,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1366,
+      1018,
       46,
       136,
       5
@@ -7512,7 +7583,8 @@
       0.1647,
       1.0
      ],
-     "varname": "blk_O_m0"
+     "varname": "blk_O_m0",
+     "hidden": 1
     }
    },
    {
@@ -7527,7 +7599,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1342,
+      994,
       53,
       24,
       9
@@ -7544,7 +7616,8 @@
      "numinlets": 1,
      "numoutlets": 0,
      "textjustification": 0,
-     "varname": "blk_O_l1"
+     "varname": "blk_O_l1",
+     "hidden": 1
     }
    },
    {
@@ -7559,7 +7632,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1366,
+      1018,
       55,
       136,
       5
@@ -7594,7 +7667,8 @@
       0.1647,
       1.0
      ],
-     "varname": "blk_O_m1"
+     "varname": "blk_O_m1",
+     "hidden": 1
     }
    },
    {
@@ -7609,7 +7683,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1342,
+      994,
       63,
       20,
       9
@@ -7626,7 +7700,8 @@
      "numinlets": 1,
      "numoutlets": 0,
      "textjustification": 0,
-     "varname": "blk_O_l2"
+     "varname": "blk_O_l2",
+     "hidden": 1
     }
    },
    {
@@ -7677,7 +7752,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1364,
+      1016,
       62,
       40,
       11
@@ -7703,7 +7778,8 @@
       1.0
      ],
      "appearance": 0,
-     "varname": "blk_O_gr"
+     "varname": "blk_O_gr",
+     "hidden": 1
     }
    },
    {
@@ -7718,7 +7794,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1404,
+      1056,
       63,
       20,
       9
@@ -7735,7 +7811,8 @@
      "numinlets": 1,
      "numoutlets": 0,
      "textjustification": 0,
-     "varname": "blk_O_db"
+     "varname": "blk_O_db",
+     "hidden": 1
     }
    },
    {
@@ -7750,7 +7827,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1342,
+      994,
       74,
       160,
       9
@@ -7791,7 +7868,8 @@
       0.549,
       1.0
      ],
-     "varname": "blk_O_grip"
+     "varname": "blk_O_grip",
+     "hidden": 1
     }
    },
    {
@@ -7806,7 +7884,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1526,
+      1178,
       26,
       172,
       60
@@ -7828,7 +7906,8 @@
       0.2549,
       1.0
      ],
-     "varname": "blk_V_bg"
+     "varname": "blk_V_bg",
+     "hidden": 1
     }
    },
    {
@@ -7843,7 +7922,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1532,
+      1184,
       28,
       120,
       12
@@ -7860,7 +7939,8 @@
      "numinlets": 1,
      "numoutlets": 0,
      "textjustification": 0,
-     "varname": "blk_V_name"
+     "varname": "blk_V_name",
+     "hidden": 1
     }
    },
    {
@@ -7875,7 +7955,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1658,
+      1310,
       28,
       36,
       13
@@ -7971,6 +8051,7 @@
        ]
       }
      },
+     "hidden": 1,
      "annotation_name": "VCA On",
      "annotation": "Switches the VCA compressor in or out. Options: off, on. Default: off.",
      "hint": "VCA On: Switches the VCA compressor in or out."
@@ -8006,7 +8087,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1532,
+      1184,
       44,
       24,
       9
@@ -8023,7 +8104,8 @@
      "numinlets": 1,
      "numoutlets": 0,
      "textjustification": 0,
-     "varname": "blk_V_l0"
+     "varname": "blk_V_l0",
+     "hidden": 1
     }
    },
    {
@@ -8038,7 +8120,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1556,
+      1208,
       46,
       136,
       5
@@ -8073,7 +8155,8 @@
       0.1647,
       1.0
      ],
-     "varname": "blk_V_m0"
+     "varname": "blk_V_m0",
+     "hidden": 1
     }
    },
    {
@@ -8088,7 +8171,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1532,
+      1184,
       53,
       24,
       9
@@ -8105,7 +8188,8 @@
      "numinlets": 1,
      "numoutlets": 0,
      "textjustification": 0,
-     "varname": "blk_V_l1"
+     "varname": "blk_V_l1",
+     "hidden": 1
     }
    },
    {
@@ -8120,7 +8204,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1556,
+      1208,
       55,
       136,
       5
@@ -8155,7 +8239,8 @@
       0.1647,
       1.0
      ],
-     "varname": "blk_V_m1"
+     "varname": "blk_V_m1",
+     "hidden": 1
     }
    },
    {
@@ -8170,7 +8255,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1532,
+      1184,
       63,
       20,
       9
@@ -8187,7 +8272,8 @@
      "numinlets": 1,
      "numoutlets": 0,
      "textjustification": 0,
-     "varname": "blk_V_l2"
+     "varname": "blk_V_l2",
+     "hidden": 1
     }
    },
    {
@@ -8238,7 +8324,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1554,
+      1206,
       62,
       40,
       11
@@ -8264,7 +8350,8 @@
       1.0
      ],
      "appearance": 0,
-     "varname": "blk_V_gr"
+     "varname": "blk_V_gr",
+     "hidden": 1
     }
    },
    {
@@ -8279,7 +8366,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1594,
+      1246,
       63,
       20,
       9
@@ -8296,7 +8383,8 @@
      "numinlets": 1,
      "numoutlets": 0,
      "textjustification": 0,
-     "varname": "blk_V_db"
+     "varname": "blk_V_db",
+     "hidden": 1
     }
    },
    {
@@ -8311,7 +8399,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1532,
+      1184,
       74,
       160,
       9
@@ -8352,7 +8440,8 @@
       0.549,
       1.0
      ],
-     "varname": "blk_V_grip"
+     "varname": "blk_V_grip",
+     "hidden": 1
     }
    },
    {
@@ -8367,7 +8456,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1722,
+      1374,
       28,
       60,
       12
@@ -8383,7 +8472,9 @@
      "fontface": 1,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_chain_17",
+     "hidden": 1
     }
    },
    {
@@ -8398,7 +8489,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1848,
+      1500,
       28,
       36,
       13
@@ -8494,6 +8585,7 @@
        ]
       }
      },
+     "hidden": 1,
      "annotation_name": "Gate On",
      "annotation": "Switches the gate in or out. Options: off, on. Default: off.",
      "hint": "Gate On: Switches the gate in or out."
@@ -8529,7 +8621,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1746,
+      1398,
       46,
       136,
       5
@@ -8558,7 +8650,8 @@
       0.2275,
       1.0
      ],
-     "varname": "gate_meter"
+     "varname": "gate_meter",
+     "hidden": 1
     }
    },
    {
@@ -8573,7 +8666,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1722,
+      1374,
       44,
       24,
       9
@@ -8589,7 +8682,9 @@
      "fontface": 0,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_chain_18",
+     "hidden": 1
     }
    },
    {
@@ -8604,7 +8699,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1746,
+      1398,
       55,
       136,
       5
@@ -8633,7 +8728,8 @@
       0.1647,
       1.0
      ],
-     "varname": "key_meter"
+     "varname": "key_meter",
+     "hidden": 1
     }
    },
    {
@@ -8648,7 +8744,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1722,
+      1374,
       53,
       24,
       9
@@ -8664,7 +8760,9 @@
      "fontface": 0,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_chain_19",
+     "hidden": 1
     }
    },
    {
@@ -8679,7 +8777,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1891,
+      1543,
       50,
       26,
       12
@@ -8695,7 +8793,9 @@
      "fontface": 1,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_chain_20",
+     "hidden": 1
     }
    },
    {
@@ -8732,7 +8832,7 @@
       200,
       22
      ],
-     "text": "script sendbox blk_T_bg presentation_rect 1146 26 172 60, script sendbox blk_T_hdr presentation_rect 1147 27 170 15, script sendbox blk_T_name presentation_rect 1152 28 120 12, script sendbox t_on presentation_rect 1278 28 36 13, script sendbox blk_T_l0 presentation_rect 1152 44 24 9, script sendbox blk_T_m0 presentation_rect 1176 46 136 5, script sendbox blk_T_l1 presentation_rect 1152 53 24 9, script sendbox blk_T_m1 presentation_rect 1176 55 136 5, script sendbox blk_T_cap presentation_rect 1236 63 78 9, script sendbox blk_T_grip presentation_rect 1152 74 160 9, script sendbox blk_O_bg presentation_rect 1336 26 172 60, script sendbox blk_O_hdr presentation_rect 1337 27 170 15, script sendbox blk_O_name presentation_rect 1342 28 120 12, script sendbox o_on presentation_rect 1468 28 36 13, script sendbox blk_O_l0 presentation_rect 1342 44 24 9, script sendbox blk_O_m0 presentation_rect 1366 46 136 5, script sendbox blk_O_l1 presentation_rect 1342 53 24 9, script sendbox blk_O_m1 presentation_rect 1366 55 136 5, script sendbox blk_O_l2 presentation_rect 1342 63 20 9, script sendbox blk_O_gr presentation_rect 1364 62 40 11, script sendbox blk_O_db presentation_rect 1404 63 20 9, script sendbox blk_O_cap presentation_rect 1426 63 78 9, script sendbox blk_O_grip presentation_rect 1342 74 160 9, script sendbox blk_V_bg presentation_rect 1526 26 172 60, script sendbox blk_V_hdr presentation_rect 1527 27 170 15, script sendbox blk_V_name presentation_rect 1532 28 120 12, script sendbox v_on presentation_rect 1658 28 36 13, script sendbox blk_V_l0 presentation_rect 1532 44 24 9, script sendbox blk_V_m0 presentation_rect 1556 46 136 5, script sendbox blk_V_l1 presentation_rect 1532 53 24 9, script sendbox blk_V_m1 presentation_rect 1556 55 136 5, script sendbox blk_V_l2 presentation_rect 1532 63 20 9, script sendbox blk_V_gr presentation_rect 1554 62 40 11, script sendbox blk_V_db presentation_rect 1594 63 20 9, script sendbox blk_V_cap presentation_rect 1616 63 78 9, script sendbox blk_V_grip presentation_rect 1532 74 160 9",
+     "text": "script sendbox blk_T_bg presentation_rect 798 26 172 60, script sendbox blk_T_hdr presentation_rect 799 27 170 15, script sendbox blk_T_name presentation_rect 804 28 120 12, script sendbox t_on presentation_rect 930 28 36 13, script sendbox blk_T_l0 presentation_rect 804 44 24 9, script sendbox blk_T_m0 presentation_rect 828 46 136 5, script sendbox blk_T_l1 presentation_rect 804 53 24 9, script sendbox blk_T_m1 presentation_rect 828 55 136 5, script sendbox blk_T_cap presentation_rect 888 63 78 9, script sendbox blk_T_grip presentation_rect 804 74 160 9, script sendbox blk_O_bg presentation_rect 988 26 172 60, script sendbox blk_O_hdr presentation_rect 989 27 170 15, script sendbox blk_O_name presentation_rect 994 28 120 12, script sendbox o_on presentation_rect 1120 28 36 13, script sendbox blk_O_l0 presentation_rect 994 44 24 9, script sendbox blk_O_m0 presentation_rect 1018 46 136 5, script sendbox blk_O_l1 presentation_rect 994 53 24 9, script sendbox blk_O_m1 presentation_rect 1018 55 136 5, script sendbox blk_O_l2 presentation_rect 994 63 20 9, script sendbox blk_O_gr presentation_rect 1016 62 40 11, script sendbox blk_O_db presentation_rect 1056 63 20 9, script sendbox blk_O_cap presentation_rect 1078 63 78 9, script sendbox blk_O_grip presentation_rect 994 74 160 9, script sendbox blk_V_bg presentation_rect 1178 26 172 60, script sendbox blk_V_hdr presentation_rect 1179 27 170 15, script sendbox blk_V_name presentation_rect 1184 28 120 12, script sendbox v_on presentation_rect 1310 28 36 13, script sendbox blk_V_l0 presentation_rect 1184 44 24 9, script sendbox blk_V_m0 presentation_rect 1208 46 136 5, script sendbox blk_V_l1 presentation_rect 1184 53 24 9, script sendbox blk_V_m1 presentation_rect 1208 55 136 5, script sendbox blk_V_l2 presentation_rect 1184 63 20 9, script sendbox blk_V_gr presentation_rect 1206 62 40 11, script sendbox blk_V_db presentation_rect 1246 63 20 9, script sendbox blk_V_cap presentation_rect 1268 63 78 9, script sendbox blk_V_grip presentation_rect 1184 74 160 9",
      "numinlets": 2,
      "numoutlets": 1,
      "outlettype": [
@@ -8750,7 +8850,7 @@
       200,
       22
      ],
-     "text": "script sendbox blk_T_bg presentation_rect 1146 26 172 60, script sendbox blk_T_hdr presentation_rect 1147 27 170 15, script sendbox blk_T_name presentation_rect 1152 28 120 12, script sendbox t_on presentation_rect 1278 28 36 13, script sendbox blk_T_l0 presentation_rect 1152 44 24 9, script sendbox blk_T_m0 presentation_rect 1176 46 136 5, script sendbox blk_T_l1 presentation_rect 1152 53 24 9, script sendbox blk_T_m1 presentation_rect 1176 55 136 5, script sendbox blk_T_cap presentation_rect 1236 63 78 9, script sendbox blk_T_grip presentation_rect 1152 74 160 9, script sendbox blk_V_bg presentation_rect 1336 26 172 60, script sendbox blk_V_hdr presentation_rect 1337 27 170 15, script sendbox blk_V_name presentation_rect 1342 28 120 12, script sendbox v_on presentation_rect 1468 28 36 13, script sendbox blk_V_l0 presentation_rect 1342 44 24 9, script sendbox blk_V_m0 presentation_rect 1366 46 136 5, script sendbox blk_V_l1 presentation_rect 1342 53 24 9, script sendbox blk_V_m1 presentation_rect 1366 55 136 5, script sendbox blk_V_l2 presentation_rect 1342 63 20 9, script sendbox blk_V_gr presentation_rect 1364 62 40 11, script sendbox blk_V_db presentation_rect 1404 63 20 9, script sendbox blk_V_cap presentation_rect 1426 63 78 9, script sendbox blk_V_grip presentation_rect 1342 74 160 9, script sendbox blk_O_bg presentation_rect 1526 26 172 60, script sendbox blk_O_hdr presentation_rect 1527 27 170 15, script sendbox blk_O_name presentation_rect 1532 28 120 12, script sendbox o_on presentation_rect 1658 28 36 13, script sendbox blk_O_l0 presentation_rect 1532 44 24 9, script sendbox blk_O_m0 presentation_rect 1556 46 136 5, script sendbox blk_O_l1 presentation_rect 1532 53 24 9, script sendbox blk_O_m1 presentation_rect 1556 55 136 5, script sendbox blk_O_l2 presentation_rect 1532 63 20 9, script sendbox blk_O_gr presentation_rect 1554 62 40 11, script sendbox blk_O_db presentation_rect 1594 63 20 9, script sendbox blk_O_cap presentation_rect 1616 63 78 9, script sendbox blk_O_grip presentation_rect 1532 74 160 9",
+     "text": "script sendbox blk_T_bg presentation_rect 798 26 172 60, script sendbox blk_T_hdr presentation_rect 799 27 170 15, script sendbox blk_T_name presentation_rect 804 28 120 12, script sendbox t_on presentation_rect 930 28 36 13, script sendbox blk_T_l0 presentation_rect 804 44 24 9, script sendbox blk_T_m0 presentation_rect 828 46 136 5, script sendbox blk_T_l1 presentation_rect 804 53 24 9, script sendbox blk_T_m1 presentation_rect 828 55 136 5, script sendbox blk_T_cap presentation_rect 888 63 78 9, script sendbox blk_T_grip presentation_rect 804 74 160 9, script sendbox blk_V_bg presentation_rect 988 26 172 60, script sendbox blk_V_hdr presentation_rect 989 27 170 15, script sendbox blk_V_name presentation_rect 994 28 120 12, script sendbox v_on presentation_rect 1120 28 36 13, script sendbox blk_V_l0 presentation_rect 994 44 24 9, script sendbox blk_V_m0 presentation_rect 1018 46 136 5, script sendbox blk_V_l1 presentation_rect 994 53 24 9, script sendbox blk_V_m1 presentation_rect 1018 55 136 5, script sendbox blk_V_l2 presentation_rect 994 63 20 9, script sendbox blk_V_gr presentation_rect 1016 62 40 11, script sendbox blk_V_db presentation_rect 1056 63 20 9, script sendbox blk_V_cap presentation_rect 1078 63 78 9, script sendbox blk_V_grip presentation_rect 994 74 160 9, script sendbox blk_O_bg presentation_rect 1178 26 172 60, script sendbox blk_O_hdr presentation_rect 1179 27 170 15, script sendbox blk_O_name presentation_rect 1184 28 120 12, script sendbox o_on presentation_rect 1310 28 36 13, script sendbox blk_O_l0 presentation_rect 1184 44 24 9, script sendbox blk_O_m0 presentation_rect 1208 46 136 5, script sendbox blk_O_l1 presentation_rect 1184 53 24 9, script sendbox blk_O_m1 presentation_rect 1208 55 136 5, script sendbox blk_O_l2 presentation_rect 1184 63 20 9, script sendbox blk_O_gr presentation_rect 1206 62 40 11, script sendbox blk_O_db presentation_rect 1246 63 20 9, script sendbox blk_O_cap presentation_rect 1268 63 78 9, script sendbox blk_O_grip presentation_rect 1184 74 160 9",
      "numinlets": 2,
      "numoutlets": 1,
      "outlettype": [
@@ -8768,7 +8868,7 @@
       200,
       22
      ],
-     "text": "script sendbox blk_O_bg presentation_rect 1146 26 172 60, script sendbox blk_O_hdr presentation_rect 1147 27 170 15, script sendbox blk_O_name presentation_rect 1152 28 120 12, script sendbox o_on presentation_rect 1278 28 36 13, script sendbox blk_O_l0 presentation_rect 1152 44 24 9, script sendbox blk_O_m0 presentation_rect 1176 46 136 5, script sendbox blk_O_l1 presentation_rect 1152 53 24 9, script sendbox blk_O_m1 presentation_rect 1176 55 136 5, script sendbox blk_O_l2 presentation_rect 1152 63 20 9, script sendbox blk_O_gr presentation_rect 1174 62 40 11, script sendbox blk_O_db presentation_rect 1214 63 20 9, script sendbox blk_O_cap presentation_rect 1236 63 78 9, script sendbox blk_O_grip presentation_rect 1152 74 160 9, script sendbox blk_T_bg presentation_rect 1336 26 172 60, script sendbox blk_T_hdr presentation_rect 1337 27 170 15, script sendbox blk_T_name presentation_rect 1342 28 120 12, script sendbox t_on presentation_rect 1468 28 36 13, script sendbox blk_T_l0 presentation_rect 1342 44 24 9, script sendbox blk_T_m0 presentation_rect 1366 46 136 5, script sendbox blk_T_l1 presentation_rect 1342 53 24 9, script sendbox blk_T_m1 presentation_rect 1366 55 136 5, script sendbox blk_T_cap presentation_rect 1426 63 78 9, script sendbox blk_T_grip presentation_rect 1342 74 160 9, script sendbox blk_V_bg presentation_rect 1526 26 172 60, script sendbox blk_V_hdr presentation_rect 1527 27 170 15, script sendbox blk_V_name presentation_rect 1532 28 120 12, script sendbox v_on presentation_rect 1658 28 36 13, script sendbox blk_V_l0 presentation_rect 1532 44 24 9, script sendbox blk_V_m0 presentation_rect 1556 46 136 5, script sendbox blk_V_l1 presentation_rect 1532 53 24 9, script sendbox blk_V_m1 presentation_rect 1556 55 136 5, script sendbox blk_V_l2 presentation_rect 1532 63 20 9, script sendbox blk_V_gr presentation_rect 1554 62 40 11, script sendbox blk_V_db presentation_rect 1594 63 20 9, script sendbox blk_V_cap presentation_rect 1616 63 78 9, script sendbox blk_V_grip presentation_rect 1532 74 160 9",
+     "text": "script sendbox blk_O_bg presentation_rect 798 26 172 60, script sendbox blk_O_hdr presentation_rect 799 27 170 15, script sendbox blk_O_name presentation_rect 804 28 120 12, script sendbox o_on presentation_rect 930 28 36 13, script sendbox blk_O_l0 presentation_rect 804 44 24 9, script sendbox blk_O_m0 presentation_rect 828 46 136 5, script sendbox blk_O_l1 presentation_rect 804 53 24 9, script sendbox blk_O_m1 presentation_rect 828 55 136 5, script sendbox blk_O_l2 presentation_rect 804 63 20 9, script sendbox blk_O_gr presentation_rect 826 62 40 11, script sendbox blk_O_db presentation_rect 866 63 20 9, script sendbox blk_O_cap presentation_rect 888 63 78 9, script sendbox blk_O_grip presentation_rect 804 74 160 9, script sendbox blk_T_bg presentation_rect 988 26 172 60, script sendbox blk_T_hdr presentation_rect 989 27 170 15, script sendbox blk_T_name presentation_rect 994 28 120 12, script sendbox t_on presentation_rect 1120 28 36 13, script sendbox blk_T_l0 presentation_rect 994 44 24 9, script sendbox blk_T_m0 presentation_rect 1018 46 136 5, script sendbox blk_T_l1 presentation_rect 994 53 24 9, script sendbox blk_T_m1 presentation_rect 1018 55 136 5, script sendbox blk_T_cap presentation_rect 1078 63 78 9, script sendbox blk_T_grip presentation_rect 994 74 160 9, script sendbox blk_V_bg presentation_rect 1178 26 172 60, script sendbox blk_V_hdr presentation_rect 1179 27 170 15, script sendbox blk_V_name presentation_rect 1184 28 120 12, script sendbox v_on presentation_rect 1310 28 36 13, script sendbox blk_V_l0 presentation_rect 1184 44 24 9, script sendbox blk_V_m0 presentation_rect 1208 46 136 5, script sendbox blk_V_l1 presentation_rect 1184 53 24 9, script sendbox blk_V_m1 presentation_rect 1208 55 136 5, script sendbox blk_V_l2 presentation_rect 1184 63 20 9, script sendbox blk_V_gr presentation_rect 1206 62 40 11, script sendbox blk_V_db presentation_rect 1246 63 20 9, script sendbox blk_V_cap presentation_rect 1268 63 78 9, script sendbox blk_V_grip presentation_rect 1184 74 160 9",
      "numinlets": 2,
      "numoutlets": 1,
      "outlettype": [
@@ -8786,7 +8886,7 @@
       200,
       22
      ],
-     "text": "script sendbox blk_O_bg presentation_rect 1146 26 172 60, script sendbox blk_O_hdr presentation_rect 1147 27 170 15, script sendbox blk_O_name presentation_rect 1152 28 120 12, script sendbox o_on presentation_rect 1278 28 36 13, script sendbox blk_O_l0 presentation_rect 1152 44 24 9, script sendbox blk_O_m0 presentation_rect 1176 46 136 5, script sendbox blk_O_l1 presentation_rect 1152 53 24 9, script sendbox blk_O_m1 presentation_rect 1176 55 136 5, script sendbox blk_O_l2 presentation_rect 1152 63 20 9, script sendbox blk_O_gr presentation_rect 1174 62 40 11, script sendbox blk_O_db presentation_rect 1214 63 20 9, script sendbox blk_O_cap presentation_rect 1236 63 78 9, script sendbox blk_O_grip presentation_rect 1152 74 160 9, script sendbox blk_V_bg presentation_rect 1336 26 172 60, script sendbox blk_V_hdr presentation_rect 1337 27 170 15, script sendbox blk_V_name presentation_rect 1342 28 120 12, script sendbox v_on presentation_rect 1468 28 36 13, script sendbox blk_V_l0 presentation_rect 1342 44 24 9, script sendbox blk_V_m0 presentation_rect 1366 46 136 5, script sendbox blk_V_l1 presentation_rect 1342 53 24 9, script sendbox blk_V_m1 presentation_rect 1366 55 136 5, script sendbox blk_V_l2 presentation_rect 1342 63 20 9, script sendbox blk_V_gr presentation_rect 1364 62 40 11, script sendbox blk_V_db presentation_rect 1404 63 20 9, script sendbox blk_V_cap presentation_rect 1426 63 78 9, script sendbox blk_V_grip presentation_rect 1342 74 160 9, script sendbox blk_T_bg presentation_rect 1526 26 172 60, script sendbox blk_T_hdr presentation_rect 1527 27 170 15, script sendbox blk_T_name presentation_rect 1532 28 120 12, script sendbox t_on presentation_rect 1658 28 36 13, script sendbox blk_T_l0 presentation_rect 1532 44 24 9, script sendbox blk_T_m0 presentation_rect 1556 46 136 5, script sendbox blk_T_l1 presentation_rect 1532 53 24 9, script sendbox blk_T_m1 presentation_rect 1556 55 136 5, script sendbox blk_T_cap presentation_rect 1616 63 78 9, script sendbox blk_T_grip presentation_rect 1532 74 160 9",
+     "text": "script sendbox blk_O_bg presentation_rect 798 26 172 60, script sendbox blk_O_hdr presentation_rect 799 27 170 15, script sendbox blk_O_name presentation_rect 804 28 120 12, script sendbox o_on presentation_rect 930 28 36 13, script sendbox blk_O_l0 presentation_rect 804 44 24 9, script sendbox blk_O_m0 presentation_rect 828 46 136 5, script sendbox blk_O_l1 presentation_rect 804 53 24 9, script sendbox blk_O_m1 presentation_rect 828 55 136 5, script sendbox blk_O_l2 presentation_rect 804 63 20 9, script sendbox blk_O_gr presentation_rect 826 62 40 11, script sendbox blk_O_db presentation_rect 866 63 20 9, script sendbox blk_O_cap presentation_rect 888 63 78 9, script sendbox blk_O_grip presentation_rect 804 74 160 9, script sendbox blk_V_bg presentation_rect 988 26 172 60, script sendbox blk_V_hdr presentation_rect 989 27 170 15, script sendbox blk_V_name presentation_rect 994 28 120 12, script sendbox v_on presentation_rect 1120 28 36 13, script sendbox blk_V_l0 presentation_rect 994 44 24 9, script sendbox blk_V_m0 presentation_rect 1018 46 136 5, script sendbox blk_V_l1 presentation_rect 994 53 24 9, script sendbox blk_V_m1 presentation_rect 1018 55 136 5, script sendbox blk_V_l2 presentation_rect 994 63 20 9, script sendbox blk_V_gr presentation_rect 1016 62 40 11, script sendbox blk_V_db presentation_rect 1056 63 20 9, script sendbox blk_V_cap presentation_rect 1078 63 78 9, script sendbox blk_V_grip presentation_rect 994 74 160 9, script sendbox blk_T_bg presentation_rect 1178 26 172 60, script sendbox blk_T_hdr presentation_rect 1179 27 170 15, script sendbox blk_T_name presentation_rect 1184 28 120 12, script sendbox t_on presentation_rect 1310 28 36 13, script sendbox blk_T_l0 presentation_rect 1184 44 24 9, script sendbox blk_T_m0 presentation_rect 1208 46 136 5, script sendbox blk_T_l1 presentation_rect 1184 53 24 9, script sendbox blk_T_m1 presentation_rect 1208 55 136 5, script sendbox blk_T_cap presentation_rect 1268 63 78 9, script sendbox blk_T_grip presentation_rect 1184 74 160 9",
      "numinlets": 2,
      "numoutlets": 1,
      "outlettype": [
@@ -8804,7 +8904,7 @@
       200,
       22
      ],
-     "text": "script sendbox blk_V_bg presentation_rect 1146 26 172 60, script sendbox blk_V_hdr presentation_rect 1147 27 170 15, script sendbox blk_V_name presentation_rect 1152 28 120 12, script sendbox v_on presentation_rect 1278 28 36 13, script sendbox blk_V_l0 presentation_rect 1152 44 24 9, script sendbox blk_V_m0 presentation_rect 1176 46 136 5, script sendbox blk_V_l1 presentation_rect 1152 53 24 9, script sendbox blk_V_m1 presentation_rect 1176 55 136 5, script sendbox blk_V_l2 presentation_rect 1152 63 20 9, script sendbox blk_V_gr presentation_rect 1174 62 40 11, script sendbox blk_V_db presentation_rect 1214 63 20 9, script sendbox blk_V_cap presentation_rect 1236 63 78 9, script sendbox blk_V_grip presentation_rect 1152 74 160 9, script sendbox blk_T_bg presentation_rect 1336 26 172 60, script sendbox blk_T_hdr presentation_rect 1337 27 170 15, script sendbox blk_T_name presentation_rect 1342 28 120 12, script sendbox t_on presentation_rect 1468 28 36 13, script sendbox blk_T_l0 presentation_rect 1342 44 24 9, script sendbox blk_T_m0 presentation_rect 1366 46 136 5, script sendbox blk_T_l1 presentation_rect 1342 53 24 9, script sendbox blk_T_m1 presentation_rect 1366 55 136 5, script sendbox blk_T_cap presentation_rect 1426 63 78 9, script sendbox blk_T_grip presentation_rect 1342 74 160 9, script sendbox blk_O_bg presentation_rect 1526 26 172 60, script sendbox blk_O_hdr presentation_rect 1527 27 170 15, script sendbox blk_O_name presentation_rect 1532 28 120 12, script sendbox o_on presentation_rect 1658 28 36 13, script sendbox blk_O_l0 presentation_rect 1532 44 24 9, script sendbox blk_O_m0 presentation_rect 1556 46 136 5, script sendbox blk_O_l1 presentation_rect 1532 53 24 9, script sendbox blk_O_m1 presentation_rect 1556 55 136 5, script sendbox blk_O_l2 presentation_rect 1532 63 20 9, script sendbox blk_O_gr presentation_rect 1554 62 40 11, script sendbox blk_O_db presentation_rect 1594 63 20 9, script sendbox blk_O_cap presentation_rect 1616 63 78 9, script sendbox blk_O_grip presentation_rect 1532 74 160 9",
+     "text": "script sendbox blk_V_bg presentation_rect 798 26 172 60, script sendbox blk_V_hdr presentation_rect 799 27 170 15, script sendbox blk_V_name presentation_rect 804 28 120 12, script sendbox v_on presentation_rect 930 28 36 13, script sendbox blk_V_l0 presentation_rect 804 44 24 9, script sendbox blk_V_m0 presentation_rect 828 46 136 5, script sendbox blk_V_l1 presentation_rect 804 53 24 9, script sendbox blk_V_m1 presentation_rect 828 55 136 5, script sendbox blk_V_l2 presentation_rect 804 63 20 9, script sendbox blk_V_gr presentation_rect 826 62 40 11, script sendbox blk_V_db presentation_rect 866 63 20 9, script sendbox blk_V_cap presentation_rect 888 63 78 9, script sendbox blk_V_grip presentation_rect 804 74 160 9, script sendbox blk_T_bg presentation_rect 988 26 172 60, script sendbox blk_T_hdr presentation_rect 989 27 170 15, script sendbox blk_T_name presentation_rect 994 28 120 12, script sendbox t_on presentation_rect 1120 28 36 13, script sendbox blk_T_l0 presentation_rect 994 44 24 9, script sendbox blk_T_m0 presentation_rect 1018 46 136 5, script sendbox blk_T_l1 presentation_rect 994 53 24 9, script sendbox blk_T_m1 presentation_rect 1018 55 136 5, script sendbox blk_T_cap presentation_rect 1078 63 78 9, script sendbox blk_T_grip presentation_rect 994 74 160 9, script sendbox blk_O_bg presentation_rect 1178 26 172 60, script sendbox blk_O_hdr presentation_rect 1179 27 170 15, script sendbox blk_O_name presentation_rect 1184 28 120 12, script sendbox o_on presentation_rect 1310 28 36 13, script sendbox blk_O_l0 presentation_rect 1184 44 24 9, script sendbox blk_O_m0 presentation_rect 1208 46 136 5, script sendbox blk_O_l1 presentation_rect 1184 53 24 9, script sendbox blk_O_m1 presentation_rect 1208 55 136 5, script sendbox blk_O_l2 presentation_rect 1184 63 20 9, script sendbox blk_O_gr presentation_rect 1206 62 40 11, script sendbox blk_O_db presentation_rect 1246 63 20 9, script sendbox blk_O_cap presentation_rect 1268 63 78 9, script sendbox blk_O_grip presentation_rect 1184 74 160 9",
      "numinlets": 2,
      "numoutlets": 1,
      "outlettype": [
@@ -8822,7 +8922,7 @@
       200,
       22
      ],
-     "text": "script sendbox blk_V_bg presentation_rect 1146 26 172 60, script sendbox blk_V_hdr presentation_rect 1147 27 170 15, script sendbox blk_V_name presentation_rect 1152 28 120 12, script sendbox v_on presentation_rect 1278 28 36 13, script sendbox blk_V_l0 presentation_rect 1152 44 24 9, script sendbox blk_V_m0 presentation_rect 1176 46 136 5, script sendbox blk_V_l1 presentation_rect 1152 53 24 9, script sendbox blk_V_m1 presentation_rect 1176 55 136 5, script sendbox blk_V_l2 presentation_rect 1152 63 20 9, script sendbox blk_V_gr presentation_rect 1174 62 40 11, script sendbox blk_V_db presentation_rect 1214 63 20 9, script sendbox blk_V_cap presentation_rect 1236 63 78 9, script sendbox blk_V_grip presentation_rect 1152 74 160 9, script sendbox blk_O_bg presentation_rect 1336 26 172 60, script sendbox blk_O_hdr presentation_rect 1337 27 170 15, script sendbox blk_O_name presentation_rect 1342 28 120 12, script sendbox o_on presentation_rect 1468 28 36 13, script sendbox blk_O_l0 presentation_rect 1342 44 24 9, script sendbox blk_O_m0 presentation_rect 1366 46 136 5, script sendbox blk_O_l1 presentation_rect 1342 53 24 9, script sendbox blk_O_m1 presentation_rect 1366 55 136 5, script sendbox blk_O_l2 presentation_rect 1342 63 20 9, script sendbox blk_O_gr presentation_rect 1364 62 40 11, script sendbox blk_O_db presentation_rect 1404 63 20 9, script sendbox blk_O_cap presentation_rect 1426 63 78 9, script sendbox blk_O_grip presentation_rect 1342 74 160 9, script sendbox blk_T_bg presentation_rect 1526 26 172 60, script sendbox blk_T_hdr presentation_rect 1527 27 170 15, script sendbox blk_T_name presentation_rect 1532 28 120 12, script sendbox t_on presentation_rect 1658 28 36 13, script sendbox blk_T_l0 presentation_rect 1532 44 24 9, script sendbox blk_T_m0 presentation_rect 1556 46 136 5, script sendbox blk_T_l1 presentation_rect 1532 53 24 9, script sendbox blk_T_m1 presentation_rect 1556 55 136 5, script sendbox blk_T_cap presentation_rect 1616 63 78 9, script sendbox blk_T_grip presentation_rect 1532 74 160 9",
+     "text": "script sendbox blk_V_bg presentation_rect 798 26 172 60, script sendbox blk_V_hdr presentation_rect 799 27 170 15, script sendbox blk_V_name presentation_rect 804 28 120 12, script sendbox v_on presentation_rect 930 28 36 13, script sendbox blk_V_l0 presentation_rect 804 44 24 9, script sendbox blk_V_m0 presentation_rect 828 46 136 5, script sendbox blk_V_l1 presentation_rect 804 53 24 9, script sendbox blk_V_m1 presentation_rect 828 55 136 5, script sendbox blk_V_l2 presentation_rect 804 63 20 9, script sendbox blk_V_gr presentation_rect 826 62 40 11, script sendbox blk_V_db presentation_rect 866 63 20 9, script sendbox blk_V_cap presentation_rect 888 63 78 9, script sendbox blk_V_grip presentation_rect 804 74 160 9, script sendbox blk_O_bg presentation_rect 988 26 172 60, script sendbox blk_O_hdr presentation_rect 989 27 170 15, script sendbox blk_O_name presentation_rect 994 28 120 12, script sendbox o_on presentation_rect 1120 28 36 13, script sendbox blk_O_l0 presentation_rect 994 44 24 9, script sendbox blk_O_m0 presentation_rect 1018 46 136 5, script sendbox blk_O_l1 presentation_rect 994 53 24 9, script sendbox blk_O_m1 presentation_rect 1018 55 136 5, script sendbox blk_O_l2 presentation_rect 994 63 20 9, script sendbox blk_O_gr presentation_rect 1016 62 40 11, script sendbox blk_O_db presentation_rect 1056 63 20 9, script sendbox blk_O_cap presentation_rect 1078 63 78 9, script sendbox blk_O_grip presentation_rect 994 74 160 9, script sendbox blk_T_bg presentation_rect 1178 26 172 60, script sendbox blk_T_hdr presentation_rect 1179 27 170 15, script sendbox blk_T_name presentation_rect 1184 28 120 12, script sendbox t_on presentation_rect 1310 28 36 13, script sendbox blk_T_l0 presentation_rect 1184 44 24 9, script sendbox blk_T_m0 presentation_rect 1208 46 136 5, script sendbox blk_T_l1 presentation_rect 1184 53 24 9, script sendbox blk_T_m1 presentation_rect 1208 55 136 5, script sendbox blk_T_cap presentation_rect 1268 63 78 9, script sendbox blk_T_grip presentation_rect 1184 74 160 9",
      "numinlets": 2,
      "numoutlets": 1,
      "outlettype": [
@@ -9231,7 +9331,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1130,
+      782,
       93,
       70,
       68
@@ -9320,6 +9420,7 @@
        "parameter_mmax": 3
       }
      },
+     "hidden": 1,
      "annotation_name": "Edit Page",
      "annotation": "Shows the controls of TUBE, OPTO, VCA or GATE below the chain.",
      "hint": "Edit Page: Shows the controls of TUBE, OPTO, VCA or GATE below the chain."
@@ -9337,7 +9438,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1208,
+      860,
       93,
       48,
       46
@@ -9404,6 +9505,7 @@
        "parameter_unitstyle": 4
       }
      },
+     "hidden": 1,
      "annotation_name": "Tube Input",
      "annotation": "Level into the triode stage. Range -24 to 24 dB. Default 0 dB.",
      "hint": "Tube Input: Level into the triode stage."
@@ -9439,7 +9541,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1258,
+      910,
       93,
       48,
       46
@@ -9506,6 +9608,7 @@
        "parameter_unitstyle": 5
       }
      },
+     "hidden": 1,
      "annotation_name": "Tube Drive",
      "annotation": "Triode drive: amount of saturation. Range 0 to 100 %. Default 30 %.",
      "hint": "Tube Drive: Triode drive: amount of saturation."
@@ -9541,7 +9644,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1308,
+      960,
       93,
       48,
       46
@@ -9608,6 +9711,7 @@
        "parameter_unitstyle": 0
       }
      },
+     "hidden": 1,
      "annotation_name": "Tube Bias",
      "annotation": "Operating point of the triode; shifts even-order (asymmetric) harmonics. Range -100 to 100. Default 20.",
      "hint": "Tube Bias: Operating point of the triode; shifts even-order (asymmetric) harmonics."
@@ -9643,7 +9747,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1358,
+      1010,
       93,
       48,
       46
@@ -9711,6 +9815,7 @@
        "parameter_exponent": 2.0
       }
      },
+     "hidden": 1,
      "annotation_name": "Tube Tone",
      "annotation": "Low-pass tone control after the triode. Range 1000 to 20000 Hz. Default 12000 Hz.",
      "hint": "Tube Tone: Low-pass tone control after the triode."
@@ -9746,7 +9851,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1408,
+      1060,
       93,
       48,
       46
@@ -9813,6 +9918,7 @@
        "parameter_unitstyle": 5
       }
      },
+     "hidden": 1,
      "annotation_name": "Tube Mix",
      "annotation": "Dry/wet mix of the tube stage (the dry path is phase-matched). Range 0 to 100 %. Default 100 %.",
      "hint": "Tube Mix: Dry/wet mix of the tube stage (the dry path is phase-matched)."
@@ -9848,7 +9954,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1458,
+      1110,
       93,
       48,
       46
@@ -9915,6 +10021,7 @@
        "parameter_unitstyle": 4
       }
      },
+     "hidden": 1,
      "annotation_name": "Tube Output",
      "annotation": "Level out of the tube stage. Range -24 to 24 dB. Default 0 dB.",
      "hint": "Tube Output: Level out of the tube stage."
@@ -9950,7 +10057,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1512,
+      1164,
       107,
       70,
       15
@@ -10046,6 +10153,7 @@
        ]
       }
      },
+     "hidden": 1,
      "annotation_name": "Tube Auto Gain",
      "annotation": "Auto gain keeps the tube stage's level steady as Drive changes (-12 dBFS program reference). Options: off, on. Default: on.",
      "hint": "Tube Auto Gain: Auto gain keeps the tube stage's level steady as Drive changes (-12 dBFS program reference)."
@@ -10081,7 +10189,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1208,
+      860,
       145,
       520,
       11
@@ -10098,7 +10206,8 @@
      "numinlets": 1,
      "numoutlets": 0,
      "textjustification": 0,
-     "varname": "pg0_7"
+     "varname": "pg0_7",
+     "hidden": 1
     }
    },
    {
@@ -10113,7 +10222,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1208,
+      860,
       93,
       48,
       46
@@ -10216,7 +10325,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1258,
+      910,
       93,
       48,
       46
@@ -10319,7 +10428,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1308,
+      960,
       93,
       48,
       46
@@ -10422,7 +10531,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1358,
+      1010,
       93,
       48,
       46
@@ -10526,7 +10635,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1408,
+      1060,
       93,
       48,
       46
@@ -10629,7 +10738,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1458,
+      1110,
       93,
       48,
       46
@@ -10732,7 +10841,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1508,
+      1160,
       93,
       48,
       46
@@ -10835,7 +10944,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1562,
+      1214,
       97,
       90,
       14
@@ -10967,7 +11076,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1562,
+      1214,
       115,
       90,
       9
@@ -11000,7 +11109,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1562,
+      1214,
       124,
       120,
       14
@@ -11133,7 +11242,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1208,
+      860,
       145,
       520,
       11
@@ -11166,7 +11275,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1208,
+      860,
       99,
       42,
       40
@@ -11269,7 +11378,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1254,
+      906,
       99,
       42,
       40
@@ -11372,7 +11481,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1406,
+      1058,
       99,
       42,
       40
@@ -11477,7 +11586,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1568,
+      1220,
       99,
       42,
       40
@@ -11581,7 +11690,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1614,
+      1266,
       99,
       42,
       40
@@ -11684,7 +11793,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1710,
+      1362,
       99,
       42,
       40
@@ -11787,7 +11896,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1664,
+      1316,
       99,
       42,
       40
@@ -11890,7 +11999,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1354,
+      1006,
       110,
       48,
       15
@@ -11988,7 +12097,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1302,
+      954,
       110,
       48,
       15
@@ -12086,7 +12195,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1484,
+      1136,
       99,
       76,
       13
@@ -12219,7 +12328,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1484,
+      1136,
       114,
       76,
       13
@@ -12352,7 +12461,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1484,
+      1136,
       129,
       76,
       13
@@ -12484,7 +12593,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1664,
+      1316,
       150,
       88,
       12
@@ -12616,7 +12725,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1568,
+      1220,
       150,
       88,
       12
@@ -12749,7 +12858,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1208,
+      860,
       93,
       48,
       46
@@ -12852,7 +12961,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1258,
+      910,
       93,
       48,
       46
@@ -12956,7 +13065,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1308,
+      960,
       93,
       48,
       46
@@ -13060,7 +13169,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1358,
+      1010,
       93,
       48,
       46
@@ -13164,7 +13273,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1408,
+      1060,
       93,
       48,
       46
@@ -13267,7 +13376,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1458,
+      1110,
       93,
       48,
       46
@@ -13371,7 +13480,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1508,
+      1160,
       93,
       48,
       46
@@ -13475,7 +13584,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1562,
+      1214,
       97,
       90,
       9
@@ -13508,7 +13617,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1562,
+      1214,
       106,
       120,
       14
@@ -13641,7 +13750,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1208,
+      860,
       145,
       520,
       11
@@ -13768,7 +13877,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1926,
+      774,
       0,
       206,
       169
@@ -13782,7 +13891,9 @@
      "rounded": 0,
      "numinlets": 1,
      "numoutlets": 0,
-     "background": 1
+     "background": 1,
+     "varname": "tab_routing_21",
+     "hidden": 1
     }
    },
    {
@@ -13797,7 +13908,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1928,
+      776,
       4,
       200,
       161
@@ -13818,7 +13929,9 @@
       0.2824,
       0.2549,
       1.0
-     ]
+     ],
+     "varname": "tab_routing_22",
+     "hidden": 1
     }
    },
    {
@@ -13833,7 +13946,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1936,
+      784,
       6,
       120,
       14
@@ -13849,7 +13962,9 @@
      "fontface": 1,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_routing_23",
+     "hidden": 1
     }
    },
    {
@@ -13864,7 +13979,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2068,
+      916,
       8,
       56,
       10
@@ -13880,7 +13995,9 @@
      "fontface": 0,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_routing_24",
+     "hidden": 1
     }
    },
    {
@@ -13895,7 +14012,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1934,
+      782,
       26,
       188,
       15
@@ -13992,6 +14109,7 @@
        ]
       }
      },
+     "hidden": 1,
      "annotation_name": "Filter Routing",
      "annotation": "SERIES chains the filters; PARALLEL feeds LP, HP and BP from the input and sums them; HYBRID runs LP/HP in series and adds BP in parallel. Options: SERIES, PARALLEL, HYBRID. Default: SERIES.",
      "hint": "Filter Routing: SERIES chains the filters; PARALLEL feeds LP, HP and BP from the input and sums them; HYBRID runs LP/HP in series and adds BP in parallel."
@@ -14027,7 +14145,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1934,
+      782,
       95,
       188,
       10
@@ -14044,7 +14162,8 @@
      "numinlets": 1,
      "numoutlets": 0,
      "textjustification": 1,
-     "varname": "route_flow"
+     "varname": "route_flow",
+     "hidden": 1
     }
    },
    {
@@ -14246,7 +14365,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1934,
+      782,
       106,
       188,
       9
@@ -14262,7 +14381,9 @@
      "fontface": 1,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 1
+     "textjustification": 1,
+     "varname": "tab_routing_25",
+     "hidden": 1
     }
    },
    {
@@ -14277,7 +14398,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1940,
+      788,
       114,
       56,
       50
@@ -14344,6 +14465,7 @@
        "parameter_unitstyle": 4
       }
      },
+     "hidden": 1,
      "annotation_name": "Parallel LPF Level",
      "annotation": "Low-pass level in the PARALLEL sum. Used only in PARALLEL. Range -40 to 6 dB. Default 0 dB.",
      "hint": "Parallel LPF Level: Low-pass level in the PARALLEL sum. Used only in PARALLEL."
@@ -14379,7 +14501,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2000,
+      848,
       114,
       56,
       50
@@ -14446,6 +14568,7 @@
        "parameter_unitstyle": 4
       }
      },
+     "hidden": 1,
      "annotation_name": "Parallel HPF Level",
      "annotation": "High-pass level in the PARALLEL sum. Used only in PARALLEL. Range -40 to 6 dB. Default 0 dB.",
      "hint": "Parallel HPF Level: High-pass level in the PARALLEL sum. Used only in PARALLEL."
@@ -14481,7 +14604,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2060,
+      908,
       114,
       56,
       50
@@ -14548,6 +14671,7 @@
        "parameter_unitstyle": 4
       }
      },
+     "hidden": 1,
      "annotation_name": "Parallel BPF Level",
      "annotation": "Band-pass level in the PARALLEL sum and in HYBRID. Range -40 to 6 dB. Default 0 dB.",
      "hint": "Parallel BPF Level: Band-pass level in the PARALLEL sum and in HYBRID."
@@ -14583,7 +14707,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1934,
+      782,
       146,
       162,
       12
@@ -14600,7 +14724,8 @@
      "numinlets": 1,
      "numoutlets": 0,
      "textjustification": 0,
-     "hidden": 1
+     "hidden": 1,
+     "varname": "tab_routing_26"
     }
    },
    {
@@ -14702,7 +14827,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      703,
+      777,
       5,
       416,
       17
@@ -14716,7 +14841,8 @@
      "rounded": 2,
      "numinlets": 1,
      "numoutlets": 0,
-     "background": 1
+     "background": 1,
+     "varname": "tab_bandpass_27"
     }
    },
    {
@@ -14731,7 +14857,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1125,
+      777,
       5,
       798,
       17
@@ -14745,7 +14871,9 @@
      "rounded": 2,
      "numinlets": 1,
      "numoutlets": 0,
-     "background": 1
+     "background": 1,
+     "varname": "tab_chain_28",
+     "hidden": 1
     }
    },
    {
@@ -14760,7 +14888,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1929,
+      777,
       5,
       198,
       17
@@ -14774,7 +14902,9 @@
      "rounded": 2,
      "numinlets": 1,
      "numoutlets": 0,
-     "background": 1
+     "background": 1,
+     "varname": "tab_routing_29",
+     "hidden": 1
     }
    },
    {
@@ -14849,7 +14979,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1130,
+      782,
       89,
       788,
       1
@@ -14863,7 +14993,9 @@
      "rounded": 2,
      "numinlets": 1,
      "numoutlets": 0,
-     "background": 1
+     "background": 1,
+     "varname": "tab_chain_30",
+     "hidden": 1
     }
    },
    {
@@ -14878,7 +15010,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1147,
+      799,
       27,
       170,
       15
@@ -14893,7 +15025,8 @@
      "numinlets": 1,
      "numoutlets": 0,
      "background": 1,
-     "varname": "blk_T_hdr"
+     "varname": "blk_T_hdr",
+     "hidden": 1
     }
    },
    {
@@ -14908,7 +15041,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1236,
+      888,
       63,
       78,
       9
@@ -14925,7 +15058,8 @@
      "numinlets": 1,
      "numoutlets": 0,
      "textjustification": 2,
-     "varname": "blk_T_cap"
+     "varname": "blk_T_cap",
+     "hidden": 1
     }
    },
    {
@@ -14940,7 +15074,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1337,
+      989,
       27,
       170,
       15
@@ -14955,7 +15089,8 @@
      "numinlets": 1,
      "numoutlets": 0,
      "background": 1,
-     "varname": "blk_O_hdr"
+     "varname": "blk_O_hdr",
+     "hidden": 1
     }
    },
    {
@@ -14970,7 +15105,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1426,
+      1078,
       63,
       78,
       9
@@ -14987,7 +15122,8 @@
      "numinlets": 1,
      "numoutlets": 0,
      "textjustification": 2,
-     "varname": "blk_O_cap"
+     "varname": "blk_O_cap",
+     "hidden": 1
     }
    },
    {
@@ -15002,7 +15138,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1527,
+      1179,
       27,
       170,
       15
@@ -15017,7 +15153,8 @@
      "numinlets": 1,
      "numoutlets": 0,
      "background": 1,
-     "varname": "blk_V_hdr"
+     "varname": "blk_V_hdr",
+     "hidden": 1
     }
    },
    {
@@ -15032,7 +15169,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1616,
+      1268,
       63,
       78,
       9
@@ -15049,7 +15186,8 @@
      "numinlets": 1,
      "numoutlets": 0,
      "textjustification": 2,
-     "varname": "blk_V_cap"
+     "varname": "blk_V_cap",
+     "hidden": 1
     }
    },
    {
@@ -15064,7 +15202,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1716,
+      1368,
       26,
       172,
       60
@@ -15086,7 +15224,8 @@
       0.2549,
       1.0
      ],
-     "varname": "blk_G_bg"
+     "varname": "blk_G_bg",
+     "hidden": 1
     }
    },
    {
@@ -15101,7 +15240,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1717,
+      1369,
       27,
       170,
       15
@@ -15116,7 +15255,8 @@
      "numinlets": 1,
      "numoutlets": 0,
      "background": 1,
-     "varname": "blk_G_hdr"
+     "varname": "blk_G_hdr",
+     "hidden": 1
     }
    },
    {
@@ -15131,7 +15271,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1722,
+      1374,
       63,
       160,
       9
@@ -15147,7 +15287,9 @@
      "fontface": 0,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_chain_31",
+     "hidden": 1
     }
    },
    {
@@ -15162,7 +15304,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1722,
+      1374,
       73,
       160,
       9
@@ -15178,7 +15320,9 @@
      "fontface": 0,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_chain_32",
+     "hidden": 1
     }
    },
    {
@@ -15193,7 +15337,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1404,
+      1056,
       5,
       70,
       15
@@ -15212,6 +15356,7 @@
      "parameter_enable": 0,
      "border": 0,
      "varname": "presetbtn_0",
+     "hidden": 1,
      "annotation_name": "WARM DUB",
      "annotation": "Sets Chain Order to TUBE > OPTO > VCA: saturation first, then smooth opto levelling, then VCA control. Changes only the order.",
      "hint": "WARM DUB: Sets Chain Order to TUBE > OPTO > VCA: saturation first, then smooth opto levelling, then VCA control. Changes only the order."
@@ -15229,7 +15374,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1478,
+      1130,
       5,
       96,
       15
@@ -15248,6 +15393,7 @@
      "parameter_enable": 0,
      "border": 0,
      "varname": "presetbtn_4",
+     "hidden": 1,
      "annotation_name": "PUNCH & COLOUR",
      "annotation": "Sets Chain Order to VCA > TUBE > OPTO: VCA punch first, tube colour after, opto glue last. Changes only the order.",
      "hint": "PUNCH & COLOUR: Sets Chain Order to VCA > TUBE > OPTO: VCA punch first, tube colour after, opto glue last. Changes only the order."
@@ -15265,7 +15411,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1578,
+      1230,
       5,
       82,
       15
@@ -15284,6 +15430,7 @@
      "parameter_enable": 0,
      "border": 0,
      "varname": "presetbtn_3",
+     "hidden": 1,
      "annotation_name": "FINAL COLOUR",
      "annotation": "Sets Chain Order to OPTO > VCA > TUBE: compression first, tube colour last. Changes only the order.",
      "hint": "FINAL COLOUR: Sets Chain Order to OPTO > VCA > TUBE: compression first, tube colour last. Changes only the order."
@@ -15301,7 +15448,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1934,
+      782,
       44,
       188,
       49
@@ -15314,6 +15461,7 @@
      "parameter_enable": 0,
      "border": 0,
      "varname": "route_diagram",
+     "hidden": 1,
      "annotation_name": "Routing Diagram",
      "annotation": "Shows the signal path for the current routing, stage order, BPF position and ON states. Display only.",
      "hint": "Routing Diagram: Shows the signal path for the current routing, stage order, BPF position and ON states. Display only."
@@ -15439,7 +15587,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1054,
+      1128,
       46,
       62,
       112
@@ -16881,7 +17029,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2130,
+      774,
       0,
       128,
       169
@@ -16895,7 +17043,9 @@
      "rounded": 0,
      "numinlets": 1,
      "numoutlets": 0,
-     "background": 1
+     "background": 1,
+     "varname": "tab_engine_33",
+     "hidden": 1
     }
    },
    {
@@ -16910,7 +17060,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2132,
+      776,
       4,
       122,
       161
@@ -16931,7 +17081,9 @@
       0.2824,
       0.2549,
       1.0
-     ]
+     ],
+     "varname": "tab_engine_34",
+     "hidden": 1
     }
    },
    {
@@ -16946,7 +17098,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2133,
+      777,
       5,
       120,
       17
@@ -16960,7 +17112,9 @@
      "rounded": 2,
      "numinlets": 1,
      "numoutlets": 0,
-     "background": 1
+     "background": 1,
+     "varname": "tab_engine_35",
+     "hidden": 1
     }
    },
    {
@@ -16975,7 +17129,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2140,
+      784,
       6,
       100,
       14
@@ -16991,7 +17145,9 @@
      "fontface": 1,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_engine_36",
+     "hidden": 1
     }
    },
    {
@@ -17006,7 +17162,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2138,
+      782,
       25,
       110,
       10
@@ -17022,7 +17178,9 @@
      "fontface": 1,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_engine_37",
+     "hidden": 1
     }
    },
    {
@@ -17037,7 +17195,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2138,
+      782,
       36,
       110,
       32
@@ -17133,6 +17291,7 @@
        ]
       }
      },
+     "hidden": 1,
      "annotation_name": "Engine Mode",
      "annotation": "REFERENCE: every active model runs at least at its measured minimum oversampling (filters <= -80 dBc aliasing at a bright test point; TUBE 8x). CREATIVE: the engine runs at exactly the factor you set, including 1x. Options: REFERENCE, CREATIVE. Default: REFERENCE.",
      "hint": "Engine Mode: REFERENCE: every active model runs at least at its measured minimum oversampling (filters <= -80 dBc aliasing at a bright test point; TUBE 8x). CREATIVE: the engine runs at exactly the factor you set, including 1x."
@@ -17168,7 +17327,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2138,
+      782,
       72,
       110,
       10
@@ -17184,7 +17343,9 @@
      "fontface": 0,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_engine_38",
+     "hidden": 1
     }
    },
    {
@@ -17199,7 +17360,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2138,
+      782,
       83,
       110,
       15
@@ -17297,6 +17458,7 @@
        ]
       }
      },
+     "hidden": 1,
      "annotation_name": "High Oversampling",
      "annotation": "Optional 4x, 8x or 16x oversampling for the filter engines and TUBE. Overrides the 1x/2x switch when not OFF. Higher factors cost CPU. Options: OFF, 4x, 8x, 16x. Default: OFF.",
      "hint": "High Oversampling: Optional 4x, 8x or 16x oversampling for the filter engines and TUBE. Overrides the 1x/2x switch when not OFF. Higher factors cost CPU."
@@ -17332,7 +17494,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2138,
+      782,
       104,
       110,
       1
@@ -17346,7 +17508,9 @@
      "rounded": 2,
      "numinlets": 1,
      "numoutlets": 0,
-     "background": 1
+     "background": 1,
+     "varname": "tab_engine_39",
+     "hidden": 1
     }
    },
    {
@@ -17361,7 +17525,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2138,
+      782,
       107,
       110,
       10
@@ -17377,7 +17541,9 @@
      "fontface": 1,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_engine_40",
+     "hidden": 1
     }
    },
    {
@@ -17392,7 +17558,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2138,
+      782,
       120,
       60,
       12
@@ -17408,7 +17574,9 @@
      "fontface": 0,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_engine_41",
+     "hidden": 1
     }
    },
    {
@@ -17423,7 +17591,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2202,
+      846,
       120,
       44,
       12
@@ -17441,6 +17609,7 @@
      "numoutlets": 0,
      "textjustification": 2,
      "varname": "os_now_filters",
+     "hidden": 1,
      "annotation_name": "Active filter oversampling",
      "annotation": "The factor the filter engines are running at right now (REFERENCE may raise it above your setting).",
      "hint": "Active filter oversampling: The factor the filter engines are running at right now (REFERENCE may raise it above your setting)."
@@ -17532,7 +17701,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2138,
+      782,
       136,
       60,
       12
@@ -17548,7 +17717,9 @@
      "fontface": 0,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_engine_42",
+     "hidden": 1
     }
    },
    {
@@ -17563,7 +17734,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2202,
+      846,
       136,
       44,
       12
@@ -17581,6 +17752,7 @@
      "numoutlets": 0,
      "textjustification": 2,
      "varname": "os_now_tube",
+     "hidden": 1,
      "annotation_name": "Active TUBE oversampling",
      "annotation": "The factor the TUBE stage is running at right now.",
      "hint": "Active TUBE oversampling: The factor the TUBE stage is running at right now."
@@ -17672,7 +17844,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2138,
+      782,
       152,
       110,
       10
@@ -17688,7 +17860,9 @@
      "fontface": 0,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_engine_43",
+     "hidden": 1
     }
    },
    {
@@ -17703,7 +17877,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2256,
+      900,
       0,
       98,
       169
@@ -17717,7 +17891,9 @@
      "rounded": 0,
      "numinlets": 1,
      "numoutlets": 0,
-     "background": 1
+     "background": 1,
+     "varname": "tab_engine_44",
+     "hidden": 1
     }
    },
    {
@@ -17732,7 +17908,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2258,
+      902,
       4,
       92,
       161
@@ -17753,7 +17929,9 @@
       0.2824,
       0.2549,
       1.0
-     ]
+     ],
+     "varname": "tab_engine_45",
+     "hidden": 1
     }
    },
    {
@@ -17768,7 +17946,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2259,
+      903,
       5,
       90,
       17
@@ -17782,7 +17960,9 @@
      "rounded": 2,
      "numinlets": 1,
      "numoutlets": 0,
-     "background": 1
+     "background": 1,
+     "varname": "tab_engine_46",
+     "hidden": 1
     }
    },
    {
@@ -17797,7 +17977,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2266,
+      910,
       6,
       76,
       14
@@ -17813,7 +17993,9 @@
      "fontface": 1,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_engine_47",
+     "hidden": 1
     }
    },
    {
@@ -17828,7 +18010,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2264,
+      908,
       25,
       80,
       10
@@ -17844,7 +18026,9 @@
      "fontface": 1,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_engine_48",
+     "hidden": 1
     }
    },
    {
@@ -17859,7 +18043,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2264,
+      908,
       36,
       80,
       32
@@ -17955,6 +18139,7 @@
        ]
       }
      },
+     "hidden": 1,
      "annotation_name": "K35 Circuit",
      "annotation": "Which MS-20 filter circuit the K35 model (LPF and HPF) uses. OTA (Mk2): the later LM13600 design, with clipping diodes in the resonance feedback, as in v1.5. KORG-35 (Mk1): the original Korg35 Sallen-Key, with clipping diodes in the signal path, so loud signals distort at every frequency; CHARACTER sets how hard they are driven. Reference mode runs it at 8x (LPF) / 4x (HPF). Options: OTA (Mk2), KORG-35 (Mk1). Default: OTA (Mk2).",
      "hint": "K35 Circuit: Which MS-20 filter circuit the K35 model (LPF and HPF) uses. OTA (Mk2): the later LM13600 design, with clipping diodes in the resonance feedback, as in v1.5. KORG-35 (Mk1): the original Korg35 Sallen-Key, with clipping diodes in the signal path, so loud signals distort at every frequency; CHARACTER sets how hard they are driven. Reference mode runs it at 8x (LPF) / 4x (HPF)."
@@ -17990,7 +18175,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2264,
+      908,
       74,
       82,
       10
@@ -18006,7 +18191,9 @@
      "fontface": 0,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_engine_49",
+     "hidden": 1
     }
    },
    {
@@ -18021,7 +18208,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2264,
+      908,
       84,
       82,
       10
@@ -18037,7 +18224,9 @@
      "fontface": 0,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_engine_50",
+     "hidden": 1
     }
    },
    {
@@ -18052,7 +18241,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2264,
+      908,
       94,
       82,
       10
@@ -18068,7 +18257,9 @@
      "fontface": 0,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_engine_51",
+     "hidden": 1
     }
    },
    {
@@ -18083,7 +18274,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2264,
+      908,
       104,
       82,
       10
@@ -18099,7 +18290,9 @@
      "fontface": 0,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_engine_52",
+     "hidden": 1
     }
    },
    {
@@ -18114,7 +18307,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2264,
+      908,
       114,
       82,
       10
@@ -18130,7 +18323,9 @@
      "fontface": 0,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_engine_53",
+     "hidden": 1
     }
    },
    {
@@ -18145,7 +18340,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2264,
+      908,
       124,
       82,
       10
@@ -18161,7 +18356,9 @@
      "fontface": 0,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_engine_54",
+     "hidden": 1
     }
    },
    {
@@ -18176,7 +18373,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2264,
+      908,
       134,
       82,
       10
@@ -18192,7 +18389,9 @@
      "fontface": 0,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_engine_55",
+     "hidden": 1
     }
    },
    {
@@ -18207,7 +18406,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2264,
+      908,
       144,
       82,
       10
@@ -18223,7 +18422,9 @@
      "fontface": 0,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_engine_56",
+     "hidden": 1
     }
    },
    {
@@ -18238,7 +18439,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2352,
+      996,
       0,
       156,
       169
@@ -18252,7 +18453,9 @@
      "rounded": 0,
      "numinlets": 1,
      "numoutlets": 0,
-     "background": 1
+     "background": 1,
+     "varname": "tab_engine_57",
+     "hidden": 1
     }
    },
    {
@@ -18267,7 +18470,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2354,
+      998,
       4,
       150,
       161
@@ -18288,7 +18491,9 @@
       0.2824,
       0.2549,
       1.0
-     ]
+     ],
+     "varname": "tab_engine_58",
+     "hidden": 1
     }
    },
    {
@@ -18303,7 +18508,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2355,
+      999,
       5,
       148,
       17
@@ -18317,7 +18522,9 @@
      "rounded": 2,
      "numinlets": 1,
      "numoutlets": 0,
-     "background": 1
+     "background": 1,
+     "varname": "tab_engine_59",
+     "hidden": 1
     }
    },
    {
@@ -18332,7 +18539,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2362,
+      1006,
       6,
       120,
       14
@@ -18348,7 +18555,9 @@
      "fontface": 1,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_engine_60",
+     "hidden": 1
     }
    },
    {
@@ -18363,7 +18572,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2360,
+      1004,
       26,
       138,
       15
@@ -18459,6 +18668,7 @@
        ]
       }
      },
+     "hidden": 1,
      "annotation_name": "Sherman Modes",
      "annotation": "Sherman model (01) outputs. STAGE: low-pass in the LPF stage, high-pass in the HPF stage, as before. PANEL: the Filterbank 2's Balance and Correction knobs set the output (shared by both of its filters; the hardware has a pair per filter). Options: STAGE, PANEL. Default: STAGE.",
      "hint": "Sherman Modes: Sherman model (01) outputs. STAGE: low-pass in the LPF stage, high-pass in the HPF stage, as before. PANEL: the Filterbank 2's Balance and Correction knobs set the output (shared by both of its filters; the hardware has a pair per filter)."
@@ -18494,7 +18704,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2360,
+      1004,
       46,
       44,
       48
@@ -18561,6 +18771,7 @@
        "parameter_unitstyle": 5
       }
      },
+     "hidden": 1,
      "annotation_name": "Sherman Balance",
      "annotation": "Filterbank 2 Lp/Bp/Hp balance: low-pass at 0, band-pass at 50, high-pass at 100, crossfading between. PANEL mode only. Range 0 to 100 %. Default 0 %.",
      "hint": "Sherman Balance: Filterbank 2 Lp/Bp/Hp balance: low-pass at 0, band-pass at 50, high-pass at 100, crossfading between. PANEL mode only."
@@ -18596,7 +18807,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2407,
+      1051,
       46,
       44,
       48
@@ -18663,6 +18874,7 @@
        "parameter_unitstyle": 5
       }
      },
+     "hidden": 1,
      "annotation_name": "Sherman Correction",
      "annotation": "Filterbank 2 correction knob: adds -Bp at -100, nothing at 0, -Bp+Lp+Hp at +100. With Balance on Bp: -100 is silent, +100 is a notch, +50 passes everything at about half level. PANEL mode only. Range -100 to 100 %. Default 0 %.",
      "hint": "Sherman Correction: Filterbank 2 correction knob: adds -Bp at -100, nothing at 0, -Bp+Lp+Hp at +100. With Balance on Bp: -100 is silent, +100 is a notch, +50 passes everything at about half level. PANEL mode only."
@@ -18698,7 +18910,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2454,
+      1098,
       46,
       46,
       10
@@ -18714,7 +18926,9 @@
      "fontface": 0,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_engine_61",
+     "hidden": 1
     }
    },
    {
@@ -18729,7 +18943,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2454,
+      1098,
       58,
       44,
       16
@@ -18795,6 +19009,7 @@
        ]
       }
      },
+     "hidden": 1,
      "annotation_name": "Sherman Harmonics",
      "annotation": "Filterbank 2 harmonics: filter 2 tuned to the cutoff divided by 1, 1.5, 2, 3, 4, 5, 6, 7, 8, 9 or 16, for twin resonant peaks. Applies at 24 dB (series); at 12 dB filter 2 plays alone at the cutoff. Options: 1, 1.5, 2, 3, 4, 5, 6, 7, 8, 9, 16. Default: 1.",
      "hint": "Sherman Harmonics: Filterbank 2 harmonics: filter 2 tuned to the cutoff divided by 1, 1.5, 2, 3, 4, 5, 6, 7, 8, 9 or 16, for twin resonant peaks. Applies at 24 dB (series); at 12 dB filter 2 plays alone at the cutoff."
@@ -18830,7 +19045,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2360,
+      1004,
       95,
       44,
       10
@@ -18846,7 +19061,9 @@
      "fontface": 1,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_engine_62",
+     "hidden": 1
     }
    },
    {
@@ -18861,7 +19078,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2407,
+      1051,
       95,
       46,
       10
@@ -18877,7 +19094,9 @@
      "fontface": 1,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_engine_63",
+     "hidden": 1
     }
    },
    {
@@ -18892,7 +19111,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2360,
+      1004,
       112,
       66,
       15
@@ -18988,6 +19207,7 @@
        ]
       }
      },
+     "hidden": 1,
      "annotation_name": "Sherman Limit",
      "annotation": "Filterbank 2 Limit switch: leaves the filters more room to resonate when the input is heavily overdriven. Behavioural: the manual describes the effect, not the circuit. Options: NORMAL, LIMIT. Default: NORMAL.",
      "hint": "Sherman Limit: Filterbank 2 Limit switch: leaves the filters more room to resonate when the input is heavily overdriven. Behavioural: the manual describes the effect, not the circuit."
@@ -19023,7 +19243,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2432,
+      1076,
       112,
       66,
       15
@@ -19119,6 +19339,7 @@
        ]
       }
      },
+     "hidden": 1,
      "annotation_name": "Sherman Clock",
      "annotation": "Clocked character: runs both filters as clocked (switched-capacitor) stages, clock at 100 x cutoff, with a faint clock whine and staircase grain that grows at low cutoffs. Behavioural: clock ratio and feedthrough level are assumptions. Above about cutoff = engine rate / 100 the filter runs smooth. Reference mode runs at least 8x while it is on. Options: SMOOTH, CLOCK. Default: SMOOTH.",
      "hint": "Sherman Clock: Clocked character: runs both filters as clocked (switched-capacitor) stages, clock at 100 x cutoff, with a faint clock whine and staircase grain that grows at low cutoffs. Behavioural: clock ratio and feedthrough level are assumptions. Above about cutoff = engine rate / 100 the filter runs smooth. Reference mode runs at least 8x while it is on."
@@ -19154,7 +19375,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2360,
+      1004,
       130,
       140,
       9
@@ -19170,7 +19391,9 @@
      "fontface": 0,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_engine_64",
+     "hidden": 1
     }
    },
    {
@@ -19185,7 +19408,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2360,
+      1004,
       138,
       140,
       9
@@ -19201,7 +19424,9 @@
      "fontface": 0,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_engine_65",
+     "hidden": 1
     }
    },
    {
@@ -19216,7 +19441,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2360,
+      1004,
       146,
       140,
       9
@@ -19232,7 +19457,9 @@
      "fontface": 0,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_engine_66",
+     "hidden": 1
     }
    },
    {
@@ -19247,7 +19474,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2360,
+      1004,
       154,
       140,
       9
@@ -19263,7 +19490,9 @@
      "fontface": 0,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_engine_67",
+     "hidden": 1
     }
    },
    {
@@ -19278,7 +19507,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2506,
+      774,
       0,
       242,
       169
@@ -19292,7 +19521,9 @@
      "rounded": 0,
      "numinlets": 1,
      "numoutlets": 0,
-     "background": 1
+     "background": 1,
+     "varname": "tab_env_68",
+     "hidden": 1
     }
    },
    {
@@ -19307,7 +19538,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2508,
+      776,
       4,
       236,
       161
@@ -19328,7 +19559,9 @@
       0.2824,
       0.2549,
       1.0
-     ]
+     ],
+     "varname": "tab_env_69",
+     "hidden": 1
     }
    },
    {
@@ -19343,7 +19576,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2509,
+      777,
       5,
       234,
       17
@@ -19357,7 +19590,9 @@
      "rounded": 2,
      "numinlets": 1,
      "numoutlets": 0,
-     "background": 1
+     "background": 1,
+     "varname": "tab_env_70",
+     "hidden": 1
     }
    },
    {
@@ -19372,7 +19607,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2516,
+      784,
       6,
       160,
       14
@@ -19388,7 +19623,9 @@
      "fontface": 1,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_env_71",
+     "hidden": 1
     }
    },
    {
@@ -19403,7 +19640,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2514,
+      782,
       26,
       52,
       15
@@ -19499,6 +19736,7 @@
        ]
       }
      },
+     "hidden": 1,
      "annotation_name": "EnvF On",
      "annotation": "Envelope filter (Musitronics Mu-Tron III, 1975 schematic): a resonant filter whose frequency follows the input's envelope through an LED-lit photoresistor. Placed before the filter section. Options: OFF, ON. Default: OFF.",
      "hint": "EnvF On: Envelope filter (Musitronics Mu-Tron III, 1975 schematic): a resonant filter whose frequency follows the input's envelope through an LED-lit photoresistor. Placed before the filter section."
@@ -19534,7 +19772,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2570,
+      838,
       26,
       48,
       15
@@ -19592,6 +19830,7 @@
        ]
       }
      },
+     "hidden": 1,
      "annotation_name": "EnvF Mode",
      "annotation": "Envelope filter response: low-pass, band-pass (the classic 'quack') or high-pass, taken from the three nodes of its two-integrator filter. Options: LP, BP, HP. Default: BP.",
      "hint": "EnvF Mode: Envelope filter response: low-pass, band-pass (the classic 'quack') or high-pass, taken from the three nodes of its two-integrator filter."
@@ -19627,7 +19866,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2622,
+      890,
       26,
       56,
       15
@@ -19723,6 +19962,7 @@
        ]
       }
      },
+     "hidden": 1,
      "annotation_name": "EnvF Range",
      "annotation": "Envelope filter range: HI sweeps about 400 Hz to 7 kHz; LO adds 2200 pF to each 1800 pF integrator capacitor (about 180 Hz to 3.2 kHz). Options: LO, HI. Default: HI.",
      "hint": "EnvF Range: Envelope filter range: HI sweeps about 400 Hz to 7 kHz; LO adds 2200 pF to each 1800 pF integrator capacitor (about 180 Hz to 3.2 kHz)."
@@ -19758,7 +19998,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2682,
+      950,
       26,
       56,
       15
@@ -19854,6 +20094,7 @@
        ]
       }
      },
+     "hidden": 1,
      "annotation_name": "EnvF Sweep",
      "annotation": "Envelope filter direction: UP opens with the envelope; DOWN starts high and closes as you play harder. Options: UP, DOWN. Default: UP.",
      "hint": "EnvF Sweep: Envelope filter direction: UP opens with the envelope; DOWN starts high and closes as you play harder."
@@ -19889,7 +20130,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2514,
+      782,
       46,
       54,
       48
@@ -19956,6 +20197,7 @@
        "parameter_unitstyle": 5
       }
      },
+     "hidden": 1,
      "annotation_name": "EnvF Peak",
      "annotation": "Envelope filter Q (Mu-tron PEAK, 150k CW log in the band-pass feedback): Q 1.8 to 17.7. As in the original, gain rises with Q: band-pass +8 to +31 dB. Range 0 to 100 %. Default 50 %.",
      "hint": "EnvF Peak: Envelope filter Q (Mu-tron PEAK, 150k CW log in the band-pass feedback): Q 1.8 to 17.7. As in the original, gain rises with Q: band-pass +8 to +31 dB."
@@ -19991,7 +20233,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2571,
+      839,
       46,
       54,
       48
@@ -20058,6 +20300,7 @@
        "parameter_unitstyle": 4
       }
      },
+     "hidden": 1,
      "annotation_name": "EnvF Gain",
      "annotation": "Envelope filter preamp gain (A1: x0.12 to x36, -18.4 to +31.2 dB). Sets both how far the envelope sweeps and the level into the filter. The rectifier has a gain of 45, so the sweep is sensitive: set Gain for your source; high settings reach the op-amp rails. Range -18.4 to 31.2 dB. Default 0 dB.",
      "hint": "EnvF Gain: Envelope filter preamp gain (A1: x0.12 to x36, -18.4 to +31.2 dB). Sets both how far the envelope sweeps and the level into the filter. The rectifier has a gain of 45, so the sweep is sensitive: set Gain for your source; high settings reach the op-amp rails."
@@ -20093,7 +20336,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2628,
+      896,
       46,
       54,
       48
@@ -20161,6 +20404,7 @@
        "parameter_exponent": 2.5
       }
      },
+     "hidden": 1,
      "annotation_name": "EnvF Attack",
      "annotation": "Envelope attack (ms): C9 charge time constant; the circuit is 1.55 ms (R17 330 ohm x 4.7 uF). The P873-13 photocell then follows: fast when bright (about 4 ms), slower when dim. Range 0.5 to 50 ms. Default 1.55 ms.",
      "hint": "EnvF Attack: Envelope attack (ms): C9 charge time constant; the circuit is 1.55 ms (R17 330 ohm x 4.7 uF). The P873-13 photocell then follows: fast when bright (about 4 ms), slower when dim."
@@ -20196,7 +20440,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2685,
+      953,
       46,
       54,
       48
@@ -20264,6 +20508,7 @@
        "parameter_exponent": 2.5
       }
      },
+     "hidden": 1,
      "annotation_name": "EnvF Release",
      "annotation": "Envelope release (ms): C9 drain time constant toward -9 V, so the fall is nearly linear; the circuit is 221 ms (R18 47k x 4.7 uF). The P873-13 photocell then recovers hyperbolically (CdS), so the filter drifts back slowly after a note. Range 10 to 1000 ms. Default 221 ms.",
      "hint": "EnvF Release: Envelope release (ms): C9 drain time constant toward -9 V, so the fall is nearly linear; the circuit is 221 ms (R18 47k x 4.7 uF). The P873-13 photocell then recovers hyperbolically (CdS), so the filter drifts back slowly after a note."
@@ -20299,7 +20544,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2514,
+      782,
       100,
       44,
       48
@@ -20366,6 +20611,7 @@
        "parameter_unitstyle": 5
       }
      },
+     "hidden": 1,
      "annotation_name": "EnvF Mix",
      "annotation": "Envelope filter dry / wet. Range 0 to 100 %. Default 100 %.",
      "hint": "EnvF Mix: Envelope filter dry / wet."
@@ -20401,7 +20647,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2560,
+      828,
       100,
       44,
       48
@@ -20468,6 +20714,7 @@
        "parameter_unitstyle": 4
       }
      },
+     "hidden": 1,
      "annotation_name": "EnvF Output",
      "annotation": "Envelope filter output level (dB), to balance the Gain and Peak level changes. Range -24 to 12 dB. Default 0 dB.",
      "hint": "EnvF Output: Envelope filter output level (dB), to balance the Gain and Peak level changes."
@@ -20503,7 +20750,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2606,
+      874,
       100,
       44,
       48
@@ -20571,6 +20818,7 @@
        "parameter_units": "%+0.1f oct"
       }
      },
+     "hidden": 1,
      "annotation_name": "EnvF to LPF",
      "annotation": "Envelope to LPF cutoff: octaves added at full sweep (negative = closes). Works with the envelope filter on or off; UP/DOWN sets the direction too. Range -5 to 5 %+0.1f oct. Default 0 %+0.1f oct.",
      "hint": "EnvF to LPF: Envelope to LPF cutoff: octaves added at full sweep (negative = closes). Works with the envelope filter on or off; UP/DOWN sets the direction too."
@@ -20606,7 +20854,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2652,
+      920,
       100,
       44,
       48
@@ -20674,6 +20922,7 @@
        "parameter_units": "%+0.1f oct"
       }
      },
+     "hidden": 1,
      "annotation_name": "EnvF to HPF",
      "annotation": "Envelope to HPF cutoff: octaves added at full sweep (negative = lowers). Range -5 to 5 %+0.1f oct. Default 0 %+0.1f oct.",
      "hint": "EnvF to HPF: Envelope to HPF cutoff: octaves added at full sweep (negative = lowers)."
@@ -20709,7 +20958,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2698,
+      966,
       100,
       44,
       48
@@ -20777,6 +21026,7 @@
        "parameter_units": "%+0.1f oct"
       }
      },
+     "hidden": 1,
      "annotation_name": "EnvF to BPF",
      "annotation": "Envelope to BPF centre: octaves added at full sweep. Range -5 to 5 %+0.1f oct. Default 0 %+0.1f oct.",
      "hint": "EnvF to BPF: Envelope to BPF centre: octaves added at full sweep."
@@ -20812,7 +21062,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      2514,
+      782,
       150,
       226,
       9
@@ -20828,7 +21078,9 @@
      "fontface": 0,
      "numinlets": 1,
      "numoutlets": 0,
-     "textjustification": 0
+     "textjustification": 0,
+     "varname": "tab_env_72",
+     "hidden": 1
     }
    },
    {
@@ -20898,7 +21150,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1254,
+      906,
       150,
       194,
       12
@@ -21102,7 +21354,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1206,
+      858,
       88,
       548,
       78
@@ -21140,7 +21392,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1208,
+      860,
       89,
       240,
       9
@@ -21173,7 +21425,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1454,
+      1106,
       89,
       106,
       9
@@ -21206,7 +21458,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1568,
+      1220,
       89,
       88,
       9
@@ -21239,7 +21491,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1664,
+      1316,
       89,
       88,
       9
@@ -21272,7 +21524,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1451,
+      1103,
       92,
       1,
       70
@@ -21303,7 +21555,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1563,
+      1215,
       92,
       1,
       70
@@ -21334,7 +21586,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1660,
+      1312,
       92,
       1,
       70
@@ -21365,7 +21617,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1204,
+      856,
       139,
       50,
       8
@@ -21398,7 +21650,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1250,
+      902,
       139,
       50,
       8
@@ -21431,7 +21683,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1298,
+      950,
       139,
       56,
       8
@@ -21464,7 +21716,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1350,
+      1002,
       139,
       56,
       8
@@ -21497,7 +21749,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1402,
+      1054,
       139,
       50,
       8
@@ -21530,7 +21782,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1564,
+      1216,
       139,
       50,
       8
@@ -21563,7 +21815,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1610,
+      1262,
       139,
       50,
       8
@@ -21596,7 +21848,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1660,
+      1312,
       139,
       50,
       8
@@ -21629,7 +21881,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1706,
+      1358,
       139,
       50,
       8
@@ -21662,7 +21914,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1454,
+      1106,
       101,
       30,
       9
@@ -21695,7 +21947,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1454,
+      1106,
       116,
       30,
       9
@@ -21728,7 +21980,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1454,
+      1106,
       131,
       30,
       9
@@ -21761,7 +22013,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      1208,
+      860,
       151,
       44,
       9
@@ -22425,6 +22677,410 @@
       22
      ],
      "text": "bgcolor 0.15 0.15 0.16 1, activebgcolor 0.15 0.15 0.16 1, bordercolor 0.2 0.2 0.21 1, focusbordercolor 0.8 0.82 0.85 1, bgoncolor 0.3612 0.0546 0.0546 1, activebgoncolor 0.86 0.13 0.13 1, activetextcolor 0.8 0.8 0.78 1, activetextoncolor 1 1 1 1, textcolor 0.42 0.42 0.42 1, textoncolor 0.42 0.42 0.42 1",
+     "numinlets": 2,
+     "numoutlets": 1,
+     "outlettype": [
+      ""
+     ]
+    }
+   },
+   {
+    "box": {
+     "id": "obj-616",
+     "maxclass": "panel",
+     "patching_rect": [
+      700,
+      900,
+      74,
+      169
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      700,
+      0,
+      74,
+      169
+     ],
+     "bgcolor": [
+      0.0784,
+      0.0745,
+      0.0706,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "background": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-617",
+     "maxclass": "panel",
+     "patching_rect": [
+      703,
+      904,
+      68,
+      161
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      703,
+      4,
+      68,
+      161
+     ],
+     "bgcolor": [
+      0.1294,
+      0.1216,
+      0.1137,
+      1.0
+     ],
+     "rounded": 4,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "background": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-618",
+     "maxclass": "comment",
+     "patching_rect": [
+      706,
+      306,
+      64,
+      14
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      706,
+      6,
+      64,
+      14
+     ],
+     "text": "SECTION",
+     "textcolor": [
+      0.9255,
+      0.8941,
+      0.8314,
+      1.0
+     ],
+     "fontsize": 10.5,
+     "fontface": 1,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "textjustification": 0
+    }
+   },
+   {
+    "box": {
+     "id": "obj-619",
+     "maxclass": "live.tab",
+     "patching_rect": [
+      1500,
+      1400,
+      70,
+      90
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      706,
+      26,
+      64,
+      100
+     ],
+     "numinlets": 1,
+     "numoutlets": 3,
+     "outlettype": [
+      "",
+      "",
+      "float"
+     ],
+     "parameter_enable": 0,
+     "num_lines_patching": 5,
+     "num_lines_presentation": 5,
+     "fontsize": 7.5,
+     "fontface": 1,
+     "textcolor": [
+      0.6392,
+      0.6039,
+      0.549,
+      1.0
+     ],
+     "textoncolor": [
+      0.102,
+      0.0784,
+      0.0627,
+      1.0
+     ],
+     "inactivetextoffcolor": [
+      0.3686,
+      0.3451,
+      0.3137,
+      1.0
+     ],
+     "inactivetextoncolor": [
+      0.3686,
+      0.3451,
+      0.3137,
+      1.0
+     ],
+     "bgcolor": [
+      0.0902,
+      0.0863,
+      0.0824,
+      1.0
+     ],
+     "bgoncolor": [
+      0.4196,
+      0.2902,
+      0.1412,
+      1.0
+     ],
+     "activebgcolor": [
+      0.2039,
+      0.1922,
+      0.1765,
+      1.0
+     ],
+     "activebgoncolor": [
+      0.949,
+      0.6275,
+      0.2275,
+      1.0
+     ],
+     "bordercolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ],
+     "focusbordercolor": [
+      0.949,
+      0.6275,
+      0.2275,
+      1.0
+     ],
+     "varname": "panel_tab",
+     "saved_attribute_attributes": {
+      "valueof": {
+       "parameter_enum": [
+        "BAND-PASS",
+        "CHAIN",
+        "ROUTING",
+        "ENGINE",
+        "ENV FILTER"
+       ],
+       "parameter_mmax": 4
+      }
+     },
+     "annotation_name": "Section",
+     "annotation": "Shows one section at a time to the right of the filters: band-pass, processing chain, filter routing, engine / K35 / Sherman options, or envelope filter.",
+     "hint": "Section: Shows one section at a time to the right of the filters: band-pass, processing chain, filter routing, engine / K35 / Sherman options, or envelope filter."
+    }
+   },
+   {
+    "box": {
+     "id": "obj-620",
+     "maxclass": "newobj",
+     "patching_rect": [
+      1500,
+      1500,
+      120,
+      22
+     ],
+     "text": "sel 0 1 2 3 4",
+     "numinlets": 1,
+     "numoutlets": 6,
+     "outlettype": [
+      "bang",
+      "bang",
+      "bang",
+      "bang",
+      "bang",
+      ""
+     ]
+    }
+   },
+   {
+    "box": {
+     "id": "obj-621",
+     "maxclass": "newobj",
+     "patching_rect": [
+      1500,
+      1530,
+      40,
+      22
+     ],
+     "text": "t b b",
+     "numinlets": 1,
+     "numoutlets": 2,
+     "outlettype": [
+      "bang",
+      "bang"
+     ]
+    }
+   },
+   {
+    "box": {
+     "id": "obj-622",
+     "maxclass": "message",
+     "patching_rect": [
+      1500,
+      1560,
+      200,
+      22
+     ],
+     "text": "script hide tab_chain_7, script hide tab_chain_8, script hide tab_chain_9, script hide tab_chain_10, script hide c_order, script hide preset_0, script hide preset_4, script hide preset_3, script hide tab_chain_11, script hide key_listen, script hide key_routing, script hide tab_chain_12, script hide tab_chain_13, script hide tab_chain_14, script hide tab_chain_15, script hide tab_chain_16, script hide blk_T_bg, script hide blk_T_name, script hide t_on, script hide blk_T_l0, script hide blk_T_m0, script hide blk_T_l1, script hide blk_T_m1, script hide blk_T_grip, script hide blk_O_bg, script hide blk_O_name, script hide o_on, script hide blk_O_l0, script hide blk_O_m0, script hide blk_O_l1, script hide blk_O_m1, script hide blk_O_l2, script hide blk_O_gr, script hide blk_O_db, script hide blk_O_grip, script hide blk_V_bg, script hide blk_V_name, script hide v_on, script hide blk_V_l0, script hide blk_V_m0, script hide blk_V_l1, script hide blk_V_m1, script hide blk_V_l2, script hide blk_V_gr, script hide blk_V_db, script hide blk_V_grip, script hide tab_chain_17, script hide g_on, script hide gate_meter, script hide tab_chain_18, script hide key_meter, script hide tab_chain_19, script hide tab_chain_20, script hide edit_page, script hide t_in, script hide t_drive, script hide t_bias, script hide t_tone, script hide t_mix, script hide t_out, script hide t_auto, script hide pg0_7, script hide o_in, script hide o_pr, script hide o_emph, script hide o_hpf, script hide o_link, script hide o_mix, script hide o_out, script hide o_mode, script hide pg1_8, script hide o_src, script hide pg1_10, script hide v_in, script hide v_thr, script hide v_rel, script hide v_hpf, script hide v_link, script hide v_mix, script hide v_out, script hide v_ratio, script hide v_att, script hide v_knee, script hide v_thrust, script hide v_type, script hide v_auto, script hide v_src, script hide g_thr, script hide g_att, script hide g_hold, script hide g_rel, script hide g_range, script hide g_hpf, script hide g_lpf, script hide pg3_7, script hide g_src, script hide pg3_9, script hide tab_chain_28, script hide tab_chain_30, script hide blk_T_hdr, script hide blk_T_cap, script hide blk_O_hdr, script hide blk_O_cap, script hide blk_V_hdr, script hide blk_V_cap, script hide blk_G_bg, script hide blk_G_hdr, script hide tab_chain_31, script hide tab_chain_32, script hide presetbtn_0, script hide presetbtn_4, script hide presetbtn_3, script hide v_det, script hide pg2_hw0, script hide pg2_hw1, script hide pg2_hw2, script hide pg2_hw3, script hide pg2_hw4, script hide pg2_hw5, script hide pg2_hw6, script hide pg2_hw7, script hide pg2_hw8, script hide pg2_hw9, script hide pg2_hw10, script hide pg2_hw11, script hide pg2_hw12, script hide pg2_hw13, script hide pg2_hw14, script hide pg2_hw15, script hide pg2_hw16, script hide pg2_hw17, script hide pg2_hw18, script hide pg2_hw19, script hide pg2_hw20, script hide tab_routing_21, script hide tab_routing_22, script hide tab_routing_23, script hide tab_routing_24, script hide flt_route, script hide route_flow, script hide tab_routing_25, script hide par_l, script hide par_h, script hide par_b, script hide tab_routing_26, script hide tab_routing_29, script hide route_diagram, script hide tab_engine_33, script hide tab_engine_34, script hide tab_engine_35, script hide tab_engine_36, script hide tab_engine_37, script hide eng_mode, script hide tab_engine_38, script hide ovs_hi, script hide tab_engine_39, script hide tab_engine_40, script hide tab_engine_41, script hide os_now_filters, script hide tab_engine_42, script hide os_now_tube, script hide tab_engine_43, script hide tab_engine_44, script hide tab_engine_45, script hide tab_engine_46, script hide tab_engine_47, script hide tab_engine_48, script hide k35_circ, script hide tab_engine_49, script hide tab_engine_50, script hide tab_engine_51, script hide tab_engine_52, script hide tab_engine_53, script hide tab_engine_54, script hide tab_engine_55, script hide tab_engine_56, script hide tab_engine_57, script hide tab_engine_58, script hide tab_engine_59, script hide tab_engine_60, script hide sh_mode, script hide sh_bal, script hide sh_corr, script hide tab_engine_61, script hide sh_harm, script hide tab_engine_62, script hide tab_engine_63, script hide sh_limit, script hide sh_clock, script hide tab_engine_64, script hide tab_engine_65, script hide tab_engine_66, script hide tab_engine_67, script hide tab_env_68, script hide tab_env_69, script hide tab_env_70, script hide tab_env_71, script hide ef_on, script hide ef_mode, script hide ef_range, script hide ef_sweep, script hide ef_peak, script hide ef_gain, script hide ef_att, script hide ef_rel, script hide ef_mix, script hide ef_out, script hide ef_to_l, script hide ef_to_h, script hide ef_to_b, script hide tab_env_72, script show tab_bandpass_0, script show tab_bandpass_1, script show tab_bandpass_2, script show tab_bandpass_3, script show b_on, script show b_model, script show b_arch, script show b_freq, script show tab_bandpass_4, script show b_bw, script show b_q, script show b_res, script show b_drive, script show b_comp, script show b_mix, script show tab_bandpass_5, script show b_pos, script show tab_bandpass_6, script show tab_bandpass_27, script show bpf_arch_glyph",
+     "numinlets": 2,
+     "numoutlets": 1,
+     "outlettype": [
+      ""
+     ]
+    }
+   },
+   {
+    "box": {
+     "id": "obj-623",
+     "maxclass": "newobj",
+     "patching_rect": [
+      1540,
+      1530,
+      40,
+      22
+     ],
+     "text": "t b b",
+     "numinlets": 1,
+     "numoutlets": 2,
+     "outlettype": [
+      "bang",
+      "bang"
+     ]
+    }
+   },
+   {
+    "box": {
+     "id": "obj-624",
+     "maxclass": "message",
+     "patching_rect": [
+      1540,
+      1560,
+      200,
+      22
+     ],
+     "text": "script hide tab_bandpass_0, script hide tab_bandpass_1, script hide tab_bandpass_2, script hide tab_bandpass_3, script hide b_on, script hide b_model, script hide b_arch, script hide b_freq, script hide tab_bandpass_4, script hide b_bw, script hide b_q, script hide b_res, script hide b_drive, script hide b_comp, script hide b_mix, script hide tab_bandpass_5, script hide b_pos, script hide tab_bandpass_6, script hide tab_bandpass_27, script hide bpf_arch_glyph, script hide tab_routing_21, script hide tab_routing_22, script hide tab_routing_23, script hide tab_routing_24, script hide flt_route, script hide route_flow, script hide tab_routing_25, script hide par_l, script hide par_h, script hide par_b, script hide tab_routing_26, script hide tab_routing_29, script hide route_diagram, script hide tab_engine_33, script hide tab_engine_34, script hide tab_engine_35, script hide tab_engine_36, script hide tab_engine_37, script hide eng_mode, script hide tab_engine_38, script hide ovs_hi, script hide tab_engine_39, script hide tab_engine_40, script hide tab_engine_41, script hide os_now_filters, script hide tab_engine_42, script hide os_now_tube, script hide tab_engine_43, script hide tab_engine_44, script hide tab_engine_45, script hide tab_engine_46, script hide tab_engine_47, script hide tab_engine_48, script hide k35_circ, script hide tab_engine_49, script hide tab_engine_50, script hide tab_engine_51, script hide tab_engine_52, script hide tab_engine_53, script hide tab_engine_54, script hide tab_engine_55, script hide tab_engine_56, script hide tab_engine_57, script hide tab_engine_58, script hide tab_engine_59, script hide tab_engine_60, script hide sh_mode, script hide sh_bal, script hide sh_corr, script hide tab_engine_61, script hide sh_harm, script hide tab_engine_62, script hide tab_engine_63, script hide sh_limit, script hide sh_clock, script hide tab_engine_64, script hide tab_engine_65, script hide tab_engine_66, script hide tab_engine_67, script hide tab_env_68, script hide tab_env_69, script hide tab_env_70, script hide tab_env_71, script hide ef_on, script hide ef_mode, script hide ef_range, script hide ef_sweep, script hide ef_peak, script hide ef_gain, script hide ef_att, script hide ef_rel, script hide ef_mix, script hide ef_out, script hide ef_to_l, script hide ef_to_h, script hide ef_to_b, script hide tab_env_72, script show tab_chain_7, script show tab_chain_8, script show tab_chain_9, script show tab_chain_10, script show c_order, script show tab_chain_11, script show key_listen, script show key_routing, script show tab_chain_12, script show tab_chain_13, script show tab_chain_14, script show tab_chain_15, script show tab_chain_16, script show blk_T_bg, script show blk_T_name, script show t_on, script show blk_T_l0, script show blk_T_m0, script show blk_T_l1, script show blk_T_m1, script show blk_T_grip, script show blk_O_bg, script show blk_O_name, script show o_on, script show blk_O_l0, script show blk_O_m0, script show blk_O_l1, script show blk_O_m1, script show blk_O_l2, script show blk_O_gr, script show blk_O_db, script show blk_O_grip, script show blk_V_bg, script show blk_V_name, script show v_on, script show blk_V_l0, script show blk_V_m0, script show blk_V_l1, script show blk_V_m1, script show blk_V_l2, script show blk_V_gr, script show blk_V_db, script show blk_V_grip, script show tab_chain_17, script show g_on, script show gate_meter, script show tab_chain_18, script show key_meter, script show tab_chain_19, script show tab_chain_20, script show edit_page, script show tab_chain_28, script show tab_chain_30, script show blk_T_hdr, script show blk_T_cap, script show blk_O_hdr, script show blk_O_cap, script show blk_V_hdr, script show blk_V_cap, script show blk_G_bg, script show blk_G_hdr, script show tab_chain_31, script show tab_chain_32, script show presetbtn_0, script show presetbtn_4, script show presetbtn_3",
+     "numinlets": 2,
+     "numoutlets": 1,
+     "outlettype": [
+      ""
+     ]
+    }
+   },
+   {
+    "box": {
+     "id": "obj-625",
+     "maxclass": "newobj",
+     "patching_rect": [
+      1580,
+      1530,
+      40,
+      22
+     ],
+     "text": "t b b",
+     "numinlets": 1,
+     "numoutlets": 2,
+     "outlettype": [
+      "bang",
+      "bang"
+     ]
+    }
+   },
+   {
+    "box": {
+     "id": "obj-626",
+     "maxclass": "message",
+     "patching_rect": [
+      1580,
+      1560,
+      200,
+      22
+     ],
+     "text": "script hide tab_bandpass_0, script hide tab_bandpass_1, script hide tab_bandpass_2, script hide tab_bandpass_3, script hide b_on, script hide b_model, script hide b_arch, script hide b_freq, script hide tab_bandpass_4, script hide b_bw, script hide b_q, script hide b_res, script hide b_drive, script hide b_comp, script hide b_mix, script hide tab_bandpass_5, script hide b_pos, script hide tab_bandpass_6, script hide tab_bandpass_27, script hide bpf_arch_glyph, script hide tab_chain_7, script hide tab_chain_8, script hide tab_chain_9, script hide tab_chain_10, script hide c_order, script hide preset_0, script hide preset_4, script hide preset_3, script hide tab_chain_11, script hide key_listen, script hide key_routing, script hide tab_chain_12, script hide tab_chain_13, script hide tab_chain_14, script hide tab_chain_15, script hide tab_chain_16, script hide blk_T_bg, script hide blk_T_name, script hide t_on, script hide blk_T_l0, script hide blk_T_m0, script hide blk_T_l1, script hide blk_T_m1, script hide blk_T_grip, script hide blk_O_bg, script hide blk_O_name, script hide o_on, script hide blk_O_l0, script hide blk_O_m0, script hide blk_O_l1, script hide blk_O_m1, script hide blk_O_l2, script hide blk_O_gr, script hide blk_O_db, script hide blk_O_grip, script hide blk_V_bg, script hide blk_V_name, script hide v_on, script hide blk_V_l0, script hide blk_V_m0, script hide blk_V_l1, script hide blk_V_m1, script hide blk_V_l2, script hide blk_V_gr, script hide blk_V_db, script hide blk_V_grip, script hide tab_chain_17, script hide g_on, script hide gate_meter, script hide tab_chain_18, script hide key_meter, script hide tab_chain_19, script hide tab_chain_20, script hide edit_page, script hide t_in, script hide t_drive, script hide t_bias, script hide t_tone, script hide t_mix, script hide t_out, script hide t_auto, script hide pg0_7, script hide o_in, script hide o_pr, script hide o_emph, script hide o_hpf, script hide o_link, script hide o_mix, script hide o_out, script hide o_mode, script hide pg1_8, script hide o_src, script hide pg1_10, script hide v_in, script hide v_thr, script hide v_rel, script hide v_hpf, script hide v_link, script hide v_mix, script hide v_out, script hide v_ratio, script hide v_att, script hide v_knee, script hide v_thrust, script hide v_type, script hide v_auto, script hide v_src, script hide g_thr, script hide g_att, script hide g_hold, script hide g_rel, script hide g_range, script hide g_hpf, script hide g_lpf, script hide pg3_7, script hide g_src, script hide pg3_9, script hide tab_chain_28, script hide tab_chain_30, script hide blk_T_hdr, script hide blk_T_cap, script hide blk_O_hdr, script hide blk_O_cap, script hide blk_V_hdr, script hide blk_V_cap, script hide blk_G_bg, script hide blk_G_hdr, script hide tab_chain_31, script hide tab_chain_32, script hide presetbtn_0, script hide presetbtn_4, script hide presetbtn_3, script hide v_det, script hide pg2_hw0, script hide pg2_hw1, script hide pg2_hw2, script hide pg2_hw3, script hide pg2_hw4, script hide pg2_hw5, script hide pg2_hw6, script hide pg2_hw7, script hide pg2_hw8, script hide pg2_hw9, script hide pg2_hw10, script hide pg2_hw11, script hide pg2_hw12, script hide pg2_hw13, script hide pg2_hw14, script hide pg2_hw15, script hide pg2_hw16, script hide pg2_hw17, script hide pg2_hw18, script hide pg2_hw19, script hide pg2_hw20, script hide tab_engine_33, script hide tab_engine_34, script hide tab_engine_35, script hide tab_engine_36, script hide tab_engine_37, script hide eng_mode, script hide tab_engine_38, script hide ovs_hi, script hide tab_engine_39, script hide tab_engine_40, script hide tab_engine_41, script hide os_now_filters, script hide tab_engine_42, script hide os_now_tube, script hide tab_engine_43, script hide tab_engine_44, script hide tab_engine_45, script hide tab_engine_46, script hide tab_engine_47, script hide tab_engine_48, script hide k35_circ, script hide tab_engine_49, script hide tab_engine_50, script hide tab_engine_51, script hide tab_engine_52, script hide tab_engine_53, script hide tab_engine_54, script hide tab_engine_55, script hide tab_engine_56, script hide tab_engine_57, script hide tab_engine_58, script hide tab_engine_59, script hide tab_engine_60, script hide sh_mode, script hide sh_bal, script hide sh_corr, script hide tab_engine_61, script hide sh_harm, script hide tab_engine_62, script hide tab_engine_63, script hide sh_limit, script hide sh_clock, script hide tab_engine_64, script hide tab_engine_65, script hide tab_engine_66, script hide tab_engine_67, script hide tab_env_68, script hide tab_env_69, script hide tab_env_70, script hide tab_env_71, script hide ef_on, script hide ef_mode, script hide ef_range, script hide ef_sweep, script hide ef_peak, script hide ef_gain, script hide ef_att, script hide ef_rel, script hide ef_mix, script hide ef_out, script hide ef_to_l, script hide ef_to_h, script hide ef_to_b, script hide tab_env_72, script show tab_routing_21, script show tab_routing_22, script show tab_routing_23, script show tab_routing_24, script show flt_route, script show route_flow, script show tab_routing_25, script show par_l, script show par_h, script show par_b, script show tab_routing_29, script show route_diagram",
+     "numinlets": 2,
+     "numoutlets": 1,
+     "outlettype": [
+      ""
+     ]
+    }
+   },
+   {
+    "box": {
+     "id": "obj-627",
+     "maxclass": "newobj",
+     "patching_rect": [
+      1620,
+      1530,
+      40,
+      22
+     ],
+     "text": "t b b",
+     "numinlets": 1,
+     "numoutlets": 2,
+     "outlettype": [
+      "bang",
+      "bang"
+     ]
+    }
+   },
+   {
+    "box": {
+     "id": "obj-628",
+     "maxclass": "message",
+     "patching_rect": [
+      1620,
+      1560,
+      200,
+      22
+     ],
+     "text": "script hide tab_bandpass_0, script hide tab_bandpass_1, script hide tab_bandpass_2, script hide tab_bandpass_3, script hide b_on, script hide b_model, script hide b_arch, script hide b_freq, script hide tab_bandpass_4, script hide b_bw, script hide b_q, script hide b_res, script hide b_drive, script hide b_comp, script hide b_mix, script hide tab_bandpass_5, script hide b_pos, script hide tab_bandpass_6, script hide tab_bandpass_27, script hide bpf_arch_glyph, script hide tab_chain_7, script hide tab_chain_8, script hide tab_chain_9, script hide tab_chain_10, script hide c_order, script hide preset_0, script hide preset_4, script hide preset_3, script hide tab_chain_11, script hide key_listen, script hide key_routing, script hide tab_chain_12, script hide tab_chain_13, script hide tab_chain_14, script hide tab_chain_15, script hide tab_chain_16, script hide blk_T_bg, script hide blk_T_name, script hide t_on, script hide blk_T_l0, script hide blk_T_m0, script hide blk_T_l1, script hide blk_T_m1, script hide blk_T_grip, script hide blk_O_bg, script hide blk_O_name, script hide o_on, script hide blk_O_l0, script hide blk_O_m0, script hide blk_O_l1, script hide blk_O_m1, script hide blk_O_l2, script hide blk_O_gr, script hide blk_O_db, script hide blk_O_grip, script hide blk_V_bg, script hide blk_V_name, script hide v_on, script hide blk_V_l0, script hide blk_V_m0, script hide blk_V_l1, script hide blk_V_m1, script hide blk_V_l2, script hide blk_V_gr, script hide blk_V_db, script hide blk_V_grip, script hide tab_chain_17, script hide g_on, script hide gate_meter, script hide tab_chain_18, script hide key_meter, script hide tab_chain_19, script hide tab_chain_20, script hide edit_page, script hide t_in, script hide t_drive, script hide t_bias, script hide t_tone, script hide t_mix, script hide t_out, script hide t_auto, script hide pg0_7, script hide o_in, script hide o_pr, script hide o_emph, script hide o_hpf, script hide o_link, script hide o_mix, script hide o_out, script hide o_mode, script hide pg1_8, script hide o_src, script hide pg1_10, script hide v_in, script hide v_thr, script hide v_rel, script hide v_hpf, script hide v_link, script hide v_mix, script hide v_out, script hide v_ratio, script hide v_att, script hide v_knee, script hide v_thrust, script hide v_type, script hide v_auto, script hide v_src, script hide g_thr, script hide g_att, script hide g_hold, script hide g_rel, script hide g_range, script hide g_hpf, script hide g_lpf, script hide pg3_7, script hide g_src, script hide pg3_9, script hide tab_chain_28, script hide tab_chain_30, script hide blk_T_hdr, script hide blk_T_cap, script hide blk_O_hdr, script hide blk_O_cap, script hide blk_V_hdr, script hide blk_V_cap, script hide blk_G_bg, script hide blk_G_hdr, script hide tab_chain_31, script hide tab_chain_32, script hide presetbtn_0, script hide presetbtn_4, script hide presetbtn_3, script hide v_det, script hide pg2_hw0, script hide pg2_hw1, script hide pg2_hw2, script hide pg2_hw3, script hide pg2_hw4, script hide pg2_hw5, script hide pg2_hw6, script hide pg2_hw7, script hide pg2_hw8, script hide pg2_hw9, script hide pg2_hw10, script hide pg2_hw11, script hide pg2_hw12, script hide pg2_hw13, script hide pg2_hw14, script hide pg2_hw15, script hide pg2_hw16, script hide pg2_hw17, script hide pg2_hw18, script hide pg2_hw19, script hide pg2_hw20, script hide tab_routing_21, script hide tab_routing_22, script hide tab_routing_23, script hide tab_routing_24, script hide flt_route, script hide route_flow, script hide tab_routing_25, script hide par_l, script hide par_h, script hide par_b, script hide tab_routing_26, script hide tab_routing_29, script hide route_diagram, script hide tab_env_68, script hide tab_env_69, script hide tab_env_70, script hide tab_env_71, script hide ef_on, script hide ef_mode, script hide ef_range, script hide ef_sweep, script hide ef_peak, script hide ef_gain, script hide ef_att, script hide ef_rel, script hide ef_mix, script hide ef_out, script hide ef_to_l, script hide ef_to_h, script hide ef_to_b, script hide tab_env_72, script show tab_engine_33, script show tab_engine_34, script show tab_engine_35, script show tab_engine_36, script show tab_engine_37, script show eng_mode, script show tab_engine_38, script show ovs_hi, script show tab_engine_39, script show tab_engine_40, script show tab_engine_41, script show os_now_filters, script show tab_engine_42, script show os_now_tube, script show tab_engine_43, script show tab_engine_44, script show tab_engine_45, script show tab_engine_46, script show tab_engine_47, script show tab_engine_48, script show k35_circ, script show tab_engine_49, script show tab_engine_50, script show tab_engine_51, script show tab_engine_52, script show tab_engine_53, script show tab_engine_54, script show tab_engine_55, script show tab_engine_56, script show tab_engine_57, script show tab_engine_58, script show tab_engine_59, script show tab_engine_60, script show sh_mode, script show sh_bal, script show sh_corr, script show tab_engine_61, script show sh_harm, script show tab_engine_62, script show tab_engine_63, script show sh_limit, script show sh_clock, script show tab_engine_64, script show tab_engine_65, script show tab_engine_66, script show tab_engine_67",
+     "numinlets": 2,
+     "numoutlets": 1,
+     "outlettype": [
+      ""
+     ]
+    }
+   },
+   {
+    "box": {
+     "id": "obj-629",
+     "maxclass": "newobj",
+     "patching_rect": [
+      1660,
+      1530,
+      40,
+      22
+     ],
+     "text": "t b b",
+     "numinlets": 1,
+     "numoutlets": 2,
+     "outlettype": [
+      "bang",
+      "bang"
+     ]
+    }
+   },
+   {
+    "box": {
+     "id": "obj-630",
+     "maxclass": "message",
+     "patching_rect": [
+      1660,
+      1560,
+      200,
+      22
+     ],
+     "text": "script hide tab_bandpass_0, script hide tab_bandpass_1, script hide tab_bandpass_2, script hide tab_bandpass_3, script hide b_on, script hide b_model, script hide b_arch, script hide b_freq, script hide tab_bandpass_4, script hide b_bw, script hide b_q, script hide b_res, script hide b_drive, script hide b_comp, script hide b_mix, script hide tab_bandpass_5, script hide b_pos, script hide tab_bandpass_6, script hide tab_bandpass_27, script hide bpf_arch_glyph, script hide tab_chain_7, script hide tab_chain_8, script hide tab_chain_9, script hide tab_chain_10, script hide c_order, script hide preset_0, script hide preset_4, script hide preset_3, script hide tab_chain_11, script hide key_listen, script hide key_routing, script hide tab_chain_12, script hide tab_chain_13, script hide tab_chain_14, script hide tab_chain_15, script hide tab_chain_16, script hide blk_T_bg, script hide blk_T_name, script hide t_on, script hide blk_T_l0, script hide blk_T_m0, script hide blk_T_l1, script hide blk_T_m1, script hide blk_T_grip, script hide blk_O_bg, script hide blk_O_name, script hide o_on, script hide blk_O_l0, script hide blk_O_m0, script hide blk_O_l1, script hide blk_O_m1, script hide blk_O_l2, script hide blk_O_gr, script hide blk_O_db, script hide blk_O_grip, script hide blk_V_bg, script hide blk_V_name, script hide v_on, script hide blk_V_l0, script hide blk_V_m0, script hide blk_V_l1, script hide blk_V_m1, script hide blk_V_l2, script hide blk_V_gr, script hide blk_V_db, script hide blk_V_grip, script hide tab_chain_17, script hide g_on, script hide gate_meter, script hide tab_chain_18, script hide key_meter, script hide tab_chain_19, script hide tab_chain_20, script hide edit_page, script hide t_in, script hide t_drive, script hide t_bias, script hide t_tone, script hide t_mix, script hide t_out, script hide t_auto, script hide pg0_7, script hide o_in, script hide o_pr, script hide o_emph, script hide o_hpf, script hide o_link, script hide o_mix, script hide o_out, script hide o_mode, script hide pg1_8, script hide o_src, script hide pg1_10, script hide v_in, script hide v_thr, script hide v_rel, script hide v_hpf, script hide v_link, script hide v_mix, script hide v_out, script hide v_ratio, script hide v_att, script hide v_knee, script hide v_thrust, script hide v_type, script hide v_auto, script hide v_src, script hide g_thr, script hide g_att, script hide g_hold, script hide g_rel, script hide g_range, script hide g_hpf, script hide g_lpf, script hide pg3_7, script hide g_src, script hide pg3_9, script hide tab_chain_28, script hide tab_chain_30, script hide blk_T_hdr, script hide blk_T_cap, script hide blk_O_hdr, script hide blk_O_cap, script hide blk_V_hdr, script hide blk_V_cap, script hide blk_G_bg, script hide blk_G_hdr, script hide tab_chain_31, script hide tab_chain_32, script hide presetbtn_0, script hide presetbtn_4, script hide presetbtn_3, script hide v_det, script hide pg2_hw0, script hide pg2_hw1, script hide pg2_hw2, script hide pg2_hw3, script hide pg2_hw4, script hide pg2_hw5, script hide pg2_hw6, script hide pg2_hw7, script hide pg2_hw8, script hide pg2_hw9, script hide pg2_hw10, script hide pg2_hw11, script hide pg2_hw12, script hide pg2_hw13, script hide pg2_hw14, script hide pg2_hw15, script hide pg2_hw16, script hide pg2_hw17, script hide pg2_hw18, script hide pg2_hw19, script hide pg2_hw20, script hide tab_routing_21, script hide tab_routing_22, script hide tab_routing_23, script hide tab_routing_24, script hide flt_route, script hide route_flow, script hide tab_routing_25, script hide par_l, script hide par_h, script hide par_b, script hide tab_routing_26, script hide tab_routing_29, script hide route_diagram, script hide tab_engine_33, script hide tab_engine_34, script hide tab_engine_35, script hide tab_engine_36, script hide tab_engine_37, script hide eng_mode, script hide tab_engine_38, script hide ovs_hi, script hide tab_engine_39, script hide tab_engine_40, script hide tab_engine_41, script hide os_now_filters, script hide tab_engine_42, script hide os_now_tube, script hide tab_engine_43, script hide tab_engine_44, script hide tab_engine_45, script hide tab_engine_46, script hide tab_engine_47, script hide tab_engine_48, script hide k35_circ, script hide tab_engine_49, script hide tab_engine_50, script hide tab_engine_51, script hide tab_engine_52, script hide tab_engine_53, script hide tab_engine_54, script hide tab_engine_55, script hide tab_engine_56, script hide tab_engine_57, script hide tab_engine_58, script hide tab_engine_59, script hide tab_engine_60, script hide sh_mode, script hide sh_bal, script hide sh_corr, script hide tab_engine_61, script hide sh_harm, script hide tab_engine_62, script hide tab_engine_63, script hide sh_limit, script hide sh_clock, script hide tab_engine_64, script hide tab_engine_65, script hide tab_engine_66, script hide tab_engine_67, script show tab_env_68, script show tab_env_69, script show tab_env_70, script show tab_env_71, script show ef_on, script show ef_mode, script show ef_range, script show ef_sweep, script show ef_peak, script show ef_gain, script show ef_att, script show ef_rel, script show ef_mix, script show ef_out, script show ef_to_l, script show ef_to_h, script show ef_to_b, script show tab_env_72",
      "numinlets": 2,
      "numoutlets": 1,
      "outlettype": [
@@ -32270,6 +32926,210 @@
      ],
      "destination": [
       "obj-296",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-619",
+      0
+     ],
+     "destination": [
+      "obj-620",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-620",
+      0
+     ],
+     "destination": [
+      "obj-621",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-621",
+      1
+     ],
+     "destination": [
+      "obj-622",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-622",
+      0
+     ],
+     "destination": [
+      "obj-142",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-620",
+      1
+     ],
+     "destination": [
+      "obj-623",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-623",
+      1
+     ],
+     "destination": [
+      "obj-624",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-624",
+      0
+     ],
+     "destination": [
+      "obj-142",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-623",
+      0
+     ],
+     "destination": [
+      "obj-236",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-620",
+      2
+     ],
+     "destination": [
+      "obj-625",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-625",
+      1
+     ],
+     "destination": [
+      "obj-626",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-626",
+      0
+     ],
+     "destination": [
+      "obj-142",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-620",
+      3
+     ],
+     "destination": [
+      "obj-627",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-627",
+      1
+     ],
+     "destination": [
+      "obj-628",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-628",
+      0
+     ],
+     "destination": [
+      "obj-142",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-620",
+      4
+     ],
+     "destination": [
+      "obj-629",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-629",
+      1
+     ],
+     "destination": [
+      "obj-630",
+      0
+     ]
+    }
+   },
+   {
+    "patchline": {
+     "source": [
+      "obj-630",
+      0
+     ],
+     "destination": [
+      "obj-142",
       0
      ]
     }

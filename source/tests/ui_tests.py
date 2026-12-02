@@ -60,7 +60,13 @@ check("jsui controls annotated", all(b.get("annotation") for b in B if b["maxcla
 
 # 3 layout: bounds + no overlapping interactive controls (per edit page / chain order)
 W = P["devicewidth"]
-vis = [b for b in B if b.get("presentation") and not (b.get("hidden") and not b.get("varname", "").startswith("pg") and not b.get("parameter_enable"))]
+# v1.6 core + tabbed panel: an object shown by a section tab counts as visible; tabs may overlap each other,
+# never the core (the filters) or another object in the same tab
+_TP = os.path.join(ROOT, "build", "device", "tabs.json")
+TABMAP = json.load(open(_TP)) if os.path.exists(_TP) else {"members": {}, "shown": {}}
+tab_of = {v: t for t, vs in TABMAP["members"].items() for v in vs}
+tab_shown = {v for vs in TABMAP["shown"].values() for v in vs}
+vis = [b for b in B if b.get("presentation") and (b.get("varname") in tab_shown or not (b.get("hidden") and not b.get("varname", "").startswith("pg") and not b.get("parameter_enable")))]
 oob = [b.get("varname", b["id"]) for b in vis if (r := b["presentation_rect"]) and (r[0] < 0 or r[1] < 0 or r[0] + r[2] > W + 0.01 or r[1] + r[3] > T.H + 0.01)]
 check("all presented objects inside the device (w=%d, h=169)" % W, not oob, ", ".join(map(str, oob[:5])))
 INTER = {"live.dial", "live.tab", "live.text", "live.menu", "live.slider", "live.routing", "live.numbox"}
@@ -69,13 +75,36 @@ def page_of(b):
     if b.get("parameter_enable") and vn[:2] in ("t_", "o_", "v_", "g_") and not vn.endswith("_on"):
         return "tovg".index(vn[0])
     m = re.match(r"pg(\d)_", vn); return int(m.group(1)) if m else None
-ctrls = [b for b in vis if (b["maxclass"] in INTER and not (b.get("hidden") and page_of(b) is None)) or b.get("filename") == "df_button.js"]
+ctrls = [b for b in vis if (b["maxclass"] in INTER and not (b.get("hidden") and page_of(b) is None and b.get("varname") not in tab_shown)) or b.get("filename") == "df_button.js"]
 def ov(a, b):
     r, s = a["presentation_rect"], b["presentation_rect"]
     return r[0] < s[0] + s[2] - 0.5 and s[0] < r[0] + r[2] - 0.5 and r[1] < s[1] + s[3] - 0.5 and s[1] < r[1] + r[3] - 0.5
 bad = [(a.get("varname"), b.get("varname")) for a, b in itertools.combinations(ctrls, 2)
-       if ov(a, b) and (page_of(a) is None or page_of(b) is None or page_of(a) == page_of(b))]
-check("no two interactive controls overlap (each edit page)", not bad, str(bad[:4]))
+       if ov(a, b) and (page_of(a) is None or page_of(b) is None or page_of(a) == page_of(b))
+       and (tab_of.get(a.get("varname")) is None or tab_of.get(b.get("varname")) is None
+            or tab_of.get(a.get("varname")) == tab_of.get(b.get("varname")))]
+check("no two interactive controls overlap (each section tab and edit page)", not bad, str(bad[:4]))
+# v1.6 tabbed panel: narrow device; every object right of the core in exactly one tab; each tab's selector message
+# hides every other tab and shows its own; CHAIN re-sends the edit page (its own page logic)
+if TABMAP.get("tabs"):
+    core_right = 702
+    right = [b for b in B if b.get("presentation") and b["presentation_rect"][0] >= core_right and b.get("varname") != TABMAP["selector"]
+             and not (b["maxclass"] == "panel" and b["presentation_rect"][0] <= core_right)]
+    untabbed = [b.get("varname", b["id"]) for b in right if b.get("varname") not in tab_of and b["presentation_rect"][0] >= core_right + 72]
+    sel_ok = True
+    for t in TABMAP["tabs"]:
+        mt = [b["text"] for b in B if b["maxclass"] == "message" and TABMAP["shown"][t] and f"script show {TABMAP['shown'][t][0]}," in b.get("text", "") + ","]
+        if not mt:
+            sel_ok = False; continue
+        others = {v for u, vs in TABMAP["members"].items() if u != t for v in vs}
+        sel_ok &= all(f"script hide {v}" in mt[0] for v in others) and all(f"script show {v}" in mt[0] for v in TABMAP["shown"][t])
+    ep = next(b for b in B if b.get("varname") == "edit_page")["id"]
+    re_sent = any(l["patchline"]["destination"][0] == ep and byid[l["patchline"]["source"][0]].get("text") == "t b b" for l in P["lines"])
+    check("v1.6 core + tabbed panel: device <= 1600 px, every object right of the core belongs to one tab, each tab shows "
+          "itself and hides the rest, CHAIN re-sends the edit page",
+          W <= 1600 and not untabbed and sel_ok and re_sent,
+          f"width {W:.0f}, objects per tab: " + ", ".join(f"{t} {len(TABMAP['members'][t])}" for t in TABMAP["tabs"])
+          + (f"; untabbed {untabbed[:4]}" if untabbed else "") + ("" if re_sent else "; edit page not re-sent"))
 # chain block positions for all six orders (from the scripting messages)
 blocks_ok = True
 msgs = [b["text"] for b in B if b["maxclass"] == "message" and b.get("text", "").startswith("script sendbox")]

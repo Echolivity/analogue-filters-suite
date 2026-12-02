@@ -1009,6 +1009,92 @@ for state in (0, 1):
         connect(_sl, state, _m, 0)
         connect(_m, 0, BID(vn), 0)
 
+# ------------------------------------------------- v1.6: core + tabbed panel (device width 2748 -> about 1580 px)
+# The LPF / DUB FILTER / HPF core stays visible. Every section to its right (BAND-PASS, PROCESSING CHAIN, FILTER
+# ROUTING, ENGINE + K35 + SHERMAN, ENVELOPE FILTER) moves to one shared position and is switched by a vertical
+# selector, like the chain's TUBE / OPTO / VCA / GATE pages. Only presentation changes: ids, parameters and
+# connections are untouched (compat: presentation_rect / hidden are UI keys; varnames are added only where an
+# object had none, and only to non-parameter objects; the chain's "script sendbox" moves are shifted by the
+# same offset). The chain's own page logic (edit_page) is re-sent when the CHAIN tab opens.
+TABS = [("BAND-PASS", BX - 2, CX - 2), ("CHAIN", CX - 2, RX - 2), ("ROUTING", RX - 2, EX - 2),
+        ("ENGINE", EX - 2, FX - 2), ("ENV FILTER", FX - 2, W_TOTAL + 1)]
+TSX = BX                    # selector column x
+PX = BX + 74                # where every tab's section starts (its left panel edge is PX - 2)
+_all = [b["box"] for b in boxes]
+_managed = set()            # objects the existing page logic shows / hides
+for bb in _all:
+    if bb["maxclass"] == "message" and str(bb.get("text", "")).startswith("script "):
+        for cmd in bb["text"].split(","):
+            w_ = cmd.split()
+            if len(w_) >= 3 and w_[1] in ("show", "hide"):
+                _managed.add(w_[2])
+tab_members = {t[0]: [] for t in TABS}
+tab_show = {t[0]: [] for t in TABS}
+_named = 0
+for bb in _all:
+    r = bb.get("presentation_rect")
+    if not bb.get("presentation") or not r:
+        continue
+    for name, x0, x1 in TABS:
+        if x0 <= r[0] < x1:
+            dxs = PX - 2 - x0
+            r[0] = r[0] + dxs
+            if not bb.get("varname"):
+                assert not bb.get("parameter_enable")
+                bb["varname"] = f"tab_{name.split()[0].replace('-', '').lower()}_{_named}"
+                _named += 1
+            tab_members[name].append(bb["varname"])
+            if not bb.get("hidden") and bb["varname"] not in _managed:
+                tab_show[name].append(bb["varname"])
+            if name != TABS[0][0]:
+                bb["hidden"] = 1
+            break
+# the chain's reorder messages move blocks to absolute positions: shift them with the CHAIN section
+_dxc = PX - 2 - (CX - 2)
+for bb in _all:
+    if bb["maxclass"] == "message" and str(bb.get("text", "")).startswith("script sendbox"):
+        cmds = []
+        for cmd in bb["text"].split(","):
+            w_ = cmd.split()
+            if len(w_) >= 8 and w_[3] == "presentation_rect":
+                w_[4] = str(int(float(w_[4])) + _dxc) if float(w_[4]).is_integer() else str(float(w_[4]) + _dxc)
+            cmds.append(" ".join(w_))
+        bb["text"] = ", ".join(cmds)
+# device background and width
+W_TOTAL = PX + CW + 4
+for bb in _all:
+    if bb["maxclass"] == "panel" and bb.get("presentation_rect", [1])[0] == 0 and bb["presentation_rect"][2] > W_TOTAL:
+        bb["presentation_rect"][2] = W_TOTAL
+# background behind the whole tab area (moved to the front of the box list so it draws behind every section)
+_bgp = panel([TSX - 2, 0, W_TOTAL - TSX + 2, H], BG, rounded=0)
+_bgi = next(k for k, b in enumerate(boxes) if b["box"]["id"] == _bgp)
+boxes.insert(0, boxes.pop(_bgi))
+# selector column
+panel([TSX - 2, 0, 74, H], BG, rounded=0)
+panel([TSX + 1, 4, 68, H - 8], PANEL, rounded=4)
+comment("SECTION", [TSX + 4, 6, 64, 14], T.TEXT, T.F_TITLE, 1)
+tsel = box("live.tab", [1500, 1400, 70, 90], [TSX + 4, 26, 64, 100], numinlets=1, numoutlets=3,
+           outlettype=["", "", "float"], parameter_enable=0, num_lines_patching=5, num_lines_presentation=5,
+           fontsize=7.5, fontface=1, **SEG_COLOURS, varname="panel_tab")
+_tb = next(b["box"] for b in boxes if b["box"]["id"] == tsel)
+_tb["saved_attribute_attributes"] = {"valueof": {"parameter_enum": [t[0] for t in TABS], "parameter_mmax": len(TABS) - 1}}
+tsel_e = newobj("sel " + " ".join(str(i) for i in range(len(TABS))), [1500, 1500, 120, 22], 1, len(TABS) + 1,
+                ["bang"] * len(TABS) + [""])
+connect(tsel, 0, tsel_e, 0)
+for i, (name, _, _) in enumerate(TABS):
+    cmds = [f"script hide {v}" for t, vs in tab_members.items() if t != name for v in vs]
+    cmds += [f"script show {v}" for v in tab_show[name]]
+    tr = newobj("t b b", [1500 + 40 * i, 1530, 40, 22], 1, 2, ["bang", "bang"])
+    connect(tsel_e, i, tr, 0)
+    mm = box("message", [1500 + 40 * i, 1560, 200, 22], text=", ".join(cmds), numinlets=2, numoutlets=1, outlettype=[""])
+    connect(tr, 1, mm, 0)
+    connect(mm, 0, thisp, 0)
+    if name == "CHAIN":
+        connect(tr, 0, edit, 0)      # re-send the TUBE / OPTO / VCA / GATE page so its own show / hide applies
+INFO.UI_DESC["panel_tab"] = ("Section", "Shows one section at a time to the right of the filters: band-pass, "
+                             "processing chain, filter routing, engine / K35 / Sherman options, or envelope filter.")
+TAB_MAP = {"tabs": [t[0] for t in TABS], "members": tab_members, "shown": tab_show, "selector": "panel_tab"}
+
 # Info View / hint text on every parameter and on the jsui controls
 for b in boxes:
     bb = b["box"]
@@ -1092,4 +1178,6 @@ for f in sorted(os.listdir(os.path.join(HERE, "jsui"))):
         shutil.copy(os.path.join(HERE, "jsui", f), os.path.join(out_dir, f))
 with open(os.path.join(out_dir, "ui_availability.json"), "w") as f:
     json.dump(AVAIL, f, indent=1)
+with open(os.path.join(out_dir, "tabs.json"), "w") as f:
+    json.dump(TAB_MAP, f, indent=1)
 print(f"boxes {len(boxes)}, lines {len(lines)}, parameters {len(param_ids)}, amxd {len(amxd)} bytes")

@@ -92,8 +92,8 @@
   "passed": 29
  },
  "ui_checks": {
-  "total": 47,
-  "passed": 47
+  "total": 48,
+  "passed": 48
  },
  "fs4_lpf": "882 runs, worst 4.0 dBFS"
 }

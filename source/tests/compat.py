@@ -27,6 +27,8 @@ UI_TEXT = {"comment"}
 def ui_key_ok(b, k):
     if k in UI_KEYS or k.endswith("color"):
         return True
+    if k == "varname" and not b.get("varname") and not b.get("parameter_enable"):
+        return True   # v1.6 tabbed panel: a scripting name given to a previously unnamed label / panel (holds no state)
     if k == "text" and b.get("maxclass") in UI_TEXT:
         return True
     if k == "text" and b.get("maxclass") == "message" and str(b.get("text", "")).startswith("script "):

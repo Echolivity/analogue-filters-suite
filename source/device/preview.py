@@ -30,6 +30,7 @@ for a in args:
     if "=" in a and not a.startswith("--"):
         k, v = a.split("="); state[k] = float(v)
 page = int(state.pop("_page", 0)) if "_page" in state else 0
+tab = int(state.pop("_tab", 0)) if "_tab" in state else 0
 
 # availability at this state (same rules the patch evaluates)
 dim = set()
@@ -54,7 +55,24 @@ pages = {"TUBE": "t_", "OPTO": "o_", "VCA": "v_", "GATE": "g_"}
 cur_page = ["t_", "o_", "v_", "g_"][page]
 
 
+_tabs_path = os.path.join(BUILD, "tabs.json")
+TABS = json.load(open(_tabs_path)) if os.path.exists(_tabs_path) else None
+_tab_of = {v: t for t, vs in (TABS["members"].items() if TABS else []) for v in vs}
+cur_tab = TABS["tabs"][tab] if TABS else None
+
+
 def visible(b):
+    vn0 = b.get("varname", "")
+    if TABS and vn0 in _tab_of:
+        if _tab_of[vn0] != cur_tab:
+            return False
+        if vn0 in TABS["shown"][cur_tab]:
+            return True
+        return _visible(dict(b, hidden=1))   # managed by the chain's own page logic
+    return _visible(b)
+
+
+def _visible(b):
     if b.get("hidden"):
         vn = b.get("varname", "")
         # edit-page objects are hidden until their page is selected
@@ -160,7 +178,7 @@ for b in order:
         else:
             items = [b["text"]]
         n = len(items)
-        ini = state.get(vn, sav.get("parameter_initial", [0])[0]) if sav.get("parameter_initial") else (page if vn == "edit_page" else 0)
+        ini = state.get(vn, sav.get("parameter_initial", [0])[0]) if sav.get("parameter_initial") else (page if vn == "edit_page" else (tab if vn == "panel_tab" else 0))
         vert = mc == "live.tab" and b.get("num_lines_presentation", 1) > 1
         onc = AMBER_DIM if off else c(b.get("activebgoncolor", b.get("bgoncolor")))
         offc = c(b.get("activebgcolor", b.get("bgcolor")))
