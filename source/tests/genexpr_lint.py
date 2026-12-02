@@ -47,11 +47,14 @@ def tokens(s):
 def split_functions(toks):
     """Returns (globals_decl_names, functions{name:(params, body_tokens)}, main_tokens)."""
     funcs, main, gdecl = {}, [], set()
+    global ORDER
+    ORDER = []      # ("decl" | "func" | "stmt", name) in source order
     i = 0
     while i < len(toks):
         k, v, ln = toks[i]
         if k == "id" and v in ("History", "Param", "Buffer", "Data", "Delay"):
             gdecl.add(toks[i + 1][1])
+            ORDER.append(("decl", toks[i + 1][1]))
             while toks[i][1] != ";":
                 i += 1
             i += 1
@@ -79,8 +82,11 @@ def split_functions(toks):
                     if depth == 0:
                         break
                 funcs[v] = (params, body)
+                ORDER.append(("func", v))
                 i = b
                 continue
+        if not ORDER or ORDER[-1][0] != "stmt":
+            ORDER.append(("stmt", v))
         main.append(toks[i])
         i += 1
     return gdecl, funcs, main
@@ -175,6 +181,12 @@ def main(path, base):
     code = open(path).read()
     toks, gdecl, funcs, main_t = analyse(code)
     issues = []
+    # gen~: "function definitions must precede all statements" -- Param / History declarations count as statements
+    first_other = next((k for k, (kind, _) in enumerate(ORDER) if kind != "func"), len(ORDER))
+    late = [nm for kind, nm in ORDER[first_other:] if kind == "func"]
+    if late:
+        issues.append(f"function definitions after a declaration or statement (gen~ rejects the codebox): {late[:5]}"
+                      + (f" (+{len(late) - 5} more)" if len(late) > 5 else ""))
     builtins = {"in1", "in2", "in3", "in4", "samplerate", "vectorsize"} | {f"out{i}" for i in range(1, 64)}
     known = gdecl | builtins | set(funcs)
     for name, (params, body) in funcs.items():
