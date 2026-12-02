@@ -1,44 +1,50 @@
-<p align="center">
-  <img src="docs/media/hero.png" alt="Dub Filter: the full Max for Live device panel" width="100%">
-</p>
+<div align="center">
 
-<h3 align="center">A dub mixing filter in the Ariwa tradition, built from real circuit analysis.</h3>
+# DUB FILTER
 
-<p align="center">
+### A circuit-inspired dub mixing filter for Ableton Live 12
+
+**Shape the low end. Sweep the mids. Ride the feedback.**
+
+<img src="docs/media/hero.png" alt="Dub Filter — full Max for Live device panel" width="100%">
+
+<p>
   <img alt="Ableton Live 12" src="https://img.shields.io/badge/Ableton%20Live-12-f2a03a?style=flat-square&labelColor=211f1d">
   <img alt="Max for Live" src="https://img.shields.io/badge/Max%20for%20Live-gen~-f2a03a?style=flat-square&labelColor=211f1d">
-<!-- facts:badges -->
   <img alt="Version" src="https://img.shields.io/badge/Version-1.6.0-ece4d4?style=flat-square&labelColor=211f1d">
   <img alt="DSP tests" src="https://img.shields.io/badge/DSP%20tests-99%2F99-ece4d4?style=flat-square&labelColor=211f1d">
   <img alt="v1.6 tests" src="https://img.shields.io/badge/v1.6%20tests-29%2F29-ece4d4?style=flat-square&labelColor=211f1d">
   <img alt="UI tests" src="https://img.shields.io/badge/UI%20tests-47%2F47-ece4d4?style=flat-square&labelColor=211f1d">
-<!-- /facts:badges -->
   <img alt="Live status" src="https://img.shields.io/badge/in--Live%20testing-pending-6b4a24?style=flat-square&labelColor=211f1d">
-  <img alt="Licence" src="https://img.shields.io/badge/licence-proprietary-6b4a24?style=flat-square&labelColor=211f1d">
 </p>
 
-<p align="center">
-  <a href="#quick-start">Quick start</a> ·
-  <a href="#the-instrument">The instrument</a> ·
-  <a href="#signal-flow">Signal flow</a> ·
-  <a href="#classic-moves">Classic moves</a> ·
-  <a href="#documentation">Docs</a> ·
-  <a href="#building-from-source">Build</a> ·
-  <a href="#status">Status</a>
-</p>
+[**Quick start**](#quick-start) · [The instrument](#the-instrument) · [Signal flow](#signal-flow) · [Classic moves](#classic-moves) · [Documentation](#documentation) · [Validation](#status)
+
+</div>
 
 ---
 
-The device is made for the big resonant low-pass sweep, the sudden bass drop and instant return, and the screaming feedback ride, all with hands-on control.
-<!-- facts:intro_counts -->
-It has three filter engines with 17 analogue-inspired models between them (7 low-pass, 5 high-pass, 5 band-pass), which you can route in series, in parallel or both, plus an envelope filter after the Mu-Tron III.
-<!-- /facts:intro_counts -->
-After them comes a reorderable chain of tube, opto and VCA dynamics, with a gate and an external sidechain.
+Dub Filter is a hands-on mixing instrument for dub, built around **three filter engines and a reorderable dynamics chain**. Go from a deep resonant low-pass sweep to a sudden bass cut, a narrow band-pass accent or a screaming feedback ride — without leaving the panel.
 
-- **Real models, no substitution.** Each model runs its own engine. Where a schematic or published circuit analysis exists, the model is built from it, and at low levels matches that circuit's analogue transfer function to within 0.05 dB. How close each model is to its hardware, and what is still behavioural, is graded in the [fidelity scorecard](docs/dsp-audit/HARDWARE_FIDELITY_SCORECARD.md).
-- **Click-free while playing.** Every control is smoothed per sample. Changes of model, slope, order, routing and chain order crossfade.
-- **Transparent when open.** With the LPF fully up and the HPF fully down, the stage crossfades to the dry signal.
-- **Sets and automation keep working.** Each release is checked so that Live Sets, presets, automation and MIDI maps from earlier versions load unchanged.
+<div align="center">
+
+| **17 filter models** | **3 routing modes** | **3 dynamics processors** | **External sidechain** |
+|:---:|:---:|:---:|:---:|
+| 7 LP · 5 HP · 5 BP | Series · Parallel · Hybrid | Tube · Opto · VCA | Opto · VCA · Gate |
+
+</div>
+
+### Built around the sound, not a pile of presets
+
+- **Circuit-informed filter models.** Each model has its own engine. Where schematics or published circuit analysis exist, the implementation is derived from them; low-level transfer functions match the reference circuits within 0.05 dB. Hardware fidelity is graded in the [scorecard](docs/dsp-audit/HARDWARE_FIDELITY_SCORECARD.md).
+- **A real routing choice.** Run LPF, HPF and BPF in series, parallel or hybrid, with selectable BPF placement.
+- **A movable colour chain.** Reorder TUBE, OPTO and VCA in any of six permutations, then use the gate and external sidechain.
+- **Designed for live moves.** Per-sample smoothing and crossfades keep model, slope, routing and chain changes click-free.
+- **A transparent bypass point.** Fully open LPF and fully closed HPF crossfade the filter stage to dry.
+
+> **Development status:** 1.6.0. The offline suites currently report 99/99 DSP checks, 29/29 v1.6 engine checks and 47/47 UI checks. **The device has not yet been compiled in Max or opened in Live.** Offline results do not establish host compatibility; follow the in-Live checklists under [Status](#status).
+
+---
 
 ## Quick start
 
