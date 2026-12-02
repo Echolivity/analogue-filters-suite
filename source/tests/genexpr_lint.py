@@ -187,6 +187,21 @@ def main(path, base):
     if late:
         issues.append(f"function definitions after a declaration or statement (gen~ rejects the codebox): {late[:5]}"
                       + (f" (+{len(late) - 5} more)" if len(late) > 5 else ""))
+    # gen~ (Max 8.6) also fails with "gen2.dsp.Model:1455: assertion failed" on a user function called inside an
+    # if / while condition (isolated in Live with tools/gen_diag.py): call it first, then test the variable
+    src_ = strip_comments(code)
+    for kw in ("if", "while"):
+        for mm_ in re.finditer(r"\b" + kw + r"\s*\(", src_):
+            j, depth, cond = mm_.end(), 1, ""
+            while depth and j < len(src_):
+                ch = src_[j]
+                depth += (ch == "(") - (ch == ")")
+                cond += ch
+                j += 1
+            called = [f_ for f_ in funcs if re.search(r"\b" + f_ + r"\s*\(", cond)]
+            if called:
+                ln_ = src_[:mm_.start()].count("\n") + 1
+                issues.append(f"line {ln_}: function {called[0]} called inside an {kw} condition (gen~ rejects the codebox)")
     builtins = {"in1", "in2", "in3", "in4", "samplerate", "vectorsize"} | {f"out{i}" for i in range(1, 64)}
     known = gdecl | builtins | set(funcs)
     for name, (params, body) in funcs.items():

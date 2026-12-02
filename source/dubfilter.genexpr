@@ -7438,7 +7438,8 @@ if (abs(dz_v_mkk - H_dz_v_mkk) > 0.000001) {
 			mhi = -18.0;
 			for (k = 0; k < 30; k += 1) {
 				mm = 0.5 * (mlo + mhi);
-				if (mm - -18.0 - f_k225(mm - dz_v_thz, v_c, v_x0, v_ak, v_rz) > 0) {
+				mg = f_k225(mm - dz_v_thz, v_c, v_x0, v_ak, v_rz);
+				if (mm - -18.0 - mg > 0) {
 					mhi = mm;
 				} else {
 					mlo = mm;

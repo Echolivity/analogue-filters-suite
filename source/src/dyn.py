@@ -291,7 +291,10 @@ def emit_controls(w, G):
     w(f"			mhi = {V_AUTO_REF_DBFS!r};")
     w("			for (k = 0; k < 30; k += 1) {")
     w("				mm = 0.5 * (mlo + mhi);")
-    w(f"				if (mm - {V_AUTO_REF_DBFS!r} - f_k225(mm - dz_v_thz, v_c, v_x0, v_ak, v_rz) > 0) {{")
+    # the call is hoisted out of the if-condition: gen~ fails to compile a function call inside an if-condition
+    # ("gen2.dsp.Model:1455: assertion failed", isolated in Live with tools/gen_diag.py)
+    w("				mg = f_k225(mm - dz_v_thz, v_c, v_x0, v_ak, v_rz);")
+    w(f"				if (mm - {V_AUTO_REF_DBFS!r} - mg > 0) {{")
     w("					mhi = mm;")
     w("				} else {")
     w("					mlo = mm;")
