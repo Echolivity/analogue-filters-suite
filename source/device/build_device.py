@@ -1046,8 +1046,9 @@ for bb in _all:
             tab_members[name].append(bb["varname"])
             if not bb.get("hidden") and bb["varname"] not in _managed:
                 tab_show[name].append(bb["varname"])
-            if name != TABS[0][0]:
-                bb["hidden"] = 1
+            if name != TABS[0][0] and bb["maxclass"] != "live.routing":
+                bb["hidden"] = 1    # live.routing starts visible so it can fill its source list from Live; the
+                                    # deferred re-apply after load hides it with the rest of its section
             break
 # the chain's reorder messages move blocks to absolute positions: shift them with the CHAIN section
 _dxc = PX - 2 - (CX - 2)
