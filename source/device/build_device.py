@@ -175,7 +175,7 @@ def tab(gname, long, short, prect, items, init, accent):
 def toggle(gname, long, short, prect, label, init, accent):
     x = ux()
     b = box("live.text", [x, 560, prect[2], prect[3]], prect, numinlets=1, numoutlets=2,
-            outlettype=["", ""], parameter_enable=1, varname=gname, mode=0, text=label, texton=label,
+            outlettype=["", ""], parameter_enable=1, varname=gname, mode=1, text=label, texton=label,   # 1 = Toggle (0 was Button: never latched)
             fontsize=8.0, fontface=1, **BTN_COLOURS,
             saved_attribute_attributes=valueof(long, short, 2, 0, 1, init, 9, enum=["off", "on"]))
     bid_x[b] = x
@@ -190,7 +190,9 @@ def comment(text, prect, color=CREAM, size=9.0, bold=0, align=0):
 
 
 def panel(prect, color, border=None, rounded=4):
-    attrs = dict(bgcolor=color, rounded=rounded, numinlets=1, numoutlets=0, background=1)
+    # no background=1: Live draws no panel in Max's background layer (first Live test of 1.6.0: plates, frames and
+    # the selector plate were all missing). Panels stay in the normal layer; z-order is set at the end (panels first).
+    attrs = dict(bgcolor=color, rounded=rounded, numinlets=1, numoutlets=0)
     if border:
         attrs.update(border=1, bordercolor=border)
     return box("panel", [prect[0], prect[1] + 900, prect[2], prect[3]], prect, **attrs)
@@ -642,7 +644,7 @@ def vx():
 
 def plate(prect, color, name=None, border=None):
     b = box("panel", [vx(), 1500, prect[2], prect[3]], prect, bgcolor=color, rounded=2, numinlets=1, numoutlets=0,
-            background=1, **({"border": 1, "bordercolor": border} if border else {}))
+            **({"border": 1, "bordercolor": border} if border else {}))
     if name:
         named(b, name)
     return b
@@ -1016,8 +1018,12 @@ for state in (0, 1):
 # connections are untouched (compat: presentation_rect / hidden are UI keys; varnames are added only where an
 # object had none, and only to non-parameter objects; the chain's "script sendbox" moves are shifted by the
 # same offset). The chain's own page logic (edit_page) is re-sent when the CHAIN tab opens.
-TABS = [("BAND-PASS", BX - 2, CX - 2), ("CHAIN", CX - 2, RX - 2), ("ROUTING", RX - 2, EX - 2),
-        ("ENGINE", EX - 2, FX - 2), ("ENV FILTER", FX - 2, W_TOTAL + 1)]
+# Three tabs, each nearly as wide as the chain (the widest section), so no tab leaves a large empty strip
+# (user, first Live test): FILTERS = BAND-PASS + ENV FILTER, CHAIN, ENGINE = ENGINE/K35/SHERMAN + ROUTING.
+# Each tab lists its source spans (x0, x1 in the v1.5 wide layout); they are placed side by side from PX - 2.
+TABS = [("FILTERS", [(BX - 2, CX - 2), (FX - 2, W_TOTAL + 1)]),
+        ("CHAIN", [(CX - 2, RX - 2)]),
+        ("ENGINE", [(EX - 2, FX - 2), (RX - 2, EX - 2)])]
 TSX = BX                    # selector column x
 PX = BX + 74                # where every tab's section starts (its left panel edge is PX - 2)
 _all = [b["box"] for b in boxes]
@@ -1035,10 +1041,15 @@ for bb in _all:
     r = bb.get("presentation_rect")
     if not bb.get("presentation") or not r:
         continue
-    for name, x0, x1 in TABS:
-        if x0 <= r[0] < x1:
-            dxs = PX - 2 - x0
-            r[0] = r[0] + dxs
+    for name, spans in TABS:
+        hit, at = None, PX - 2
+        for x0, x1 in spans:
+            if x0 <= r[0] < x1:
+                hit = (x0, at)
+                break
+            at += x1 - x0
+        if hit:
+            r[0] = r[0] + hit[1] - hit[0]
             if not bb.get("varname"):
                 assert not bb.get("parameter_enable")
                 bb["varname"] = f"tab_{name.split()[0].replace('-', '').lower()}_{_named}"
@@ -1066,6 +1077,20 @@ W_TOTAL = PX + CW + 4
 for bb in _all:
     if bb["maxclass"] == "panel" and bb.get("presentation_rect", [1])[0] == 0 and bb["presentation_rect"][2] > W_TOTAL:
         bb["presentation_rect"][2] = W_TOTAL
+# each tab's last section is followed by a framed filler plate up to the device edge, so no bare chassis shows
+for name, spans in TABS:
+    used = sum(x1 - x0 for x0, x1 in spans)
+    fx = PX - 2 + used + 2
+    fw = W_TOTAL - 4 - fx
+    if fw >= 12:
+        vn = f"tab_{name.lower()}_fill"
+        fb = panel([fx, 4, fw, 161], PANEL, border=T.BEVEL)
+        bb = next(b["box"] for b in boxes if b["box"]["id"] == fb)
+        bb["varname"] = vn
+        if name != TABS[0][0]:
+            bb["hidden"] = 1
+        tab_members[name].append(vn)
+        tab_show[name].append(vn)
 # background behind the whole tab area (moved to the front of the box list so it draws behind every section)
 _bgp = panel([TSX - 2, 0, W_TOTAL - TSX + 2, H], BG, rounded=0)
 _bgi = next(k for k, b in enumerate(boxes) if b["box"]["id"] == _bgp)
@@ -1083,7 +1108,7 @@ tsel_e = newobj("sel " + " ".join(str(i) for i in range(len(TABS))), [1500, 1500
                 ["bang"] * len(TABS) + [""])
 connect(sec_t, 0, tsel_e, 0)
 SEC_BTNS = []
-for i, (name, _, _) in enumerate(TABS):
+for i, (name, _) in enumerate(TABS):
     jb = jsui("df_button.js", [TSX + 4, 26 + 21 * i, 64, 18], [name.replace(" ", "_"), i, "select"], 1, 1, f"secbtn_{i}")
     connect(jb, 0, sec_int, 0)
     connect(sec_t, 1, jb, 0)
@@ -1107,7 +1132,7 @@ for i, name in enumerate(["TUBE", "OPTO", "VCA", "GATE"]):
     PG_BTNS.append(f"pgbtn_{i}")
     INFO.UI_DESC[f"pgbtn_{i}"] = ("Edit Page", f"Shows the {name} controls below the chain.")
 tab_show["CHAIN"].remove("edit_page")       # the v1.3 tab stays in the patch (id) but is never shown
-for i, (name, _, _) in enumerate(TABS):
+for i, (name, _) in enumerate(TABS):
     cmds = [f"script hide {v}" for t, vs in tab_members.items() if t != name for v in vs]
     cmds += [f"script show {v}" for v in tab_show[name]]
     tr = newobj("t b b", [1500 + 40 * i, 1530, 40, 22], 1, 2, ["bang", "bang"])
@@ -1128,6 +1153,14 @@ connect(ldt, 1, ld0, 0)
 for v in PG_BTNS:
     connect(ld0, 0, BID(v), 0)
 connect(ldt, 0, sec_int, 0)
+def _zorder(bs):
+    """Live draws boxes in list order. Panels go first, largest area first (chassis, plates, wells, then hairlines),
+    so every control, label and meter draws above them; the order among other boxes is unchanged."""
+    area = lambda b: -(b["box"].get("presentation_rect", [0, 0, 0, 0])[2] * b["box"].get("presentation_rect", [0, 0, 0, 0])[3])
+    pn = [b for b in bs if b["box"]["maxclass"] == "panel"]
+    return sorted(pn, key=area) + [b for b in bs if b["box"]["maxclass"] != "panel"]
+
+
 TAB_MAP = {"tabs": [t[0] for t in TABS], "members": tab_members, "shown": tab_show, "selector_buttons": SEC_BTNS, "page_buttons": PG_BTNS}
 
 # Info View / hint text on every parameter and on the jsui controls
@@ -1181,7 +1214,7 @@ patcher = {
         "style": "",
         "subpatcher_template": "",
         "assistshowspatchername": 0,
-        "boxes": boxes,
+        "boxes": _zorder(boxes),
         "lines": lines,
         "parameters": {
             **{bid: [lg, sh, 0] for bid, (lg, sh) in param_ids.items()},

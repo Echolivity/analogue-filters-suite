@@ -54,7 +54,7 @@
   "boxes": [
    {
     "box": {
-     "id": "obj-615",
+     "id": "obj-617",
      "maxclass": "panel",
      "patching_rect": [
       700,
@@ -77,8 +77,1624 @@
      ],
      "rounded": 0,
      "numinlets": 1,
+     "numoutlets": 0
+    }
+   },
+   {
+    "box": {
+     "id": "obj-138",
+     "maxclass": "panel",
+     "patching_rect": [
+      1122,
+      900,
+      806,
+      169
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      774,
+      0,
+      806,
+      169
+     ],
+     "bgcolor": [
+      0.0784,
+      0.0745,
+      0.0706,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
      "numoutlets": 0,
-     "background": 1
+     "varname": "tab_chain_7",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-139",
+     "maxclass": "panel",
+     "patching_rect": [
+      1124,
+      904,
+      800,
+      161
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      776,
+      4,
+      800,
+      161
+     ],
+     "bgcolor": [
+      0.1294,
+      0.1216,
+      0.1137,
+      1.0
+     ],
+     "rounded": 4,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "border": 1,
+     "bordercolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ],
+     "varname": "tab_chain_8",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-6",
+     "maxclass": "panel",
+     "patching_rect": [
+      0,
+      900,
+      700,
+      169
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      0,
+      0,
+      700,
+      169
+     ],
+     "bgcolor": [
+      0.0784,
+      0.0745,
+      0.0706,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
+     "numoutlets": 0
+    }
+   },
+   {
+    "box": {
+     "id": "obj-90",
+     "maxclass": "panel",
+     "patching_rect": [
+      700,
+      900,
+      424,
+      169
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      774,
+      0,
+      424,
+      169
+     ],
+     "bgcolor": [
+      0.0784,
+      0.0745,
+      0.0706,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_filters_0"
+    }
+   },
+   {
+    "box": {
+     "id": "obj-91",
+     "maxclass": "panel",
+     "patching_rect": [
+      702,
+      904,
+      418,
+      161
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      776,
+      4,
+      418,
+      161
+     ],
+     "bgcolor": [
+      0.1294,
+      0.1216,
+      0.1137,
+      1.0
+     ],
+     "rounded": 4,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "border": 1,
+     "bordercolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ],
+     "varname": "tab_filters_1"
+    }
+   },
+   {
+    "box": {
+     "id": "obj-7",
+     "maxclass": "panel",
+     "patching_rect": [
+      4,
+      904,
+      298,
+      161
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      4,
+      4,
+      298,
+      161
+     ],
+     "bgcolor": [
+      0.1294,
+      0.1216,
+      0.1137,
+      1.0
+     ],
+     "rounded": 4,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "border": 1,
+     "bordercolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ]
+    }
+   },
+   {
+    "box": {
+     "id": "obj-43",
+     "maxclass": "panel",
+     "patching_rect": [
+      398,
+      904,
+      298,
+      161
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      398,
+      4,
+      298,
+      161
+     ],
+     "bgcolor": [
+      0.1294,
+      0.1216,
+      0.1137,
+      1.0
+     ],
+     "rounded": 4,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "border": 1,
+     "bordercolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ]
+    }
+   },
+   {
+    "box": {
+     "id": "obj-558",
+     "maxclass": "panel",
+     "patching_rect": [
+      1206,
+      988,
+      548,
+      78
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      858,
+      88,
+      548,
+      78
+     ],
+     "bgcolor": [
+      0.07,
+      0.07,
+      0.075,
+      1.0
+     ],
+     "rounded": 3,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "border": 1,
+     "bordercolor": [
+      0.2,
+      0.2,
+      0.21,
+      1.0
+     ],
+     "hidden": 1,
+     "varname": "pg2_hw0"
+    }
+   },
+   {
+    "box": {
+     "id": "obj-518",
+     "maxclass": "panel",
+     "patching_rect": [
+      2506,
+      900,
+      242,
+      169
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      1196,
+      0,
+      242,
+      169
+     ],
+     "bgcolor": [
+      0.0784,
+      0.0745,
+      0.0706,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_filters_68"
+    }
+   },
+   {
+    "box": {
+     "id": "obj-519",
+     "maxclass": "panel",
+     "patching_rect": [
+      2508,
+      904,
+      236,
+      161
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      1198,
+      4,
+      236,
+      161
+     ],
+     "bgcolor": [
+      0.1294,
+      0.1216,
+      0.1137,
+      1.0
+     ],
+     "rounded": 4,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "border": 1,
+     "bordercolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ],
+     "varname": "tab_filters_69"
+    }
+   },
+   {
+    "box": {
+     "id": "obj-616",
+     "maxclass": "panel",
+     "patching_rect": [
+      1356,
+      904,
+      220,
+      161
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      1356,
+      4,
+      220,
+      161
+     ],
+     "bgcolor": [
+      0.1294,
+      0.1216,
+      0.1137,
+      1.0
+     ],
+     "rounded": 4,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "border": 1,
+     "bordercolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ],
+     "varname": "tab_engine_fill",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-323",
+     "maxclass": "panel",
+     "patching_rect": [
+      1926,
+      900,
+      206,
+      169
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      1150,
+      0,
+      206,
+      169
+     ],
+     "bgcolor": [
+      0.0784,
+      0.0745,
+      0.0706,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_engine_21",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-324",
+     "maxclass": "panel",
+     "patching_rect": [
+      1928,
+      904,
+      200,
+      161
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      1152,
+      4,
+      200,
+      161
+     ],
+     "bgcolor": [
+      0.1294,
+      0.1216,
+      0.1137,
+      1.0
+     ],
+     "rounded": 4,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "border": 1,
+     "bordercolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ],
+     "varname": "tab_engine_22",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-495",
+     "maxclass": "panel",
+     "patching_rect": [
+      2352,
+      900,
+      156,
+      169
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      996,
+      0,
+      156,
+      169
+     ],
+     "bgcolor": [
+      0.0784,
+      0.0745,
+      0.0706,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_engine_57",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-496",
+     "maxclass": "panel",
+     "patching_rect": [
+      2354,
+      904,
+      150,
+      161
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      998,
+      4,
+      150,
+      161
+     ],
+     "bgcolor": [
+      0.1294,
+      0.1216,
+      0.1137,
+      1.0
+     ],
+     "rounded": 4,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "border": 1,
+     "bordercolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ],
+     "varname": "tab_engine_58",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-615",
+     "maxclass": "panel",
+     "patching_rect": [
+      1441,
+      904,
+      135,
+      161
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      1441,
+      4,
+      135,
+      161
+     ],
+     "bgcolor": [
+      0.1294,
+      0.1216,
+      0.1137,
+      1.0
+     ],
+     "rounded": 4,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "border": 1,
+     "bordercolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ],
+     "varname": "tab_filters_fill"
+    }
+   },
+   {
+    "box": {
+     "id": "obj-455",
+     "maxclass": "panel",
+     "patching_rect": [
+      2130,
+      900,
+      128,
+      169
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      774,
+      0,
+      128,
+      169
+     ],
+     "bgcolor": [
+      0.0784,
+      0.0745,
+      0.0706,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_engine_33",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-456",
+     "maxclass": "panel",
+     "patching_rect": [
+      2132,
+      904,
+      122,
+      161
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      776,
+      4,
+      122,
+      161
+     ],
+     "bgcolor": [
+      0.1294,
+      0.1216,
+      0.1137,
+      1.0
+     ],
+     "rounded": 4,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "border": 1,
+     "bordercolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ],
+     "varname": "tab_engine_34",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-480",
+     "maxclass": "panel",
+     "patching_rect": [
+      2256,
+      900,
+      98,
+      169
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      900,
+      0,
+      98,
+      169
+     ],
+     "bgcolor": [
+      0.0784,
+      0.0745,
+      0.0706,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_engine_44",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-481",
+     "maxclass": "panel",
+     "patching_rect": [
+      2258,
+      904,
+      92,
+      161
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      902,
+      4,
+      92,
+      161
+     ],
+     "bgcolor": [
+      0.1294,
+      0.1216,
+      0.1137,
+      1.0
+     ],
+     "rounded": 4,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "border": 1,
+     "bordercolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ],
+     "varname": "tab_engine_45",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-77",
+     "maxclass": "panel",
+     "patching_rect": [
+      306,
+      904,
+      88,
+      161
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      306,
+      4,
+      88,
+      161
+     ],
+     "bgcolor": [
+      0.1294,
+      0.1216,
+      0.1137,
+      1.0
+     ],
+     "rounded": 4,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "border": 1,
+     "bordercolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ]
+    }
+   },
+   {
+    "box": {
+     "id": "obj-352",
+     "maxclass": "panel",
+     "patching_rect": [
+      2600,
+      1500,
+      798,
+      17
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      777,
+      5,
+      798,
+      17
+     ],
+     "bgcolor": [
+      0.1686,
+      0.1569,
+      0.1451,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_chain_28",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-618",
+     "maxclass": "panel",
+     "patching_rect": [
+      700,
+      900,
+      74,
+      169
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      700,
+      0,
+      74,
+      169
+     ],
+     "bgcolor": [
+      0.0784,
+      0.0745,
+      0.0706,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
+     "numoutlets": 0
+    }
+   },
+   {
+    "box": {
+     "id": "obj-619",
+     "maxclass": "panel",
+     "patching_rect": [
+      703,
+      904,
+      68,
+      161
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      703,
+      4,
+      68,
+      161
+     ],
+     "bgcolor": [
+      0.1294,
+      0.1216,
+      0.1137,
+      1.0
+     ],
+     "rounded": 4,
+     "numinlets": 1,
+     "numoutlets": 0
+    }
+   },
+   {
+    "box": {
+     "id": "obj-163",
+     "maxclass": "panel",
+     "patching_rect": [
+      1146,
+      926,
+      172,
+      60
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      798,
+      26,
+      172,
+      60
+     ],
+     "bgcolor": [
+      0.0902,
+      0.0863,
+      0.0824,
+      1.0
+     ],
+     "rounded": 4,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "border": 1,
+     "bordercolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ],
+     "varname": "blk_T_bg",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-172",
+     "maxclass": "panel",
+     "patching_rect": [
+      1336,
+      926,
+      172,
+      60
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      988,
+      26,
+      172,
+      60
+     ],
+     "bgcolor": [
+      0.0902,
+      0.0863,
+      0.0824,
+      1.0
+     ],
+     "rounded": 4,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "border": 1,
+     "bordercolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ],
+     "varname": "blk_O_bg",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-186",
+     "maxclass": "panel",
+     "patching_rect": [
+      1526,
+      926,
+      172,
+      60
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      1178,
+      26,
+      172,
+      60
+     ],
+     "bgcolor": [
+      0.0902,
+      0.0863,
+      0.0824,
+      1.0
+     ],
+     "rounded": 4,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "border": 1,
+     "bordercolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ],
+     "varname": "blk_V_bg",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-363",
+     "maxclass": "panel",
+     "patching_rect": [
+      2880,
+      1500,
+      172,
+      60
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      1368,
+      26,
+      172,
+      60
+     ],
+     "bgcolor": [
+      0.0902,
+      0.0863,
+      0.0824,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "border": 1,
+     "bordercolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ],
+     "varname": "blk_G_bg",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-351",
+     "maxclass": "panel",
+     "patching_rect": [
+      2560,
+      1500,
+      416,
+      17
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      777,
+      5,
+      416,
+      17
+     ],
+     "bgcolor": [
+      0.1686,
+      0.1569,
+      0.1451,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_filters_27"
+    }
+   },
+   {
+    "box": {
+     "id": "obj-348",
+     "maxclass": "panel",
+     "patching_rect": [
+      2440,
+      1500,
+      296,
+      17
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      5,
+      5,
+      296,
+      17
+     ],
+     "bgcolor": [
+      0.1686,
+      0.1569,
+      0.1451,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0
+    }
+   },
+   {
+    "box": {
+     "id": "obj-350",
+     "maxclass": "panel",
+     "patching_rect": [
+      2520,
+      1500,
+      296,
+      17
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      399,
+      5,
+      296,
+      17
+     ],
+     "bgcolor": [
+      0.1686,
+      0.1569,
+      0.1451,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0
+    }
+   },
+   {
+    "box": {
+     "id": "obj-520",
+     "maxclass": "panel",
+     "patching_rect": [
+      6640,
+      1500,
+      234,
+      17
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      1199,
+      5,
+      234,
+      17
+     ],
+     "bgcolor": [
+      0.1686,
+      0.1569,
+      0.1451,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_filters_70"
+    }
+   },
+   {
+    "box": {
+     "id": "obj-353",
+     "maxclass": "panel",
+     "patching_rect": [
+      2640,
+      1500,
+      198,
+      17
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      1153,
+      5,
+      198,
+      17
+     ],
+     "bgcolor": [
+      0.1686,
+      0.1569,
+      0.1451,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_engine_29",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-357",
+     "maxclass": "panel",
+     "patching_rect": [
+      2760,
+      1500,
+      170,
+      15
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      799,
+      27,
+      170,
+      15
+     ],
+     "bgcolor": [
+      0.1686,
+      0.1569,
+      0.1451,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "blk_T_hdr",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-359",
+     "maxclass": "panel",
+     "patching_rect": [
+      2800,
+      1500,
+      170,
+      15
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      989,
+      27,
+      170,
+      15
+     ],
+     "bgcolor": [
+      0.1686,
+      0.1569,
+      0.1451,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "blk_O_hdr",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-361",
+     "maxclass": "panel",
+     "patching_rect": [
+      2840,
+      1500,
+      170,
+      15
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      1179,
+      27,
+      170,
+      15
+     ],
+     "bgcolor": [
+      0.1686,
+      0.1569,
+      0.1451,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "blk_V_hdr",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-364",
+     "maxclass": "panel",
+     "patching_rect": [
+      2920,
+      1500,
+      170,
+      15
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      1369,
+      27,
+      170,
+      15
+     ],
+     "bgcolor": [
+      0.1686,
+      0.1569,
+      0.1451,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "blk_G_hdr",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-497",
+     "maxclass": "panel",
+     "patching_rect": [
+      6600,
+      1500,
+      148,
+      17
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      999,
+      5,
+      148,
+      17
+     ],
+     "bgcolor": [
+      0.1686,
+      0.1569,
+      0.1451,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_engine_59",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-457",
+     "maxclass": "panel",
+     "patching_rect": [
+      6480,
+      1500,
+      120,
+      17
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      777,
+      5,
+      120,
+      17
+     ],
+     "bgcolor": [
+      0.1686,
+      0.1569,
+      0.1451,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_engine_35",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-482",
+     "maxclass": "panel",
+     "patching_rect": [
+      6560,
+      1500,
+      90,
+      17
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      903,
+      5,
+      90,
+      17
+     ],
+     "bgcolor": [
+      0.1686,
+      0.1569,
+      0.1451,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_engine_46",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-349",
+     "maxclass": "panel",
+     "patching_rect": [
+      2480,
+      1500,
+      86,
+      17
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      307,
+      5,
+      86,
+      17
+     ],
+     "bgcolor": [
+      0.1686,
+      0.1569,
+      0.1451,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0
+    }
+   },
+   {
+    "box": {
+     "id": "obj-141",
+     "maxclass": "panel",
+     "patching_rect": [
+      1124,
+      1200,
+      692,
+      2
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      777,
+      22,
+      798,
+      1
+     ],
+     "bgcolor": [
+      0.4863,
+      0.4471,
+      0.4,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_chain_10",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-356",
+     "maxclass": "panel",
+     "patching_rect": [
+      2720,
+      1500,
+      788,
+      1
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      782,
+      89,
+      788,
+      1
+     ],
+     "bgcolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_chain_30",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-92",
+     "maxclass": "panel",
+     "patching_rect": [
+      702,
+      1200,
+      348,
+      3
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      777,
+      22,
+      416,
+      1
+     ],
+     "bgcolor": [
+      0.4863,
+      0.4471,
+      0.4,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_filters_2"
+    }
+   },
+   {
+    "box": {
+     "id": "obj-8",
+     "maxclass": "panel",
+     "patching_rect": [
+      4,
+      1200,
+      298,
+      3
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      5,
+      22,
+      296,
+      1
+     ],
+     "bgcolor": [
+      0.4863,
+      0.4471,
+      0.4,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
+     "numoutlets": 0
+    }
+   },
+   {
+    "box": {
+     "id": "obj-44",
+     "maxclass": "panel",
+     "patching_rect": [
+      398,
+      1200,
+      298,
+      3
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      399,
+      22,
+      296,
+      1
+     ],
+     "bgcolor": [
+      0.4863,
+      0.4471,
+      0.4,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
+     "numoutlets": 0
+    }
+   },
+   {
+    "box": {
+     "id": "obj-465",
+     "maxclass": "panel",
+     "patching_rect": [
+      6520,
+      1500,
+      110,
+      1
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      782,
+      104,
+      110,
+      1
+     ],
+     "bgcolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_engine_39",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-354",
+     "maxclass": "panel",
+     "patching_rect": [
+      2680,
+      1500,
+      80,
+      1
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      310,
+      64,
+      80,
+      1
+     ],
+     "bgcolor": [
+      0.4863,
+      0.4471,
+      0.4,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0
+    }
+   },
+   {
+    "box": {
+     "id": "obj-563",
+     "maxclass": "panel",
+     "patching_rect": [
+      1451,
+      992,
+      1,
+      70
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      1103,
+      92,
+      1,
+      70
+     ],
+     "bgcolor": [
+      0.22,
+      0.22,
+      0.23,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "hidden": 1,
+     "varname": "pg2_hw5"
+    }
+   },
+   {
+    "box": {
+     "id": "obj-564",
+     "maxclass": "panel",
+     "patching_rect": [
+      1563,
+      992,
+      1,
+      70
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      1215,
+      92,
+      1,
+      70
+     ],
+     "bgcolor": [
+      0.22,
+      0.22,
+      0.23,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "hidden": 1,
+     "varname": "pg2_hw6"
+    }
+   },
+   {
+    "box": {
+     "id": "obj-565",
+     "maxclass": "panel",
+     "patching_rect": [
+      1660,
+      992,
+      1,
+      70
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      1312,
+      92,
+      1,
+      70
+     ],
+     "bgcolor": [
+      0.22,
+      0.22,
+      0.23,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "hidden": 1,
+     "varname": "pg2_hw7"
     }
    },
    {
@@ -827,99 +2443,6 @@
    },
    {
     "box": {
-     "id": "obj-6",
-     "maxclass": "panel",
-     "patching_rect": [
-      0,
-      900,
-      700,
-      169
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      0,
-      0,
-      700,
-      169
-     ],
-     "bgcolor": [
-      0.0784,
-      0.0745,
-      0.0706,
-      1.0
-     ],
-     "rounded": 0,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-7",
-     "maxclass": "panel",
-     "patching_rect": [
-      4,
-      904,
-      298,
-      161
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      4,
-      4,
-      298,
-      161
-     ],
-     "bgcolor": [
-      0.1294,
-      0.1216,
-      0.1137,
-      1.0
-     ],
-     "rounded": 4,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "border": 1,
-     "bordercolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ]
-    }
-   },
-   {
-    "box": {
-     "id": "obj-8",
-     "maxclass": "panel",
-     "patching_rect": [
-      4,
-      1200,
-      298,
-      3
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      5,
-      22,
-      296,
-      1
-     ],
-     "bgcolor": [
-      0.4863,
-      0.4471,
-      0.4,
-      1.0
-     ],
-     "rounded": 0,
-     "numinlets": 1,
-     "numoutlets": 0
-    }
-   },
-   {
-    "box": {
      "id": "obj-9",
      "maxclass": "comment",
      "patching_rect": [
@@ -974,7 +2497,7 @@
      ],
      "parameter_enable": 1,
      "varname": "l_on",
-     "mode": 0,
+     "mode": 1,
      "text": "ON",
      "texton": "ON",
      "fontsize": 8.0,
@@ -2188,70 +3711,6 @@
    },
    {
     "box": {
-     "id": "obj-43",
-     "maxclass": "panel",
-     "patching_rect": [
-      398,
-      904,
-      298,
-      161
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      398,
-      4,
-      298,
-      161
-     ],
-     "bgcolor": [
-      0.1294,
-      0.1216,
-      0.1137,
-      1.0
-     ],
-     "rounded": 4,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "border": 1,
-     "bordercolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ]
-    }
-   },
-   {
-    "box": {
-     "id": "obj-44",
-     "maxclass": "panel",
-     "patching_rect": [
-      398,
-      1200,
-      298,
-      3
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      399,
-      22,
-      296,
-      1
-     ],
-     "bgcolor": [
-      0.4863,
-      0.4471,
-      0.4,
-      1.0
-     ],
-     "rounded": 0,
-     "numinlets": 1,
-     "numoutlets": 0
-    }
-   },
-   {
-    "box": {
      "id": "obj-45",
      "maxclass": "comment",
      "patching_rect": [
@@ -2306,7 +3765,7 @@
      ],
      "parameter_enable": 1,
      "varname": "h_on",
-     "mode": 0,
+     "mode": 1,
      "text": "ON",
      "texton": "ON",
      "fontsize": 8.0,
@@ -3481,42 +4940,6 @@
    },
    {
     "box": {
-     "id": "obj-77",
-     "maxclass": "panel",
-     "patching_rect": [
-      306,
-      904,
-      88,
-      161
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      306,
-      4,
-      88,
-      161
-     ],
-     "bgcolor": [
-      0.1294,
-      0.1216,
-      0.1137,
-      1.0
-     ],
-     "rounded": 4,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "border": 1,
-     "bordercolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ]
-    }
-   },
-   {
-    "box": {
      "id": "obj-78",
      "maxclass": "comment",
      "patching_rect": [
@@ -4028,7 +5451,7 @@
      ],
      "parameter_enable": 1,
      "varname": "softclip",
-     "mode": 0,
+     "mode": 1,
      "text": "SOFT CLIP",
      "texton": "SOFT CLIP",
      "fontsize": 8.0,
@@ -4136,102 +5559,6 @@
    },
    {
     "box": {
-     "id": "obj-90",
-     "maxclass": "panel",
-     "patching_rect": [
-      700,
-      900,
-      424,
-      169
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      774,
-      0,
-      424,
-      169
-     ],
-     "bgcolor": [
-      0.0784,
-      0.0745,
-      0.0706,
-      1.0
-     ],
-     "rounded": 0,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "varname": "tab_bandpass_0"
-    }
-   },
-   {
-    "box": {
-     "id": "obj-91",
-     "maxclass": "panel",
-     "patching_rect": [
-      702,
-      904,
-      418,
-      161
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      776,
-      4,
-      418,
-      161
-     ],
-     "bgcolor": [
-      0.1294,
-      0.1216,
-      0.1137,
-      1.0
-     ],
-     "rounded": 4,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "border": 1,
-     "bordercolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ],
-     "varname": "tab_bandpass_1"
-    }
-   },
-   {
-    "box": {
-     "id": "obj-92",
-     "maxclass": "panel",
-     "patching_rect": [
-      702,
-      1200,
-      348,
-      3
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      777,
-      22,
-      416,
-      1
-     ],
-     "bgcolor": [
-      0.4863,
-      0.4471,
-      0.4,
-      1.0
-     ],
-     "rounded": 0,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "varname": "tab_bandpass_2"
-    }
-   },
-   {
-    "box": {
      "id": "obj-93",
      "maxclass": "comment",
      "patching_rect": [
@@ -4259,7 +5586,7 @@
      "numinlets": 1,
      "numoutlets": 0,
      "textjustification": 0,
-     "varname": "tab_bandpass_3"
+     "varname": "tab_filters_3"
     }
    },
    {
@@ -4287,7 +5614,7 @@
      ],
      "parameter_enable": 1,
      "varname": "b_on",
-     "mode": 0,
+     "mode": 1,
      "text": "ON",
      "texton": "ON",
      "fontsize": 8.0,
@@ -4753,7 +6080,7 @@
      "numinlets": 1,
      "numoutlets": 0,
      "textjustification": 1,
-     "varname": "tab_bandpass_4"
+     "varname": "tab_filters_4"
     }
    },
    {
@@ -5399,7 +6726,7 @@
      "numinlets": 1,
      "numoutlets": 0,
      "textjustification": 0,
-     "varname": "tab_bandpass_5"
+     "varname": "tab_filters_5"
     }
    },
    {
@@ -5562,7 +6889,7 @@
      "numinlets": 1,
      "numoutlets": 0,
      "textjustification": 0,
-     "varname": "tab_bandpass_6"
+     "varname": "tab_filters_6"
     }
    },
    {
@@ -5925,75 +7252,6 @@
    },
    {
     "box": {
-     "id": "obj-138",
-     "maxclass": "panel",
-     "patching_rect": [
-      1122,
-      900,
-      806,
-      169
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      774,
-      0,
-      806,
-      169
-     ],
-     "bgcolor": [
-      0.0784,
-      0.0745,
-      0.0706,
-      1.0
-     ],
-     "rounded": 0,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "varname": "tab_chain_7",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-139",
-     "maxclass": "panel",
-     "patching_rect": [
-      1124,
-      904,
-      800,
-      161
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      776,
-      4,
-      800,
-      161
-     ],
-     "bgcolor": [
-      0.1294,
-      0.1216,
-      0.1137,
-      1.0
-     ],
-     "rounded": 4,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "border": 1,
-     "bordercolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ],
-     "varname": "tab_chain_8",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
      "id": "obj-140",
      "maxclass": "comment",
      "patching_rect": [
@@ -6022,36 +7280,6 @@
      "numoutlets": 0,
      "textjustification": 0,
      "varname": "tab_chain_9",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-141",
-     "maxclass": "panel",
-     "patching_rect": [
-      1124,
-      1200,
-      692,
-      2
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      777,
-      22,
-      798,
-      1
-     ],
-     "bgcolor": [
-      0.4863,
-      0.4471,
-      0.4,
-      1.0
-     ],
-     "rounded": 0,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "varname": "tab_chain_10",
      "hidden": 1
     }
    },
@@ -6873,44 +8101,6 @@
    },
    {
     "box": {
-     "id": "obj-163",
-     "maxclass": "panel",
-     "patching_rect": [
-      1146,
-      926,
-      172,
-      60
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      798,
-      26,
-      172,
-      60
-     ],
-     "bgcolor": [
-      0.0902,
-      0.0863,
-      0.0824,
-      1.0
-     ],
-     "rounded": 4,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "border": 1,
-     "bordercolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ],
-     "varname": "blk_T_bg",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
      "id": "obj-164",
      "maxclass": "comment",
      "patching_rect": [
@@ -6967,7 +8157,7 @@
      ],
      "parameter_enable": 1,
      "varname": "t_on",
-     "mode": 0,
+     "mode": 1,
      "text": "ON",
      "texton": "ON",
      "fontsize": 8.0,
@@ -7301,44 +8491,6 @@
    },
    {
     "box": {
-     "id": "obj-172",
-     "maxclass": "panel",
-     "patching_rect": [
-      1336,
-      926,
-      172,
-      60
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      988,
-      26,
-      172,
-      60
-     ],
-     "bgcolor": [
-      0.0902,
-      0.0863,
-      0.0824,
-      1.0
-     ],
-     "rounded": 4,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "border": 1,
-     "bordercolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ],
-     "varname": "blk_O_bg",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
      "id": "obj-173",
      "maxclass": "comment",
      "patching_rect": [
@@ -7395,7 +8547,7 @@
      ],
      "parameter_enable": 1,
      "varname": "o_on",
-     "mode": 0,
+     "mode": 1,
      "text": "ON",
      "texton": "ON",
      "fontsize": 8.0,
@@ -7873,44 +9025,6 @@
    },
    {
     "box": {
-     "id": "obj-186",
-     "maxclass": "panel",
-     "patching_rect": [
-      1526,
-      926,
-      172,
-      60
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      1178,
-      26,
-      172,
-      60
-     ],
-     "bgcolor": [
-      0.0902,
-      0.0863,
-      0.0824,
-      1.0
-     ],
-     "rounded": 4,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "border": 1,
-     "bordercolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ],
-     "varname": "blk_V_bg",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
      "id": "obj-187",
      "maxclass": "comment",
      "patching_rect": [
@@ -7967,7 +9081,7 @@
      ],
      "parameter_enable": 1,
      "varname": "v_on",
-     "mode": 0,
+     "mode": 1,
      "text": "ON",
      "texton": "ON",
      "fontsize": 8.0,
@@ -8501,7 +9615,7 @@
      ],
      "parameter_enable": 1,
      "varname": "g_on",
-     "mode": 0,
+     "mode": 1,
      "text": "ON",
      "texton": "ON",
      "fontsize": 8.0,
@@ -10069,7 +11183,7 @@
      ],
      "parameter_enable": 1,
      "varname": "t_auto",
-     "mode": 0,
+     "mode": 1,
      "text": "AUTO GAIN",
      "texton": "AUTO GAIN",
      "fontsize": 8.0,
@@ -12605,7 +13719,7 @@
      ],
      "parameter_enable": 1,
      "varname": "v_auto",
-     "mode": 0,
+     "mode": 1,
      "text": "AUTO",
      "texton": "AUTO",
      "fontsize": 7.0,
@@ -13866,75 +14980,6 @@
    },
    {
     "box": {
-     "id": "obj-323",
-     "maxclass": "panel",
-     "patching_rect": [
-      1926,
-      900,
-      206,
-      169
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      774,
-      0,
-      206,
-      169
-     ],
-     "bgcolor": [
-      0.0784,
-      0.0745,
-      0.0706,
-      1.0
-     ],
-     "rounded": 0,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "varname": "tab_routing_21",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-324",
-     "maxclass": "panel",
-     "patching_rect": [
-      1928,
-      904,
-      200,
-      161
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      776,
-      4,
-      200,
-      161
-     ],
-     "bgcolor": [
-      0.1294,
-      0.1216,
-      0.1137,
-      1.0
-     ],
-     "rounded": 4,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "border": 1,
-     "bordercolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ],
-     "varname": "tab_routing_22",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
      "id": "obj-325",
      "maxclass": "comment",
      "patching_rect": [
@@ -13945,7 +14990,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      784,
+      1160,
       6,
       120,
       14
@@ -13962,7 +15007,7 @@
      "numinlets": 1,
      "numoutlets": 0,
      "textjustification": 0,
-     "varname": "tab_routing_23",
+     "varname": "tab_engine_23",
      "hidden": 1
     }
    },
@@ -13978,7 +15023,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      916,
+      1292,
       8,
       56,
       10
@@ -13995,7 +15040,7 @@
      "numinlets": 1,
      "numoutlets": 0,
      "textjustification": 0,
-     "varname": "tab_routing_24",
+     "varname": "tab_engine_24",
      "hidden": 1
     }
    },
@@ -14011,7 +15056,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      782,
+      1158,
       26,
       188,
       15
@@ -14144,7 +15189,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      782,
+      1158,
       95,
       188,
       10
@@ -14364,7 +15409,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      782,
+      1158,
       106,
       188,
       9
@@ -14381,7 +15426,7 @@
      "numinlets": 1,
      "numoutlets": 0,
      "textjustification": 1,
-     "varname": "tab_routing_25",
+     "varname": "tab_engine_25",
      "hidden": 1
     }
    },
@@ -14397,7 +15442,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      788,
+      1164,
       114,
       56,
       50
@@ -14500,7 +15545,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      848,
+      1224,
       114,
       56,
       50
@@ -14603,7 +15648,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      908,
+      1284,
       114,
       56,
       50
@@ -14706,7 +15751,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      782,
+      1158,
       146,
       162,
       12
@@ -14724,215 +15769,7 @@
      "numoutlets": 0,
      "textjustification": 0,
      "hidden": 1,
-     "varname": "tab_routing_26"
-    }
-   },
-   {
-    "box": {
-     "id": "obj-348",
-     "maxclass": "panel",
-     "patching_rect": [
-      2440,
-      1500,
-      296,
-      17
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      5,
-      5,
-      296,
-      17
-     ],
-     "bgcolor": [
-      0.1686,
-      0.1569,
-      0.1451,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-349",
-     "maxclass": "panel",
-     "patching_rect": [
-      2480,
-      1500,
-      86,
-      17
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      307,
-      5,
-      86,
-      17
-     ],
-     "bgcolor": [
-      0.1686,
-      0.1569,
-      0.1451,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-350",
-     "maxclass": "panel",
-     "patching_rect": [
-      2520,
-      1500,
-      296,
-      17
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      399,
-      5,
-      296,
-      17
-     ],
-     "bgcolor": [
-      0.1686,
-      0.1569,
-      0.1451,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-351",
-     "maxclass": "panel",
-     "patching_rect": [
-      2560,
-      1500,
-      416,
-      17
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      777,
-      5,
-      416,
-      17
-     ],
-     "bgcolor": [
-      0.1686,
-      0.1569,
-      0.1451,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "varname": "tab_bandpass_27"
-    }
-   },
-   {
-    "box": {
-     "id": "obj-352",
-     "maxclass": "panel",
-     "patching_rect": [
-      2600,
-      1500,
-      798,
-      17
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      777,
-      5,
-      798,
-      17
-     ],
-     "bgcolor": [
-      0.1686,
-      0.1569,
-      0.1451,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "varname": "tab_chain_28",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-353",
-     "maxclass": "panel",
-     "patching_rect": [
-      2640,
-      1500,
-      198,
-      17
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      777,
-      5,
-      198,
-      17
-     ],
-     "bgcolor": [
-      0.1686,
-      0.1569,
-      0.1451,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "varname": "tab_routing_29",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-354",
-     "maxclass": "panel",
-     "patching_rect": [
-      2680,
-      1500,
-      80,
-      1
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      310,
-      64,
-      80,
-      1
-     ],
-     "bgcolor": [
-      0.4863,
-      0.4471,
-      0.4,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1
+     "varname": "tab_engine_26"
     }
    },
    {
@@ -14968,68 +15805,6 @@
    },
    {
     "box": {
-     "id": "obj-356",
-     "maxclass": "panel",
-     "patching_rect": [
-      2720,
-      1500,
-      788,
-      1
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      782,
-      89,
-      788,
-      1
-     ],
-     "bgcolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "varname": "tab_chain_30",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-357",
-     "maxclass": "panel",
-     "patching_rect": [
-      2760,
-      1500,
-      170,
-      15
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      799,
-      27,
-      170,
-      15
-     ],
-     "bgcolor": [
-      0.1686,
-      0.1569,
-      0.1451,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "varname": "blk_T_hdr",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
      "id": "obj-358",
      "maxclass": "comment",
      "patching_rect": [
@@ -15058,37 +15833,6 @@
      "numoutlets": 0,
      "textjustification": 2,
      "varname": "blk_T_cap",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-359",
-     "maxclass": "panel",
-     "patching_rect": [
-      2800,
-      1500,
-      170,
-      15
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      989,
-      27,
-      170,
-      15
-     ],
-     "bgcolor": [
-      0.1686,
-      0.1569,
-      0.1451,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "varname": "blk_O_hdr",
      "hidden": 1
     }
    },
@@ -15127,37 +15871,6 @@
    },
    {
     "box": {
-     "id": "obj-361",
-     "maxclass": "panel",
-     "patching_rect": [
-      2840,
-      1500,
-      170,
-      15
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      1179,
-      27,
-      170,
-      15
-     ],
-     "bgcolor": [
-      0.1686,
-      0.1569,
-      0.1451,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "varname": "blk_V_hdr",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
      "id": "obj-362",
      "maxclass": "comment",
      "patching_rect": [
@@ -15186,75 +15899,6 @@
      "numoutlets": 0,
      "textjustification": 2,
      "varname": "blk_V_cap",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-363",
-     "maxclass": "panel",
-     "patching_rect": [
-      2880,
-      1500,
-      172,
-      60
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      1368,
-      26,
-      172,
-      60
-     ],
-     "bgcolor": [
-      0.0902,
-      0.0863,
-      0.0824,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "border": 1,
-     "bordercolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ],
-     "varname": "blk_G_bg",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-364",
-     "maxclass": "panel",
-     "patching_rect": [
-      2920,
-      1500,
-      170,
-      15
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      1369,
-      27,
-      170,
-      15
-     ],
-     "bgcolor": [
-      0.1686,
-      0.1569,
-      0.1451,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "varname": "blk_G_hdr",
      "hidden": 1
     }
    },
@@ -15447,7 +16091,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      782,
+      1158,
       44,
       188,
       49
@@ -17018,106 +17662,6 @@
    },
    {
     "box": {
-     "id": "obj-455",
-     "maxclass": "panel",
-     "patching_rect": [
-      2130,
-      900,
-      128,
-      169
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      774,
-      0,
-      128,
-      169
-     ],
-     "bgcolor": [
-      0.0784,
-      0.0745,
-      0.0706,
-      1.0
-     ],
-     "rounded": 0,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "varname": "tab_engine_33",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-456",
-     "maxclass": "panel",
-     "patching_rect": [
-      2132,
-      904,
-      122,
-      161
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      776,
-      4,
-      122,
-      161
-     ],
-     "bgcolor": [
-      0.1294,
-      0.1216,
-      0.1137,
-      1.0
-     ],
-     "rounded": 4,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "border": 1,
-     "bordercolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ],
-     "varname": "tab_engine_34",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-457",
-     "maxclass": "panel",
-     "patching_rect": [
-      6480,
-      1500,
-      120,
-      17
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      777,
-      5,
-      120,
-      17
-     ],
-     "bgcolor": [
-      0.1686,
-      0.1569,
-      0.1451,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "varname": "tab_engine_35",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
      "id": "obj-458",
      "maxclass": "comment",
      "patching_rect": [
@@ -17483,37 +18027,6 @@
    },
    {
     "box": {
-     "id": "obj-465",
-     "maxclass": "panel",
-     "patching_rect": [
-      6520,
-      1500,
-      110,
-      1
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      782,
-      104,
-      110,
-      1
-     ],
-     "bgcolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "varname": "tab_engine_39",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
      "id": "obj-466",
      "maxclass": "comment",
      "patching_rect": [
@@ -17861,106 +18374,6 @@
      "numoutlets": 0,
      "textjustification": 0,
      "varname": "tab_engine_43",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-480",
-     "maxclass": "panel",
-     "patching_rect": [
-      2256,
-      900,
-      98,
-      169
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      900,
-      0,
-      98,
-      169
-     ],
-     "bgcolor": [
-      0.0784,
-      0.0745,
-      0.0706,
-      1.0
-     ],
-     "rounded": 0,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "varname": "tab_engine_44",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-481",
-     "maxclass": "panel",
-     "patching_rect": [
-      2258,
-      904,
-      92,
-      161
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      902,
-      4,
-      92,
-      161
-     ],
-     "bgcolor": [
-      0.1294,
-      0.1216,
-      0.1137,
-      1.0
-     ],
-     "rounded": 4,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "border": 1,
-     "bordercolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ],
-     "varname": "tab_engine_45",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-482",
-     "maxclass": "panel",
-     "patching_rect": [
-      6560,
-      1500,
-      90,
-      17
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      903,
-      5,
-      90,
-      17
-     ],
-     "bgcolor": [
-      0.1686,
-      0.1569,
-      0.1451,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "varname": "tab_engine_46",
      "hidden": 1
     }
    },
@@ -18423,106 +18836,6 @@
      "numoutlets": 0,
      "textjustification": 0,
      "varname": "tab_engine_56",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-495",
-     "maxclass": "panel",
-     "patching_rect": [
-      2352,
-      900,
-      156,
-      169
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      996,
-      0,
-      156,
-      169
-     ],
-     "bgcolor": [
-      0.0784,
-      0.0745,
-      0.0706,
-      1.0
-     ],
-     "rounded": 0,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "varname": "tab_engine_57",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-496",
-     "maxclass": "panel",
-     "patching_rect": [
-      2354,
-      904,
-      150,
-      161
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      998,
-      4,
-      150,
-      161
-     ],
-     "bgcolor": [
-      0.1294,
-      0.1216,
-      0.1137,
-      1.0
-     ],
-     "rounded": 4,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "border": 1,
-     "bordercolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ],
-     "varname": "tab_engine_58",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-497",
-     "maxclass": "panel",
-     "patching_rect": [
-      6600,
-      1500,
-      148,
-      17
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      999,
-      5,
-      148,
-      17
-     ],
-     "bgcolor": [
-      0.1686,
-      0.1569,
-      0.1451,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "varname": "tab_engine_59",
      "hidden": 1
     }
    },
@@ -19496,106 +19809,6 @@
    },
    {
     "box": {
-     "id": "obj-518",
-     "maxclass": "panel",
-     "patching_rect": [
-      2506,
-      900,
-      242,
-      169
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      774,
-      0,
-      242,
-      169
-     ],
-     "bgcolor": [
-      0.0784,
-      0.0745,
-      0.0706,
-      1.0
-     ],
-     "rounded": 0,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "varname": "tab_env_68",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-519",
-     "maxclass": "panel",
-     "patching_rect": [
-      2508,
-      904,
-      236,
-      161
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      776,
-      4,
-      236,
-      161
-     ],
-     "bgcolor": [
-      0.1294,
-      0.1216,
-      0.1137,
-      1.0
-     ],
-     "rounded": 4,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "border": 1,
-     "bordercolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ],
-     "varname": "tab_env_69",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-520",
-     "maxclass": "panel",
-     "patching_rect": [
-      6640,
-      1500,
-      234,
-      17
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      777,
-      5,
-      234,
-      17
-     ],
-     "bgcolor": [
-      0.1686,
-      0.1569,
-      0.1451,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "varname": "tab_env_70",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
      "id": "obj-521",
      "maxclass": "comment",
      "patching_rect": [
@@ -19606,7 +19819,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      784,
+      1206,
       6,
       160,
       14
@@ -19623,8 +19836,7 @@
      "numinlets": 1,
      "numoutlets": 0,
      "textjustification": 0,
-     "varname": "tab_env_71",
-     "hidden": 1
+     "varname": "tab_filters_71"
     }
    },
    {
@@ -19639,7 +19851,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      782,
+      1204,
       26,
       52,
       15
@@ -19735,7 +19947,6 @@
        ]
       }
      },
-     "hidden": 1,
      "annotation_name": "EnvF On",
      "annotation": "Envelope filter (Musitronics Mu-Tron III, 1975 schematic): a resonant filter whose frequency follows the input's envelope through an LED-lit photoresistor. Placed before the filter section. Options: OFF, ON. Default: OFF.",
      "hint": "EnvF On: Envelope filter (Musitronics Mu-Tron III, 1975 schematic): a resonant filter whose frequency follows the input's envelope through an LED-lit photoresistor. Placed before the filter section."
@@ -19771,7 +19982,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      838,
+      1260,
       26,
       48,
       15
@@ -19829,7 +20040,6 @@
        ]
       }
      },
-     "hidden": 1,
      "annotation_name": "EnvF Mode",
      "annotation": "Envelope filter response: low-pass, band-pass (the classic 'quack') or high-pass, taken from the three nodes of its two-integrator filter. Options: LP, BP, HP. Default: BP.",
      "hint": "EnvF Mode: Envelope filter response: low-pass, band-pass (the classic 'quack') or high-pass, taken from the three nodes of its two-integrator filter."
@@ -19865,7 +20075,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      890,
+      1312,
       26,
       56,
       15
@@ -19961,7 +20171,6 @@
        ]
       }
      },
-     "hidden": 1,
      "annotation_name": "EnvF Range",
      "annotation": "Envelope filter range: HI sweeps about 400 Hz to 7 kHz; LO adds 2200 pF to each 1800 pF integrator capacitor (about 180 Hz to 3.2 kHz). Options: LO, HI. Default: HI.",
      "hint": "EnvF Range: Envelope filter range: HI sweeps about 400 Hz to 7 kHz; LO adds 2200 pF to each 1800 pF integrator capacitor (about 180 Hz to 3.2 kHz)."
@@ -19997,7 +20206,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      950,
+      1372,
       26,
       56,
       15
@@ -20093,7 +20302,6 @@
        ]
       }
      },
-     "hidden": 1,
      "annotation_name": "EnvF Sweep",
      "annotation": "Envelope filter direction: UP opens with the envelope; DOWN starts high and closes as you play harder. Options: UP, DOWN. Default: UP.",
      "hint": "EnvF Sweep: Envelope filter direction: UP opens with the envelope; DOWN starts high and closes as you play harder."
@@ -20129,7 +20337,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      782,
+      1204,
       46,
       54,
       48
@@ -20196,7 +20404,6 @@
        "parameter_unitstyle": 5
       }
      },
-     "hidden": 1,
      "annotation_name": "EnvF Peak",
      "annotation": "Envelope filter Q (Mu-tron PEAK, 150k CW log in the band-pass feedback): Q 1.8 to 17.7. As in the original, gain rises with Q: band-pass +8 to +31 dB. Range 0 to 100 %. Default 50 %.",
      "hint": "EnvF Peak: Envelope filter Q (Mu-tron PEAK, 150k CW log in the band-pass feedback): Q 1.8 to 17.7. As in the original, gain rises with Q: band-pass +8 to +31 dB."
@@ -20232,7 +20439,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      839,
+      1261,
       46,
       54,
       48
@@ -20299,7 +20506,6 @@
        "parameter_unitstyle": 4
       }
      },
-     "hidden": 1,
      "annotation_name": "EnvF Gain",
      "annotation": "Envelope filter preamp gain (A1: x0.12 to x36, -18.4 to +31.2 dB). Sets both how far the envelope sweeps and the level into the filter. The rectifier has a gain of 45, so the sweep is sensitive: set Gain for your source; high settings reach the op-amp rails. Range -18.4 to 31.2 dB. Default 0 dB.",
      "hint": "EnvF Gain: Envelope filter preamp gain (A1: x0.12 to x36, -18.4 to +31.2 dB). Sets both how far the envelope sweeps and the level into the filter. The rectifier has a gain of 45, so the sweep is sensitive: set Gain for your source; high settings reach the op-amp rails."
@@ -20335,7 +20541,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      896,
+      1318,
       46,
       54,
       48
@@ -20403,7 +20609,6 @@
        "parameter_exponent": 2.5
       }
      },
-     "hidden": 1,
      "annotation_name": "EnvF Attack",
      "annotation": "Envelope attack (ms): C9 charge time constant; the circuit is 1.55 ms (R17 330 ohm x 4.7 uF). The P873-13 photocell then follows: fast when bright (about 4 ms), slower when dim. Range 0.5 to 50 ms. Default 1.55 ms.",
      "hint": "EnvF Attack: Envelope attack (ms): C9 charge time constant; the circuit is 1.55 ms (R17 330 ohm x 4.7 uF). The P873-13 photocell then follows: fast when bright (about 4 ms), slower when dim."
@@ -20439,7 +20644,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      953,
+      1375,
       46,
       54,
       48
@@ -20507,7 +20712,6 @@
        "parameter_exponent": 2.5
       }
      },
-     "hidden": 1,
      "annotation_name": "EnvF Release",
      "annotation": "Envelope release (ms): C9 drain time constant toward -9 V, so the fall is nearly linear; the circuit is 221 ms (R18 47k x 4.7 uF). The P873-13 photocell then recovers hyperbolically (CdS), so the filter drifts back slowly after a note. Range 10 to 1000 ms. Default 221 ms.",
      "hint": "EnvF Release: Envelope release (ms): C9 drain time constant toward -9 V, so the fall is nearly linear; the circuit is 221 ms (R18 47k x 4.7 uF). The P873-13 photocell then recovers hyperbolically (CdS), so the filter drifts back slowly after a note."
@@ -20543,7 +20747,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      782,
+      1204,
       100,
       44,
       48
@@ -20610,7 +20814,6 @@
        "parameter_unitstyle": 5
       }
      },
-     "hidden": 1,
      "annotation_name": "EnvF Mix",
      "annotation": "Envelope filter dry / wet. Range 0 to 100 %. Default 100 %.",
      "hint": "EnvF Mix: Envelope filter dry / wet."
@@ -20646,7 +20849,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      828,
+      1250,
       100,
       44,
       48
@@ -20713,7 +20916,6 @@
        "parameter_unitstyle": 4
       }
      },
-     "hidden": 1,
      "annotation_name": "EnvF Output",
      "annotation": "Envelope filter output level (dB), to balance the Gain and Peak level changes. Range -24 to 12 dB. Default 0 dB.",
      "hint": "EnvF Output: Envelope filter output level (dB), to balance the Gain and Peak level changes."
@@ -20749,7 +20951,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      874,
+      1296,
       100,
       44,
       48
@@ -20817,7 +21019,6 @@
        "parameter_units": "%+0.1f oct"
       }
      },
-     "hidden": 1,
      "annotation_name": "EnvF to LPF",
      "annotation": "Envelope to LPF cutoff: octaves added at full sweep (negative = closes). Works with the envelope filter on or off; UP/DOWN sets the direction too. Range -5 to 5 %+0.1f oct. Default 0 %+0.1f oct.",
      "hint": "EnvF to LPF: Envelope to LPF cutoff: octaves added at full sweep (negative = closes). Works with the envelope filter on or off; UP/DOWN sets the direction too."
@@ -20853,7 +21054,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      920,
+      1342,
       100,
       44,
       48
@@ -20921,7 +21122,6 @@
        "parameter_units": "%+0.1f oct"
       }
      },
-     "hidden": 1,
      "annotation_name": "EnvF to HPF",
      "annotation": "Envelope to HPF cutoff: octaves added at full sweep (negative = lowers). Range -5 to 5 %+0.1f oct. Default 0 %+0.1f oct.",
      "hint": "EnvF to HPF: Envelope to HPF cutoff: octaves added at full sweep (negative = lowers)."
@@ -20957,7 +21157,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      966,
+      1388,
       100,
       44,
       48
@@ -21025,7 +21225,6 @@
        "parameter_units": "%+0.1f oct"
       }
      },
-     "hidden": 1,
      "annotation_name": "EnvF to BPF",
      "annotation": "Envelope to BPF centre: octaves added at full sweep. Range -5 to 5 %+0.1f oct. Default 0 %+0.1f oct.",
      "hint": "EnvF to BPF: Envelope to BPF centre: octaves added at full sweep."
@@ -21061,7 +21260,7 @@
      ],
      "presentation": 1,
      "presentation_rect": [
-      782,
+      1204,
       150,
       226,
       9
@@ -21078,8 +21277,7 @@
      "numinlets": 1,
      "numoutlets": 0,
      "textjustification": 0,
-     "varname": "tab_env_72",
-     "hidden": 1
+     "varname": "tab_filters_72"
     }
    },
    {
@@ -21343,44 +21541,6 @@
    },
    {
     "box": {
-     "id": "obj-558",
-     "maxclass": "panel",
-     "patching_rect": [
-      1206,
-      988,
-      548,
-      78
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      858,
-      88,
-      548,
-      78
-     ],
-     "bgcolor": [
-      0.07,
-      0.07,
-      0.075,
-      1.0
-     ],
-     "rounded": 3,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "border": 1,
-     "bordercolor": [
-      0.2,
-      0.2,
-      0.21,
-      1.0
-     ],
-     "hidden": 1,
-     "varname": "pg2_hw0"
-    }
-   },
-   {
-    "box": {
      "id": "obj-559",
      "maxclass": "comment",
      "patching_rect": [
@@ -21509,99 +21669,6 @@
      "textjustification": 1,
      "hidden": 1,
      "varname": "pg2_hw4"
-    }
-   },
-   {
-    "box": {
-     "id": "obj-563",
-     "maxclass": "panel",
-     "patching_rect": [
-      1451,
-      992,
-      1,
-      70
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      1103,
-      92,
-      1,
-      70
-     ],
-     "bgcolor": [
-      0.22,
-      0.22,
-      0.23,
-      1.0
-     ],
-     "rounded": 0,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "hidden": 1,
-     "varname": "pg2_hw5"
-    }
-   },
-   {
-    "box": {
-     "id": "obj-564",
-     "maxclass": "panel",
-     "patching_rect": [
-      1563,
-      992,
-      1,
-      70
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      1215,
-      92,
-      1,
-      70
-     ],
-     "bgcolor": [
-      0.22,
-      0.22,
-      0.23,
-      1.0
-     ],
-     "rounded": 0,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "hidden": 1,
-     "varname": "pg2_hw6"
-    }
-   },
-   {
-    "box": {
-     "id": "obj-565",
-     "maxclass": "panel",
-     "patching_rect": [
-      1660,
-      992,
-      1,
-      70
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      1312,
-      92,
-      1,
-      70
-     ],
-     "bgcolor": [
-      0.22,
-      0.22,
-      0.23,
-      1.0
-     ],
-     "rounded": 0,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1,
-     "hidden": 1,
-     "varname": "pg2_hw7"
     }
    },
    {
@@ -22685,65 +22752,7 @@
    },
    {
     "box": {
-     "id": "obj-616",
-     "maxclass": "panel",
-     "patching_rect": [
-      700,
-      900,
-      74,
-      169
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      700,
-      0,
-      74,
-      169
-     ],
-     "bgcolor": [
-      0.0784,
-      0.0745,
-      0.0706,
-      1.0
-     ],
-     "rounded": 0,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-617",
-     "maxclass": "panel",
-     "patching_rect": [
-      703,
-      904,
-      68,
-      161
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      703,
-      4,
-      68,
-      161
-     ],
-     "bgcolor": [
-      0.1294,
-      0.1216,
-      0.1137,
-      1.0
-     ],
-     "rounded": 4,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "background": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-618",
+     "id": "obj-620",
      "maxclass": "comment",
      "patching_rect": [
       706,
@@ -22774,7 +22783,7 @@
    },
    {
     "box": {
-     "id": "obj-619",
+     "id": "obj-621",
      "maxclass": "newobj",
      "patching_rect": [
       1500,
@@ -22792,7 +22801,7 @@
    },
    {
     "box": {
-     "id": "obj-620",
+     "id": "obj-622",
      "maxclass": "newobj",
      "patching_rect": [
       1500,
@@ -22811,7 +22820,7 @@
    },
    {
     "box": {
-     "id": "obj-621",
+     "id": "obj-623",
      "maxclass": "newobj",
      "patching_rect": [
       1500,
@@ -22819,12 +22828,10 @@
       120,
       22
      ],
-     "text": "sel 0 1 2 3 4",
+     "text": "sel 0 1 2",
      "numinlets": 1,
-     "numoutlets": 6,
+     "numoutlets": 4,
      "outlettype": [
-      "bang",
-      "bang",
       "bang",
       "bang",
       "bang",
@@ -22834,7 +22841,7 @@
    },
    {
     "box": {
-     "id": "obj-622",
+     "id": "obj-624",
      "maxclass": "jsui",
      "patching_rect": [
       7960,
@@ -22851,7 +22858,7 @@
      ],
      "filename": "df_button.js",
      "jsarguments": [
-      "BAND-PASS",
+      "FILTERS",
       0,
       "select"
      ],
@@ -22864,13 +22871,13 @@
      "border": 0,
      "varname": "secbtn_0",
      "annotation_name": "Section",
-     "annotation": "Shows BAND-PASS to the right of the filters (one section at a time).",
-     "hint": "Section: Shows BAND-PASS to the right of the filters (one section at a time)."
+     "annotation": "Shows FILTERS to the right of the filters (one section at a time).",
+     "hint": "Section: Shows FILTERS to the right of the filters (one section at a time)."
     }
    },
    {
     "box": {
-     "id": "obj-623",
+     "id": "obj-625",
      "maxclass": "jsui",
      "patching_rect": [
       8000,
@@ -22906,7 +22913,7 @@
    },
    {
     "box": {
-     "id": "obj-624",
+     "id": "obj-626",
      "maxclass": "jsui",
      "patching_rect": [
       8040,
@@ -22923,7 +22930,7 @@
      ],
      "filename": "df_button.js",
      "jsarguments": [
-      "ROUTING",
+      "ENGINE",
       2,
       "select"
      ],
@@ -22936,80 +22943,8 @@
      "border": 0,
      "varname": "secbtn_2",
      "annotation_name": "Section",
-     "annotation": "Shows ROUTING to the right of the filters (one section at a time).",
-     "hint": "Section: Shows ROUTING to the right of the filters (one section at a time)."
-    }
-   },
-   {
-    "box": {
-     "id": "obj-625",
-     "maxclass": "jsui",
-     "patching_rect": [
-      8080,
-      1600,
-      64,
-      18
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      706,
-      89,
-      64,
-      18
-     ],
-     "filename": "df_button.js",
-     "jsarguments": [
-      "ENGINE",
-      3,
-      "select"
-     ],
-     "numinlets": 1,
-     "numoutlets": 1,
-     "outlettype": [
-      ""
-     ],
-     "parameter_enable": 0,
-     "border": 0,
-     "varname": "secbtn_3",
-     "annotation_name": "Section",
      "annotation": "Shows ENGINE to the right of the filters (one section at a time).",
      "hint": "Section: Shows ENGINE to the right of the filters (one section at a time)."
-    }
-   },
-   {
-    "box": {
-     "id": "obj-626",
-     "maxclass": "jsui",
-     "patching_rect": [
-      8120,
-      1600,
-      64,
-      18
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      706,
-      110,
-      64,
-      18
-     ],
-     "filename": "df_button.js",
-     "jsarguments": [
-      "ENV_FILTER",
-      4,
-      "select"
-     ],
-     "numinlets": 1,
-     "numoutlets": 1,
-     "outlettype": [
-      ""
-     ],
-     "parameter_enable": 0,
-     "border": 0,
-     "varname": "secbtn_4",
-     "annotation_name": "Section",
-     "annotation": "Shows ENV FILTER to the right of the filters (one section at a time).",
-     "hint": "Section: Shows ENV FILTER to the right of the filters (one section at a time)."
     }
    },
    {
@@ -23054,7 +22989,7 @@
      "id": "obj-629",
      "maxclass": "jsui",
      "patching_rect": [
-      8160,
+      8080,
       1600,
       70,
       16
@@ -23091,7 +23026,7 @@
      "id": "obj-630",
      "maxclass": "jsui",
      "patching_rect": [
-      8200,
+      8120,
       1600,
       70,
       16
@@ -23128,7 +23063,7 @@
      "id": "obj-631",
      "maxclass": "jsui",
      "patching_rect": [
-      8240,
+      8160,
       1600,
       70,
       16
@@ -23165,7 +23100,7 @@
      "id": "obj-632",
      "maxclass": "jsui",
      "patching_rect": [
-      8280,
+      8200,
       1600,
       70,
       16
@@ -23226,7 +23161,7 @@
       200,
       22
      ],
-     "text": "script hide tab_chain_7, script hide tab_chain_8, script hide tab_chain_9, script hide tab_chain_10, script hide c_order, script hide preset_0, script hide preset_4, script hide preset_3, script hide tab_chain_11, script hide key_listen, script hide key_routing, script hide tab_chain_12, script hide tab_chain_13, script hide tab_chain_14, script hide tab_chain_15, script hide tab_chain_16, script hide blk_T_bg, script hide blk_T_name, script hide t_on, script hide blk_T_l0, script hide blk_T_m0, script hide blk_T_l1, script hide blk_T_m1, script hide blk_T_grip, script hide blk_O_bg, script hide blk_O_name, script hide o_on, script hide blk_O_l0, script hide blk_O_m0, script hide blk_O_l1, script hide blk_O_m1, script hide blk_O_l2, script hide blk_O_gr, script hide blk_O_db, script hide blk_O_grip, script hide blk_V_bg, script hide blk_V_name, script hide v_on, script hide blk_V_l0, script hide blk_V_m0, script hide blk_V_l1, script hide blk_V_m1, script hide blk_V_l2, script hide blk_V_gr, script hide blk_V_db, script hide blk_V_grip, script hide tab_chain_17, script hide g_on, script hide gate_meter, script hide tab_chain_18, script hide key_meter, script hide tab_chain_19, script hide tab_chain_20, script hide edit_page, script hide t_in, script hide t_drive, script hide t_bias, script hide t_tone, script hide t_mix, script hide t_out, script hide t_auto, script hide pg0_7, script hide o_in, script hide o_pr, script hide o_emph, script hide o_hpf, script hide o_link, script hide o_mix, script hide o_out, script hide o_mode, script hide pg1_8, script hide o_src, script hide pg1_10, script hide v_in, script hide v_thr, script hide v_rel, script hide v_hpf, script hide v_link, script hide v_mix, script hide v_out, script hide v_ratio, script hide v_att, script hide v_knee, script hide v_thrust, script hide v_type, script hide v_auto, script hide v_src, script hide g_thr, script hide g_att, script hide g_hold, script hide g_rel, script hide g_range, script hide g_hpf, script hide g_lpf, script hide pg3_7, script hide g_src, script hide pg3_9, script hide tab_chain_28, script hide tab_chain_30, script hide blk_T_hdr, script hide blk_T_cap, script hide blk_O_hdr, script hide blk_O_cap, script hide blk_V_hdr, script hide blk_V_cap, script hide blk_G_bg, script hide blk_G_hdr, script hide tab_chain_31, script hide tab_chain_32, script hide presetbtn_0, script hide presetbtn_4, script hide presetbtn_3, script hide v_det, script hide pg2_hw0, script hide pg2_hw1, script hide pg2_hw2, script hide pg2_hw3, script hide pg2_hw4, script hide pg2_hw5, script hide pg2_hw6, script hide pg2_hw7, script hide pg2_hw8, script hide pg2_hw9, script hide pg2_hw10, script hide pg2_hw11, script hide pg2_hw12, script hide pg2_hw13, script hide pg2_hw14, script hide pg2_hw15, script hide pg2_hw16, script hide pg2_hw17, script hide pg2_hw18, script hide pg2_hw19, script hide pg2_hw20, script hide pgbtn_0, script hide pgbtn_1, script hide pgbtn_2, script hide pgbtn_3, script hide tab_routing_21, script hide tab_routing_22, script hide tab_routing_23, script hide tab_routing_24, script hide flt_route, script hide route_flow, script hide tab_routing_25, script hide par_l, script hide par_h, script hide par_b, script hide tab_routing_26, script hide tab_routing_29, script hide route_diagram, script hide tab_engine_33, script hide tab_engine_34, script hide tab_engine_35, script hide tab_engine_36, script hide tab_engine_37, script hide eng_mode, script hide tab_engine_38, script hide ovs_hi, script hide tab_engine_39, script hide tab_engine_40, script hide tab_engine_41, script hide os_now_filters, script hide tab_engine_42, script hide os_now_tube, script hide tab_engine_43, script hide tab_engine_44, script hide tab_engine_45, script hide tab_engine_46, script hide tab_engine_47, script hide tab_engine_48, script hide k35_circ, script hide tab_engine_49, script hide tab_engine_50, script hide tab_engine_51, script hide tab_engine_52, script hide tab_engine_53, script hide tab_engine_54, script hide tab_engine_55, script hide tab_engine_56, script hide tab_engine_57, script hide tab_engine_58, script hide tab_engine_59, script hide tab_engine_60, script hide sh_mode, script hide sh_bal, script hide sh_corr, script hide tab_engine_61, script hide sh_harm, script hide tab_engine_62, script hide tab_engine_63, script hide sh_limit, script hide sh_clock, script hide tab_engine_64, script hide tab_engine_65, script hide tab_engine_66, script hide tab_engine_67, script hide tab_env_68, script hide tab_env_69, script hide tab_env_70, script hide tab_env_71, script hide ef_on, script hide ef_mode, script hide ef_range, script hide ef_sweep, script hide ef_peak, script hide ef_gain, script hide ef_att, script hide ef_rel, script hide ef_mix, script hide ef_out, script hide ef_to_l, script hide ef_to_h, script hide ef_to_b, script hide tab_env_72, script show tab_bandpass_0, script show tab_bandpass_1, script show tab_bandpass_2, script show tab_bandpass_3, script show b_on, script show b_model, script show b_arch, script show b_freq, script show tab_bandpass_4, script show b_bw, script show b_q, script show b_res, script show b_drive, script show b_comp, script show b_mix, script show tab_bandpass_5, script show b_pos, script show tab_bandpass_6, script show tab_bandpass_27, script show bpf_arch_glyph",
+     "text": "script hide tab_chain_7, script hide tab_chain_8, script hide tab_chain_9, script hide tab_chain_10, script hide c_order, script hide preset_0, script hide preset_4, script hide preset_3, script hide tab_chain_11, script hide key_listen, script hide key_routing, script hide tab_chain_12, script hide tab_chain_13, script hide tab_chain_14, script hide tab_chain_15, script hide tab_chain_16, script hide blk_T_bg, script hide blk_T_name, script hide t_on, script hide blk_T_l0, script hide blk_T_m0, script hide blk_T_l1, script hide blk_T_m1, script hide blk_T_grip, script hide blk_O_bg, script hide blk_O_name, script hide o_on, script hide blk_O_l0, script hide blk_O_m0, script hide blk_O_l1, script hide blk_O_m1, script hide blk_O_l2, script hide blk_O_gr, script hide blk_O_db, script hide blk_O_grip, script hide blk_V_bg, script hide blk_V_name, script hide v_on, script hide blk_V_l0, script hide blk_V_m0, script hide blk_V_l1, script hide blk_V_m1, script hide blk_V_l2, script hide blk_V_gr, script hide blk_V_db, script hide blk_V_grip, script hide tab_chain_17, script hide g_on, script hide gate_meter, script hide tab_chain_18, script hide key_meter, script hide tab_chain_19, script hide tab_chain_20, script hide edit_page, script hide t_in, script hide t_drive, script hide t_bias, script hide t_tone, script hide t_mix, script hide t_out, script hide t_auto, script hide pg0_7, script hide o_in, script hide o_pr, script hide o_emph, script hide o_hpf, script hide o_link, script hide o_mix, script hide o_out, script hide o_mode, script hide pg1_8, script hide o_src, script hide pg1_10, script hide v_in, script hide v_thr, script hide v_rel, script hide v_hpf, script hide v_link, script hide v_mix, script hide v_out, script hide v_ratio, script hide v_att, script hide v_knee, script hide v_thrust, script hide v_type, script hide v_auto, script hide v_src, script hide g_thr, script hide g_att, script hide g_hold, script hide g_rel, script hide g_range, script hide g_hpf, script hide g_lpf, script hide pg3_7, script hide g_src, script hide pg3_9, script hide tab_chain_28, script hide tab_chain_30, script hide blk_T_hdr, script hide blk_T_cap, script hide blk_O_hdr, script hide blk_O_cap, script hide blk_V_hdr, script hide blk_V_cap, script hide blk_G_bg, script hide blk_G_hdr, script hide tab_chain_31, script hide tab_chain_32, script hide presetbtn_0, script hide presetbtn_4, script hide presetbtn_3, script hide v_det, script hide pg2_hw0, script hide pg2_hw1, script hide pg2_hw2, script hide pg2_hw3, script hide pg2_hw4, script hide pg2_hw5, script hide pg2_hw6, script hide pg2_hw7, script hide pg2_hw8, script hide pg2_hw9, script hide pg2_hw10, script hide pg2_hw11, script hide pg2_hw12, script hide pg2_hw13, script hide pg2_hw14, script hide pg2_hw15, script hide pg2_hw16, script hide pg2_hw17, script hide pg2_hw18, script hide pg2_hw19, script hide pg2_hw20, script hide pgbtn_0, script hide pgbtn_1, script hide pgbtn_2, script hide pgbtn_3, script hide tab_engine_21, script hide tab_engine_22, script hide tab_engine_23, script hide tab_engine_24, script hide flt_route, script hide route_flow, script hide tab_engine_25, script hide par_l, script hide par_h, script hide par_b, script hide tab_engine_26, script hide tab_engine_29, script hide route_diagram, script hide tab_engine_33, script hide tab_engine_34, script hide tab_engine_35, script hide tab_engine_36, script hide tab_engine_37, script hide eng_mode, script hide tab_engine_38, script hide ovs_hi, script hide tab_engine_39, script hide tab_engine_40, script hide tab_engine_41, script hide os_now_filters, script hide tab_engine_42, script hide os_now_tube, script hide tab_engine_43, script hide tab_engine_44, script hide tab_engine_45, script hide tab_engine_46, script hide tab_engine_47, script hide tab_engine_48, script hide k35_circ, script hide tab_engine_49, script hide tab_engine_50, script hide tab_engine_51, script hide tab_engine_52, script hide tab_engine_53, script hide tab_engine_54, script hide tab_engine_55, script hide tab_engine_56, script hide tab_engine_57, script hide tab_engine_58, script hide tab_engine_59, script hide tab_engine_60, script hide sh_mode, script hide sh_bal, script hide sh_corr, script hide tab_engine_61, script hide sh_harm, script hide tab_engine_62, script hide tab_engine_63, script hide sh_limit, script hide sh_clock, script hide tab_engine_64, script hide tab_engine_65, script hide tab_engine_66, script hide tab_engine_67, script hide tab_engine_fill, script show tab_filters_0, script show tab_filters_1, script show tab_filters_2, script show tab_filters_3, script show b_on, script show b_model, script show b_arch, script show b_freq, script show tab_filters_4, script show b_bw, script show b_q, script show b_res, script show b_drive, script show b_comp, script show b_mix, script show tab_filters_5, script show b_pos, script show tab_filters_6, script show tab_filters_27, script show bpf_arch_glyph, script show tab_filters_68, script show tab_filters_69, script show tab_filters_70, script show tab_filters_71, script show ef_on, script show ef_mode, script show ef_range, script show ef_sweep, script show ef_peak, script show ef_gain, script show ef_att, script show ef_rel, script show ef_mix, script show ef_out, script show ef_to_l, script show ef_to_h, script show ef_to_b, script show tab_filters_72, script show tab_filters_fill",
      "numinlets": 2,
      "numoutlets": 1,
      "outlettype": [
@@ -23263,7 +23198,7 @@
       200,
       22
      ],
-     "text": "script hide tab_bandpass_0, script hide tab_bandpass_1, script hide tab_bandpass_2, script hide tab_bandpass_3, script hide b_on, script hide b_model, script hide b_arch, script hide b_freq, script hide tab_bandpass_4, script hide b_bw, script hide b_q, script hide b_res, script hide b_drive, script hide b_comp, script hide b_mix, script hide tab_bandpass_5, script hide b_pos, script hide tab_bandpass_6, script hide tab_bandpass_27, script hide bpf_arch_glyph, script hide tab_routing_21, script hide tab_routing_22, script hide tab_routing_23, script hide tab_routing_24, script hide flt_route, script hide route_flow, script hide tab_routing_25, script hide par_l, script hide par_h, script hide par_b, script hide tab_routing_26, script hide tab_routing_29, script hide route_diagram, script hide tab_engine_33, script hide tab_engine_34, script hide tab_engine_35, script hide tab_engine_36, script hide tab_engine_37, script hide eng_mode, script hide tab_engine_38, script hide ovs_hi, script hide tab_engine_39, script hide tab_engine_40, script hide tab_engine_41, script hide os_now_filters, script hide tab_engine_42, script hide os_now_tube, script hide tab_engine_43, script hide tab_engine_44, script hide tab_engine_45, script hide tab_engine_46, script hide tab_engine_47, script hide tab_engine_48, script hide k35_circ, script hide tab_engine_49, script hide tab_engine_50, script hide tab_engine_51, script hide tab_engine_52, script hide tab_engine_53, script hide tab_engine_54, script hide tab_engine_55, script hide tab_engine_56, script hide tab_engine_57, script hide tab_engine_58, script hide tab_engine_59, script hide tab_engine_60, script hide sh_mode, script hide sh_bal, script hide sh_corr, script hide tab_engine_61, script hide sh_harm, script hide tab_engine_62, script hide tab_engine_63, script hide sh_limit, script hide sh_clock, script hide tab_engine_64, script hide tab_engine_65, script hide tab_engine_66, script hide tab_engine_67, script hide tab_env_68, script hide tab_env_69, script hide tab_env_70, script hide tab_env_71, script hide ef_on, script hide ef_mode, script hide ef_range, script hide ef_sweep, script hide ef_peak, script hide ef_gain, script hide ef_att, script hide ef_rel, script hide ef_mix, script hide ef_out, script hide ef_to_l, script hide ef_to_h, script hide ef_to_b, script hide tab_env_72, script show tab_chain_7, script show tab_chain_8, script show tab_chain_9, script show tab_chain_10, script show c_order, script show tab_chain_11, script show key_listen, script show key_routing, script show tab_chain_12, script show tab_chain_13, script show tab_chain_14, script show tab_chain_15, script show tab_chain_16, script show blk_T_bg, script show blk_T_name, script show t_on, script show blk_T_l0, script show blk_T_m0, script show blk_T_l1, script show blk_T_m1, script show blk_T_grip, script show blk_O_bg, script show blk_O_name, script show o_on, script show blk_O_l0, script show blk_O_m0, script show blk_O_l1, script show blk_O_m1, script show blk_O_l2, script show blk_O_gr, script show blk_O_db, script show blk_O_grip, script show blk_V_bg, script show blk_V_name, script show v_on, script show blk_V_l0, script show blk_V_m0, script show blk_V_l1, script show blk_V_m1, script show blk_V_l2, script show blk_V_gr, script show blk_V_db, script show blk_V_grip, script show tab_chain_17, script show g_on, script show gate_meter, script show tab_chain_18, script show key_meter, script show tab_chain_19, script show tab_chain_20, script show tab_chain_28, script show tab_chain_30, script show blk_T_hdr, script show blk_T_cap, script show blk_O_hdr, script show blk_O_cap, script show blk_V_hdr, script show blk_V_cap, script show blk_G_bg, script show blk_G_hdr, script show tab_chain_31, script show tab_chain_32, script show presetbtn_0, script show presetbtn_4, script show presetbtn_3, script show pgbtn_0, script show pgbtn_1, script show pgbtn_2, script show pgbtn_3",
+     "text": "script hide tab_filters_0, script hide tab_filters_1, script hide tab_filters_2, script hide tab_filters_3, script hide b_on, script hide b_model, script hide b_arch, script hide b_freq, script hide tab_filters_4, script hide b_bw, script hide b_q, script hide b_res, script hide b_drive, script hide b_comp, script hide b_mix, script hide tab_filters_5, script hide b_pos, script hide tab_filters_6, script hide tab_filters_27, script hide bpf_arch_glyph, script hide tab_filters_68, script hide tab_filters_69, script hide tab_filters_70, script hide tab_filters_71, script hide ef_on, script hide ef_mode, script hide ef_range, script hide ef_sweep, script hide ef_peak, script hide ef_gain, script hide ef_att, script hide ef_rel, script hide ef_mix, script hide ef_out, script hide ef_to_l, script hide ef_to_h, script hide ef_to_b, script hide tab_filters_72, script hide tab_filters_fill, script hide tab_engine_21, script hide tab_engine_22, script hide tab_engine_23, script hide tab_engine_24, script hide flt_route, script hide route_flow, script hide tab_engine_25, script hide par_l, script hide par_h, script hide par_b, script hide tab_engine_26, script hide tab_engine_29, script hide route_diagram, script hide tab_engine_33, script hide tab_engine_34, script hide tab_engine_35, script hide tab_engine_36, script hide tab_engine_37, script hide eng_mode, script hide tab_engine_38, script hide ovs_hi, script hide tab_engine_39, script hide tab_engine_40, script hide tab_engine_41, script hide os_now_filters, script hide tab_engine_42, script hide os_now_tube, script hide tab_engine_43, script hide tab_engine_44, script hide tab_engine_45, script hide tab_engine_46, script hide tab_engine_47, script hide tab_engine_48, script hide k35_circ, script hide tab_engine_49, script hide tab_engine_50, script hide tab_engine_51, script hide tab_engine_52, script hide tab_engine_53, script hide tab_engine_54, script hide tab_engine_55, script hide tab_engine_56, script hide tab_engine_57, script hide tab_engine_58, script hide tab_engine_59, script hide tab_engine_60, script hide sh_mode, script hide sh_bal, script hide sh_corr, script hide tab_engine_61, script hide sh_harm, script hide tab_engine_62, script hide tab_engine_63, script hide sh_limit, script hide sh_clock, script hide tab_engine_64, script hide tab_engine_65, script hide tab_engine_66, script hide tab_engine_67, script hide tab_engine_fill, script show tab_chain_7, script show tab_chain_8, script show tab_chain_9, script show tab_chain_10, script show c_order, script show tab_chain_11, script show key_listen, script show key_routing, script show tab_chain_12, script show tab_chain_13, script show tab_chain_14, script show tab_chain_15, script show tab_chain_16, script show blk_T_bg, script show blk_T_name, script show t_on, script show blk_T_l0, script show blk_T_m0, script show blk_T_l1, script show blk_T_m1, script show blk_T_grip, script show blk_O_bg, script show blk_O_name, script show o_on, script show blk_O_l0, script show blk_O_m0, script show blk_O_l1, script show blk_O_m1, script show blk_O_l2, script show blk_O_gr, script show blk_O_db, script show blk_O_grip, script show blk_V_bg, script show blk_V_name, script show v_on, script show blk_V_l0, script show blk_V_m0, script show blk_V_l1, script show blk_V_m1, script show blk_V_l2, script show blk_V_gr, script show blk_V_db, script show blk_V_grip, script show tab_chain_17, script show g_on, script show gate_meter, script show tab_chain_18, script show key_meter, script show tab_chain_19, script show tab_chain_20, script show tab_chain_28, script show tab_chain_30, script show blk_T_hdr, script show blk_T_cap, script show blk_O_hdr, script show blk_O_cap, script show blk_V_hdr, script show blk_V_cap, script show blk_G_bg, script show blk_G_hdr, script show tab_chain_31, script show tab_chain_32, script show presetbtn_0, script show presetbtn_4, script show presetbtn_3, script show pgbtn_0, script show pgbtn_1, script show pgbtn_2, script show pgbtn_3",
      "numinlets": 2,
      "numoutlets": 1,
      "outlettype": [
@@ -23300,7 +23235,7 @@
       200,
       22
      ],
-     "text": "script hide tab_bandpass_0, script hide tab_bandpass_1, script hide tab_bandpass_2, script hide tab_bandpass_3, script hide b_on, script hide b_model, script hide b_arch, script hide b_freq, script hide tab_bandpass_4, script hide b_bw, script hide b_q, script hide b_res, script hide b_drive, script hide b_comp, script hide b_mix, script hide tab_bandpass_5, script hide b_pos, script hide tab_bandpass_6, script hide tab_bandpass_27, script hide bpf_arch_glyph, script hide tab_chain_7, script hide tab_chain_8, script hide tab_chain_9, script hide tab_chain_10, script hide c_order, script hide preset_0, script hide preset_4, script hide preset_3, script hide tab_chain_11, script hide key_listen, script hide key_routing, script hide tab_chain_12, script hide tab_chain_13, script hide tab_chain_14, script hide tab_chain_15, script hide tab_chain_16, script hide blk_T_bg, script hide blk_T_name, script hide t_on, script hide blk_T_l0, script hide blk_T_m0, script hide blk_T_l1, script hide blk_T_m1, script hide blk_T_grip, script hide blk_O_bg, script hide blk_O_name, script hide o_on, script hide blk_O_l0, script hide blk_O_m0, script hide blk_O_l1, script hide blk_O_m1, script hide blk_O_l2, script hide blk_O_gr, script hide blk_O_db, script hide blk_O_grip, script hide blk_V_bg, script hide blk_V_name, script hide v_on, script hide blk_V_l0, script hide blk_V_m0, script hide blk_V_l1, script hide blk_V_m1, script hide blk_V_l2, script hide blk_V_gr, script hide blk_V_db, script hide blk_V_grip, script hide tab_chain_17, script hide g_on, script hide gate_meter, script hide tab_chain_18, script hide key_meter, script hide tab_chain_19, script hide tab_chain_20, script hide edit_page, script hide t_in, script hide t_drive, script hide t_bias, script hide t_tone, script hide t_mix, script hide t_out, script hide t_auto, script hide pg0_7, script hide o_in, script hide o_pr, script hide o_emph, script hide o_hpf, script hide o_link, script hide o_mix, script hide o_out, script hide o_mode, script hide pg1_8, script hide o_src, script hide pg1_10, script hide v_in, script hide v_thr, script hide v_rel, script hide v_hpf, script hide v_link, script hide v_mix, script hide v_out, script hide v_ratio, script hide v_att, script hide v_knee, script hide v_thrust, script hide v_type, script hide v_auto, script hide v_src, script hide g_thr, script hide g_att, script hide g_hold, script hide g_rel, script hide g_range, script hide g_hpf, script hide g_lpf, script hide pg3_7, script hide g_src, script hide pg3_9, script hide tab_chain_28, script hide tab_chain_30, script hide blk_T_hdr, script hide blk_T_cap, script hide blk_O_hdr, script hide blk_O_cap, script hide blk_V_hdr, script hide blk_V_cap, script hide blk_G_bg, script hide blk_G_hdr, script hide tab_chain_31, script hide tab_chain_32, script hide presetbtn_0, script hide presetbtn_4, script hide presetbtn_3, script hide v_det, script hide pg2_hw0, script hide pg2_hw1, script hide pg2_hw2, script hide pg2_hw3, script hide pg2_hw4, script hide pg2_hw5, script hide pg2_hw6, script hide pg2_hw7, script hide pg2_hw8, script hide pg2_hw9, script hide pg2_hw10, script hide pg2_hw11, script hide pg2_hw12, script hide pg2_hw13, script hide pg2_hw14, script hide pg2_hw15, script hide pg2_hw16, script hide pg2_hw17, script hide pg2_hw18, script hide pg2_hw19, script hide pg2_hw20, script hide pgbtn_0, script hide pgbtn_1, script hide pgbtn_2, script hide pgbtn_3, script hide tab_engine_33, script hide tab_engine_34, script hide tab_engine_35, script hide tab_engine_36, script hide tab_engine_37, script hide eng_mode, script hide tab_engine_38, script hide ovs_hi, script hide tab_engine_39, script hide tab_engine_40, script hide tab_engine_41, script hide os_now_filters, script hide tab_engine_42, script hide os_now_tube, script hide tab_engine_43, script hide tab_engine_44, script hide tab_engine_45, script hide tab_engine_46, script hide tab_engine_47, script hide tab_engine_48, script hide k35_circ, script hide tab_engine_49, script hide tab_engine_50, script hide tab_engine_51, script hide tab_engine_52, script hide tab_engine_53, script hide tab_engine_54, script hide tab_engine_55, script hide tab_engine_56, script hide tab_engine_57, script hide tab_engine_58, script hide tab_engine_59, script hide tab_engine_60, script hide sh_mode, script hide sh_bal, script hide sh_corr, script hide tab_engine_61, script hide sh_harm, script hide tab_engine_62, script hide tab_engine_63, script hide sh_limit, script hide sh_clock, script hide tab_engine_64, script hide tab_engine_65, script hide tab_engine_66, script hide tab_engine_67, script hide tab_env_68, script hide tab_env_69, script hide tab_env_70, script hide tab_env_71, script hide ef_on, script hide ef_mode, script hide ef_range, script hide ef_sweep, script hide ef_peak, script hide ef_gain, script hide ef_att, script hide ef_rel, script hide ef_mix, script hide ef_out, script hide ef_to_l, script hide ef_to_h, script hide ef_to_b, script hide tab_env_72, script show tab_routing_21, script show tab_routing_22, script show tab_routing_23, script show tab_routing_24, script show flt_route, script show route_flow, script show tab_routing_25, script show par_l, script show par_h, script show par_b, script show tab_routing_29, script show route_diagram",
+     "text": "script hide tab_filters_0, script hide tab_filters_1, script hide tab_filters_2, script hide tab_filters_3, script hide b_on, script hide b_model, script hide b_arch, script hide b_freq, script hide tab_filters_4, script hide b_bw, script hide b_q, script hide b_res, script hide b_drive, script hide b_comp, script hide b_mix, script hide tab_filters_5, script hide b_pos, script hide tab_filters_6, script hide tab_filters_27, script hide bpf_arch_glyph, script hide tab_filters_68, script hide tab_filters_69, script hide tab_filters_70, script hide tab_filters_71, script hide ef_on, script hide ef_mode, script hide ef_range, script hide ef_sweep, script hide ef_peak, script hide ef_gain, script hide ef_att, script hide ef_rel, script hide ef_mix, script hide ef_out, script hide ef_to_l, script hide ef_to_h, script hide ef_to_b, script hide tab_filters_72, script hide tab_filters_fill, script hide tab_chain_7, script hide tab_chain_8, script hide tab_chain_9, script hide tab_chain_10, script hide c_order, script hide preset_0, script hide preset_4, script hide preset_3, script hide tab_chain_11, script hide key_listen, script hide key_routing, script hide tab_chain_12, script hide tab_chain_13, script hide tab_chain_14, script hide tab_chain_15, script hide tab_chain_16, script hide blk_T_bg, script hide blk_T_name, script hide t_on, script hide blk_T_l0, script hide blk_T_m0, script hide blk_T_l1, script hide blk_T_m1, script hide blk_T_grip, script hide blk_O_bg, script hide blk_O_name, script hide o_on, script hide blk_O_l0, script hide blk_O_m0, script hide blk_O_l1, script hide blk_O_m1, script hide blk_O_l2, script hide blk_O_gr, script hide blk_O_db, script hide blk_O_grip, script hide blk_V_bg, script hide blk_V_name, script hide v_on, script hide blk_V_l0, script hide blk_V_m0, script hide blk_V_l1, script hide blk_V_m1, script hide blk_V_l2, script hide blk_V_gr, script hide blk_V_db, script hide blk_V_grip, script hide tab_chain_17, script hide g_on, script hide gate_meter, script hide tab_chain_18, script hide key_meter, script hide tab_chain_19, script hide tab_chain_20, script hide edit_page, script hide t_in, script hide t_drive, script hide t_bias, script hide t_tone, script hide t_mix, script hide t_out, script hide t_auto, script hide pg0_7, script hide o_in, script hide o_pr, script hide o_emph, script hide o_hpf, script hide o_link, script hide o_mix, script hide o_out, script hide o_mode, script hide pg1_8, script hide o_src, script hide pg1_10, script hide v_in, script hide v_thr, script hide v_rel, script hide v_hpf, script hide v_link, script hide v_mix, script hide v_out, script hide v_ratio, script hide v_att, script hide v_knee, script hide v_thrust, script hide v_type, script hide v_auto, script hide v_src, script hide g_thr, script hide g_att, script hide g_hold, script hide g_rel, script hide g_range, script hide g_hpf, script hide g_lpf, script hide pg3_7, script hide g_src, script hide pg3_9, script hide tab_chain_28, script hide tab_chain_30, script hide blk_T_hdr, script hide blk_T_cap, script hide blk_O_hdr, script hide blk_O_cap, script hide blk_V_hdr, script hide blk_V_cap, script hide blk_G_bg, script hide blk_G_hdr, script hide tab_chain_31, script hide tab_chain_32, script hide presetbtn_0, script hide presetbtn_4, script hide presetbtn_3, script hide v_det, script hide pg2_hw0, script hide pg2_hw1, script hide pg2_hw2, script hide pg2_hw3, script hide pg2_hw4, script hide pg2_hw5, script hide pg2_hw6, script hide pg2_hw7, script hide pg2_hw8, script hide pg2_hw9, script hide pg2_hw10, script hide pg2_hw11, script hide pg2_hw12, script hide pg2_hw13, script hide pg2_hw14, script hide pg2_hw15, script hide pg2_hw16, script hide pg2_hw17, script hide pg2_hw18, script hide pg2_hw19, script hide pg2_hw20, script hide pgbtn_0, script hide pgbtn_1, script hide pgbtn_2, script hide pgbtn_3, script show tab_engine_21, script show tab_engine_22, script show tab_engine_23, script show tab_engine_24, script show flt_route, script show route_flow, script show tab_engine_25, script show par_l, script show par_h, script show par_b, script show tab_engine_29, script show route_diagram, script show tab_engine_33, script show tab_engine_34, script show tab_engine_35, script show tab_engine_36, script show tab_engine_37, script show eng_mode, script show tab_engine_38, script show ovs_hi, script show tab_engine_39, script show tab_engine_40, script show tab_engine_41, script show os_now_filters, script show tab_engine_42, script show os_now_tube, script show tab_engine_43, script show tab_engine_44, script show tab_engine_45, script show tab_engine_46, script show tab_engine_47, script show tab_engine_48, script show k35_circ, script show tab_engine_49, script show tab_engine_50, script show tab_engine_51, script show tab_engine_52, script show tab_engine_53, script show tab_engine_54, script show tab_engine_55, script show tab_engine_56, script show tab_engine_57, script show tab_engine_58, script show tab_engine_59, script show tab_engine_60, script show sh_mode, script show sh_bal, script show sh_corr, script show tab_engine_61, script show sh_harm, script show tab_engine_62, script show tab_engine_63, script show sh_limit, script show sh_clock, script show tab_engine_64, script show tab_engine_65, script show tab_engine_66, script show tab_engine_67, script show tab_engine_fill",
      "numinlets": 2,
      "numoutlets": 1,
      "outlettype": [
@@ -23311,80 +23246,6 @@
    {
     "box": {
      "id": "obj-639",
-     "maxclass": "newobj",
-     "patching_rect": [
-      1620,
-      1530,
-      40,
-      22
-     ],
-     "text": "t b b",
-     "numinlets": 1,
-     "numoutlets": 2,
-     "outlettype": [
-      "bang",
-      "bang"
-     ]
-    }
-   },
-   {
-    "box": {
-     "id": "obj-640",
-     "maxclass": "message",
-     "patching_rect": [
-      1620,
-      1560,
-      200,
-      22
-     ],
-     "text": "script hide tab_bandpass_0, script hide tab_bandpass_1, script hide tab_bandpass_2, script hide tab_bandpass_3, script hide b_on, script hide b_model, script hide b_arch, script hide b_freq, script hide tab_bandpass_4, script hide b_bw, script hide b_q, script hide b_res, script hide b_drive, script hide b_comp, script hide b_mix, script hide tab_bandpass_5, script hide b_pos, script hide tab_bandpass_6, script hide tab_bandpass_27, script hide bpf_arch_glyph, script hide tab_chain_7, script hide tab_chain_8, script hide tab_chain_9, script hide tab_chain_10, script hide c_order, script hide preset_0, script hide preset_4, script hide preset_3, script hide tab_chain_11, script hide key_listen, script hide key_routing, script hide tab_chain_12, script hide tab_chain_13, script hide tab_chain_14, script hide tab_chain_15, script hide tab_chain_16, script hide blk_T_bg, script hide blk_T_name, script hide t_on, script hide blk_T_l0, script hide blk_T_m0, script hide blk_T_l1, script hide blk_T_m1, script hide blk_T_grip, script hide blk_O_bg, script hide blk_O_name, script hide o_on, script hide blk_O_l0, script hide blk_O_m0, script hide blk_O_l1, script hide blk_O_m1, script hide blk_O_l2, script hide blk_O_gr, script hide blk_O_db, script hide blk_O_grip, script hide blk_V_bg, script hide blk_V_name, script hide v_on, script hide blk_V_l0, script hide blk_V_m0, script hide blk_V_l1, script hide blk_V_m1, script hide blk_V_l2, script hide blk_V_gr, script hide blk_V_db, script hide blk_V_grip, script hide tab_chain_17, script hide g_on, script hide gate_meter, script hide tab_chain_18, script hide key_meter, script hide tab_chain_19, script hide tab_chain_20, script hide edit_page, script hide t_in, script hide t_drive, script hide t_bias, script hide t_tone, script hide t_mix, script hide t_out, script hide t_auto, script hide pg0_7, script hide o_in, script hide o_pr, script hide o_emph, script hide o_hpf, script hide o_link, script hide o_mix, script hide o_out, script hide o_mode, script hide pg1_8, script hide o_src, script hide pg1_10, script hide v_in, script hide v_thr, script hide v_rel, script hide v_hpf, script hide v_link, script hide v_mix, script hide v_out, script hide v_ratio, script hide v_att, script hide v_knee, script hide v_thrust, script hide v_type, script hide v_auto, script hide v_src, script hide g_thr, script hide g_att, script hide g_hold, script hide g_rel, script hide g_range, script hide g_hpf, script hide g_lpf, script hide pg3_7, script hide g_src, script hide pg3_9, script hide tab_chain_28, script hide tab_chain_30, script hide blk_T_hdr, script hide blk_T_cap, script hide blk_O_hdr, script hide blk_O_cap, script hide blk_V_hdr, script hide blk_V_cap, script hide blk_G_bg, script hide blk_G_hdr, script hide tab_chain_31, script hide tab_chain_32, script hide presetbtn_0, script hide presetbtn_4, script hide presetbtn_3, script hide v_det, script hide pg2_hw0, script hide pg2_hw1, script hide pg2_hw2, script hide pg2_hw3, script hide pg2_hw4, script hide pg2_hw5, script hide pg2_hw6, script hide pg2_hw7, script hide pg2_hw8, script hide pg2_hw9, script hide pg2_hw10, script hide pg2_hw11, script hide pg2_hw12, script hide pg2_hw13, script hide pg2_hw14, script hide pg2_hw15, script hide pg2_hw16, script hide pg2_hw17, script hide pg2_hw18, script hide pg2_hw19, script hide pg2_hw20, script hide pgbtn_0, script hide pgbtn_1, script hide pgbtn_2, script hide pgbtn_3, script hide tab_routing_21, script hide tab_routing_22, script hide tab_routing_23, script hide tab_routing_24, script hide flt_route, script hide route_flow, script hide tab_routing_25, script hide par_l, script hide par_h, script hide par_b, script hide tab_routing_26, script hide tab_routing_29, script hide route_diagram, script hide tab_env_68, script hide tab_env_69, script hide tab_env_70, script hide tab_env_71, script hide ef_on, script hide ef_mode, script hide ef_range, script hide ef_sweep, script hide ef_peak, script hide ef_gain, script hide ef_att, script hide ef_rel, script hide ef_mix, script hide ef_out, script hide ef_to_l, script hide ef_to_h, script hide ef_to_b, script hide tab_env_72, script show tab_engine_33, script show tab_engine_34, script show tab_engine_35, script show tab_engine_36, script show tab_engine_37, script show eng_mode, script show tab_engine_38, script show ovs_hi, script show tab_engine_39, script show tab_engine_40, script show tab_engine_41, script show os_now_filters, script show tab_engine_42, script show os_now_tube, script show tab_engine_43, script show tab_engine_44, script show tab_engine_45, script show tab_engine_46, script show tab_engine_47, script show tab_engine_48, script show k35_circ, script show tab_engine_49, script show tab_engine_50, script show tab_engine_51, script show tab_engine_52, script show tab_engine_53, script show tab_engine_54, script show tab_engine_55, script show tab_engine_56, script show tab_engine_57, script show tab_engine_58, script show tab_engine_59, script show tab_engine_60, script show sh_mode, script show sh_bal, script show sh_corr, script show tab_engine_61, script show sh_harm, script show tab_engine_62, script show tab_engine_63, script show sh_limit, script show sh_clock, script show tab_engine_64, script show tab_engine_65, script show tab_engine_66, script show tab_engine_67",
-     "numinlets": 2,
-     "numoutlets": 1,
-     "outlettype": [
-      ""
-     ]
-    }
-   },
-   {
-    "box": {
-     "id": "obj-641",
-     "maxclass": "newobj",
-     "patching_rect": [
-      1660,
-      1530,
-      40,
-      22
-     ],
-     "text": "t b b",
-     "numinlets": 1,
-     "numoutlets": 2,
-     "outlettype": [
-      "bang",
-      "bang"
-     ]
-    }
-   },
-   {
-    "box": {
-     "id": "obj-642",
-     "maxclass": "message",
-     "patching_rect": [
-      1660,
-      1560,
-      200,
-      22
-     ],
-     "text": "script hide tab_bandpass_0, script hide tab_bandpass_1, script hide tab_bandpass_2, script hide tab_bandpass_3, script hide b_on, script hide b_model, script hide b_arch, script hide b_freq, script hide tab_bandpass_4, script hide b_bw, script hide b_q, script hide b_res, script hide b_drive, script hide b_comp, script hide b_mix, script hide tab_bandpass_5, script hide b_pos, script hide tab_bandpass_6, script hide tab_bandpass_27, script hide bpf_arch_glyph, script hide tab_chain_7, script hide tab_chain_8, script hide tab_chain_9, script hide tab_chain_10, script hide c_order, script hide preset_0, script hide preset_4, script hide preset_3, script hide tab_chain_11, script hide key_listen, script hide key_routing, script hide tab_chain_12, script hide tab_chain_13, script hide tab_chain_14, script hide tab_chain_15, script hide tab_chain_16, script hide blk_T_bg, script hide blk_T_name, script hide t_on, script hide blk_T_l0, script hide blk_T_m0, script hide blk_T_l1, script hide blk_T_m1, script hide blk_T_grip, script hide blk_O_bg, script hide blk_O_name, script hide o_on, script hide blk_O_l0, script hide blk_O_m0, script hide blk_O_l1, script hide blk_O_m1, script hide blk_O_l2, script hide blk_O_gr, script hide blk_O_db, script hide blk_O_grip, script hide blk_V_bg, script hide blk_V_name, script hide v_on, script hide blk_V_l0, script hide blk_V_m0, script hide blk_V_l1, script hide blk_V_m1, script hide blk_V_l2, script hide blk_V_gr, script hide blk_V_db, script hide blk_V_grip, script hide tab_chain_17, script hide g_on, script hide gate_meter, script hide tab_chain_18, script hide key_meter, script hide tab_chain_19, script hide tab_chain_20, script hide edit_page, script hide t_in, script hide t_drive, script hide t_bias, script hide t_tone, script hide t_mix, script hide t_out, script hide t_auto, script hide pg0_7, script hide o_in, script hide o_pr, script hide o_emph, script hide o_hpf, script hide o_link, script hide o_mix, script hide o_out, script hide o_mode, script hide pg1_8, script hide o_src, script hide pg1_10, script hide v_in, script hide v_thr, script hide v_rel, script hide v_hpf, script hide v_link, script hide v_mix, script hide v_out, script hide v_ratio, script hide v_att, script hide v_knee, script hide v_thrust, script hide v_type, script hide v_auto, script hide v_src, script hide g_thr, script hide g_att, script hide g_hold, script hide g_rel, script hide g_range, script hide g_hpf, script hide g_lpf, script hide pg3_7, script hide g_src, script hide pg3_9, script hide tab_chain_28, script hide tab_chain_30, script hide blk_T_hdr, script hide blk_T_cap, script hide blk_O_hdr, script hide blk_O_cap, script hide blk_V_hdr, script hide blk_V_cap, script hide blk_G_bg, script hide blk_G_hdr, script hide tab_chain_31, script hide tab_chain_32, script hide presetbtn_0, script hide presetbtn_4, script hide presetbtn_3, script hide v_det, script hide pg2_hw0, script hide pg2_hw1, script hide pg2_hw2, script hide pg2_hw3, script hide pg2_hw4, script hide pg2_hw5, script hide pg2_hw6, script hide pg2_hw7, script hide pg2_hw8, script hide pg2_hw9, script hide pg2_hw10, script hide pg2_hw11, script hide pg2_hw12, script hide pg2_hw13, script hide pg2_hw14, script hide pg2_hw15, script hide pg2_hw16, script hide pg2_hw17, script hide pg2_hw18, script hide pg2_hw19, script hide pg2_hw20, script hide pgbtn_0, script hide pgbtn_1, script hide pgbtn_2, script hide pgbtn_3, script hide tab_routing_21, script hide tab_routing_22, script hide tab_routing_23, script hide tab_routing_24, script hide flt_route, script hide route_flow, script hide tab_routing_25, script hide par_l, script hide par_h, script hide par_b, script hide tab_routing_26, script hide tab_routing_29, script hide route_diagram, script hide tab_engine_33, script hide tab_engine_34, script hide tab_engine_35, script hide tab_engine_36, script hide tab_engine_37, script hide eng_mode, script hide tab_engine_38, script hide ovs_hi, script hide tab_engine_39, script hide tab_engine_40, script hide tab_engine_41, script hide os_now_filters, script hide tab_engine_42, script hide os_now_tube, script hide tab_engine_43, script hide tab_engine_44, script hide tab_engine_45, script hide tab_engine_46, script hide tab_engine_47, script hide tab_engine_48, script hide k35_circ, script hide tab_engine_49, script hide tab_engine_50, script hide tab_engine_51, script hide tab_engine_52, script hide tab_engine_53, script hide tab_engine_54, script hide tab_engine_55, script hide tab_engine_56, script hide tab_engine_57, script hide tab_engine_58, script hide tab_engine_59, script hide tab_engine_60, script hide sh_mode, script hide sh_bal, script hide sh_corr, script hide tab_engine_61, script hide sh_harm, script hide tab_engine_62, script hide tab_engine_63, script hide sh_limit, script hide sh_clock, script hide tab_engine_64, script hide tab_engine_65, script hide tab_engine_66, script hide tab_engine_67, script show tab_env_68, script show tab_env_69, script show tab_env_70, script show tab_env_71, script show ef_on, script show ef_mode, script show ef_range, script show ef_sweep, script show ef_peak, script show ef_gain, script show ef_att, script show ef_rel, script show ef_mix, script show ef_out, script show ef_to_l, script show ef_to_h, script show ef_to_b, script show tab_env_72",
-     "numinlets": 2,
-     "numoutlets": 1,
-     "outlettype": [
-      ""
-     ]
-    }
-   },
-   {
-    "box": {
-     "id": "obj-643",
      "maxclass": "newobj",
      "patching_rect": [
       1700,
@@ -23402,7 +23263,7 @@
    },
    {
     "box": {
-     "id": "obj-644",
+     "id": "obj-640",
      "maxclass": "newobj",
      "patching_rect": [
       1700,
@@ -23421,7 +23282,7 @@
    },
    {
     "box": {
-     "id": "obj-645",
+     "id": "obj-641",
      "maxclass": "message",
      "patching_rect": [
       1760,
@@ -33282,44 +33143,8 @@
    {
     "patchline": {
      "source": [
-      "obj-619",
-      0
-     ],
-     "destination": [
-      "obj-620",
-      0
-     ]
-    }
-   },
-   {
-    "patchline": {
-     "source": [
-      "obj-620",
-      0
-     ],
-     "destination": [
       "obj-621",
       0
-     ]
-    }
-   },
-   {
-    "patchline": {
-     "source": [
-      "obj-622",
-      0
-     ],
-     "destination": [
-      "obj-619",
-      0
-     ]
-    }
-   },
-   {
-    "patchline": {
-     "source": [
-      "obj-620",
-      1
      ],
      "destination": [
       "obj-622",
@@ -33330,20 +33155,8 @@
    {
     "patchline": {
      "source": [
-      "obj-623",
+      "obj-622",
       0
-     ],
-     "destination": [
-      "obj-619",
-      0
-     ]
-    }
-   },
-   {
-    "patchline": {
-     "source": [
-      "obj-620",
-      1
      ],
      "destination": [
       "obj-623",
@@ -33358,7 +33171,7 @@
       0
      ],
      "destination": [
-      "obj-619",
+      "obj-621",
       0
      ]
     }
@@ -33366,7 +33179,7 @@
    {
     "patchline": {
      "source": [
-      "obj-620",
+      "obj-622",
       1
      ],
      "destination": [
@@ -33382,7 +33195,7 @@
       0
      ],
      "destination": [
-      "obj-619",
+      "obj-621",
       0
      ]
     }
@@ -33390,7 +33203,7 @@
    {
     "patchline": {
      "source": [
-      "obj-620",
+      "obj-622",
       1
      ],
      "destination": [
@@ -33406,7 +33219,7 @@
       0
      ],
      "destination": [
-      "obj-619",
+      "obj-621",
       0
      ]
     }
@@ -33414,7 +33227,7 @@
    {
     "patchline": {
      "source": [
-      "obj-620",
+      "obj-622",
       1
      ],
      "destination": [
@@ -33546,7 +33359,7 @@
    {
     "patchline": {
      "source": [
-      "obj-621",
+      "obj-623",
       0
      ],
      "destination": [
@@ -33582,7 +33395,7 @@
    {
     "patchline": {
      "source": [
-      "obj-621",
+      "obj-623",
       1
      ],
      "destination": [
@@ -33630,7 +33443,7 @@
    {
     "patchline": {
      "source": [
-      "obj-621",
+      "obj-623",
       2
      ],
      "destination": [
@@ -33666,83 +33479,11 @@
    {
     "patchline": {
      "source": [
-      "obj-621",
-      3
-     ],
-     "destination": [
-      "obj-639",
-      0
-     ]
-    }
-   },
-   {
-    "patchline": {
-     "source": [
-      "obj-639",
-      1
-     ],
-     "destination": [
-      "obj-640",
-      0
-     ]
-    }
-   },
-   {
-    "patchline": {
-     "source": [
-      "obj-640",
-      0
-     ],
-     "destination": [
-      "obj-142",
-      0
-     ]
-    }
-   },
-   {
-    "patchline": {
-     "source": [
-      "obj-621",
-      4
-     ],
-     "destination": [
-      "obj-641",
-      0
-     ]
-    }
-   },
-   {
-    "patchline": {
-     "source": [
-      "obj-641",
-      1
-     ],
-     "destination": [
-      "obj-642",
-      0
-     ]
-    }
-   },
-   {
-    "patchline": {
-     "source": [
-      "obj-642",
-      0
-     ],
-     "destination": [
-      "obj-142",
-      0
-     ]
-    }
-   },
-   {
-    "patchline": {
-     "source": [
       "obj-4",
       0
      ],
      "destination": [
-      "obj-643",
+      "obj-639",
       0
      ]
     }
@@ -33750,11 +33491,11 @@
    {
     "patchline": {
      "source": [
-      "obj-643",
+      "obj-639",
       0
      ],
      "destination": [
-      "obj-644",
+      "obj-640",
       0
      ]
     }
@@ -33762,11 +33503,11 @@
    {
     "patchline": {
      "source": [
-      "obj-644",
+      "obj-640",
       1
      ],
      "destination": [
-      "obj-645",
+      "obj-641",
       0
      ]
     }
@@ -33774,7 +33515,7 @@
    {
     "patchline": {
      "source": [
-      "obj-645",
+      "obj-641",
       0
      ],
      "destination": [
@@ -33786,7 +33527,7 @@
    {
     "patchline": {
      "source": [
-      "obj-645",
+      "obj-641",
       0
      ],
      "destination": [
@@ -33798,7 +33539,7 @@
    {
     "patchline": {
      "source": [
-      "obj-645",
+      "obj-641",
       0
      ],
      "destination": [
@@ -33810,7 +33551,7 @@
    {
     "patchline": {
      "source": [
-      "obj-645",
+      "obj-641",
       0
      ],
      "destination": [
@@ -33822,11 +33563,11 @@
    {
     "patchline": {
      "source": [
-      "obj-644",
+      "obj-640",
       0
      ],
      "destination": [
-      "obj-619",
+      "obj-621",
       0
      ]
     }
