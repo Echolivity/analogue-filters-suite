@@ -69,7 +69,7 @@ tab_shown = {v for vs in TABMAP["shown"].values() for v in vs}
 vis = [b for b in B if b.get("presentation") and (b.get("varname") in tab_shown or not (b.get("hidden") and not b.get("varname", "").startswith("pg") and not b.get("parameter_enable")))]
 oob = [b.get("varname", b["id"]) for b in vis if (r := b["presentation_rect"]) and (r[0] < 0 or r[1] < 0 or r[0] + r[2] > W + 0.01 or r[1] + r[3] > T.H + 0.01)]
 check("all presented objects inside the device (w=%d, h=169)" % W, not oob, ", ".join(map(str, oob[:5])))
-INTER = {"live.dial", "live.tab", "live.text", "live.menu", "live.slider", "live.routing", "live.numbox"}
+INTER = {"live.dial", "live.tab", "live.text", "live.menu", "live.slider", "live.routing", "live.numbox", "umenu"}
 def page_of(b):
     vn = b.get("varname", "")
     if b.get("parameter_enable") and vn[:2] in ("t_", "o_", "v_", "g_") and not vn.endswith("_on"):

@@ -168,6 +168,11 @@ for b in order:
         ax.text(x + w / 2, y + h / 2, "◀ DRAG ▶", color=(0.1, 0.08, 0.06), fontsize=5.0 * S * 0.72, ha="center", va="center", fontweight="bold")
     elif mc == "live.numbox":
         ax.text(x + 2, y + h / 2, "0.0", color=c(b.get("textcolor", [0.9, 0.9, 0.9])), fontsize=7 * S * 0.72, va="center")
+    elif mc == "umenu":
+        ax.add_patch(Rectangle((x, y), w, h, fc=c(b.get("bgcolor", [0.09, 0.086, 0.082])), ec=(0.31, 0.28, 0.255), lw=0.6))
+        it = b.get("items") or [""]
+        ax.text(x + 4, y + h / 2, f"{it[0]}", color=c(b.get("textcolor", [0.9, 0.9, 0.9])), fontsize=6.5 * S * 0.72, va="center")
+        ax.text(x + w - 4, y + h / 2, "▾", color=c(b.get("textcolor", [0.9, 0.9, 0.9])), fontsize=6.5 * S * 0.72, va="center", ha="right")
     elif mc == "live.routing":
         ax.add_patch(Rectangle((x, y), w, 15, fc=(0.09, 0.086, 0.082), ec=(0.31, 0.28, 0.255), lw=0.6))
         ax.add_patch(Rectangle((x, y + 18), w, 15, fc=(0.09, 0.086, 0.082), ec=(0.31, 0.28, 0.255), lw=0.6))

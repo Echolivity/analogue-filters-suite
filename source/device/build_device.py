@@ -319,7 +319,7 @@ for i in range(3, 15):
                                 "patching_rect": [20 + 50 * i, 680, 40, 22]}})
     gp["lines"].append({"patchline": {"source": ["obj-3", i - 1], "destination": [f"obj-out{i}", 0]}})
 
-# external key: plugin~ channels 3/4 (Live routes the chosen track into them via live.routing)
+# external key: plugin~ channels 3/4 (Live routes the chosen source into them; df_key.js sets the DeviceIO)
 plug34 = newobj("plugin~ 3 4", [130, 700, 80, 22], 2, 2, ["signal", "signal"])
 connect(plug34, 0, gen, 2)
 connect(plug34, 1, gen, 3)
@@ -366,8 +366,10 @@ for name, idx in DYN.PRESETS.items():
     px += wdt + 4
 comment("KEY LISTEN", [CX + 542, 8, 52, 10], MUTED, T.F_TINY, 1)
 tab("key_listen", "Key Listen", "Key Listen", [CX + 596, 5, 198, 15], ["OFF", "OPTO", "VCA", "GATE"], 0, CREAM)
-kr = box("live.routing", [1600, 800, 120, 40], [CX + 640, 120, 152, 34], numinlets=1, numoutlets=1, outlettype=[""],
+kr = box("live.routing", [1600, 800, 120, 40], None, numinlets=1, numoutlets=1, outlettype=[""],
          varname="key_routing", fontsize=8.0, textcolor=T.TEXT)
+# ^ v1.5 box kept so every box id stays stable (ids are parameter identity in saved sets); it is no longer in the
+#   panel: live.routing is not a UI object and drew nothing in Live. The menus are built at the end (df_key.js).
 comment("EXTERNAL KEY (SIDECHAIN)", [CX + 640, 107, 152, 10], MUTED, T.F_TINY, 1)
 
 # flow strip: IN -> slot1 -> slot2 -> slot3 -> GATE -> OUT
@@ -1018,6 +1020,28 @@ for state in (0, 1):
 # connections are untouched (compat: presentation_rect / hidden are UI keys; varnames are added only where an
 # object had none, and only to non-parameter objects; the chain's "script sendbox" moves are shifted by the
 # same offset). The chain's own page logic (edit_page) is re-sent when the CHAIN tab opens.
+# External key input selector (v1.6, appended last so earlier box ids are unchanged). df_key.js reads and sets the
+# key DeviceIO (this_device audio_inputs 0 = plugin~ 3/4) and fills two umenus; Live stores the routing with the set.
+comment("FROM", [CX + 640, 121, 26, 10], MUTED, T.F_TINY, 1)
+comment("TAP", [CX + 640, 139, 26, 10], MUTED, T.F_TINY, 1)
+_um = dict(numinlets=1, numoutlets=3, outlettype=["int", "", ""], fontsize=8.0, fontname="Arial Bold",
+           bgcolor=PANEL, textcolor=T.TEXT, arrow=1,
+           items=["No Input"], parameter_enable=0)
+key_src = box("umenu", [1600, 800, 120, 22], [CX + 668, 118, 124, 16], varname="key_src", **_um)
+key_tap = box("umenu", [1740, 800, 120, 22], [CX + 668, 136, 124, 16], varname="key_tap", **dict(_um, items=["-"]))
+kjs = newobj("js df_key.js", [1600, 760, 90, 22], 1, 2, ["", ""])
+kdl = newobj("deferlow", [1600, 730, 60, 22], 1, 1, [""])
+kpt = newobj("prepend type", [1600, 840, 80, 22], 1, 1, [""])
+kpc = newobj("prepend channel", [1740, 840, 95, 22], 1, 1, [""])
+connect(thisdev, 0, kdl, 0)
+connect(kdl, 0, kjs, 0)
+connect(kjs, 0, key_src, 0)
+connect(kjs, 1, key_tap, 0)
+connect(key_src, 0, kpt, 0)
+connect(key_tap, 0, kpc, 0)
+connect(kpt, 0, kjs, 0)
+connect(kpc, 0, kjs, 0)
+
 # Three tabs, each nearly as wide as the chain (the widest section), so no tab leaves a large empty strip
 # (user, first Live test): FILTERS = BAND-PASS + ENV FILTER, CHAIN, ENGINE = ENGINE/K35/SHERMAN + ROUTING.
 # Each tab lists its source spans (x0, x1 in the v1.5 wide layout); they are placed side by side from PX - 2.
