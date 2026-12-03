@@ -1154,11 +1154,12 @@ for v in PG_BTNS:
     connect(ld0, 0, BID(v), 0)
 connect(ldt, 0, sec_int, 0)
 def _zorder(bs):
-    """Live draws boxes in list order. Panels go first, largest area first (chassis, plates, wells, then hairlines),
-    so every control, label and meter draws above them; the order among other boxes is unchanged."""
-    area = lambda b: -(b["box"].get("presentation_rect", [0, 0, 0, 0])[2] * b["box"].get("presentation_rect", [0, 0, 0, 0])[3])
+    """Live draws the FIRST box of the list on top (tested in Live 12 / Max 8.6: [red, green, text] shows only red;
+    [text, green, red] shows all three). So every control, label and meter comes first, then the panels, smallest
+    area first (hairlines, wells, plates, chassis last = at the bottom); the order among other boxes is unchanged."""
+    area = lambda b: b["box"].get("presentation_rect", [0, 0, 0, 0])[2] * b["box"].get("presentation_rect", [0, 0, 0, 0])[3]
     pn = [b for b in bs if b["box"]["maxclass"] == "panel"]
-    return sorted(pn, key=area) + [b for b in bs if b["box"]["maxclass"] != "panel"]
+    return [b for b in bs if b["box"]["maxclass"] != "panel"] + sorted(pn, key=area)
 
 
 TAB_MAP = {"tabs": [t[0] for t in TABS], "members": tab_members, "shown": tab_show, "selector_buttons": SEC_BTNS, "page_buttons": PG_BTNS}

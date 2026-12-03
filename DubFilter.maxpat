@@ -54,1651 +54,6 @@
   "boxes": [
    {
     "box": {
-     "id": "obj-617",
-     "maxclass": "panel",
-     "patching_rect": [
-      700,
-      900,
-      880,
-      169
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      700,
-      0,
-      880,
-      169
-     ],
-     "bgcolor": [
-      0.0784,
-      0.0745,
-      0.0706,
-      1.0
-     ],
-     "rounded": 0,
-     "numinlets": 1,
-     "numoutlets": 0
-    }
-   },
-   {
-    "box": {
-     "id": "obj-138",
-     "maxclass": "panel",
-     "patching_rect": [
-      1122,
-      900,
-      806,
-      169
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      774,
-      0,
-      806,
-      169
-     ],
-     "bgcolor": [
-      0.0784,
-      0.0745,
-      0.0706,
-      1.0
-     ],
-     "rounded": 0,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "varname": "tab_chain_7",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-139",
-     "maxclass": "panel",
-     "patching_rect": [
-      1124,
-      904,
-      800,
-      161
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      776,
-      4,
-      800,
-      161
-     ],
-     "bgcolor": [
-      0.1294,
-      0.1216,
-      0.1137,
-      1.0
-     ],
-     "rounded": 4,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "border": 1,
-     "bordercolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ],
-     "varname": "tab_chain_8",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-6",
-     "maxclass": "panel",
-     "patching_rect": [
-      0,
-      900,
-      700,
-      169
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      0,
-      0,
-      700,
-      169
-     ],
-     "bgcolor": [
-      0.0784,
-      0.0745,
-      0.0706,
-      1.0
-     ],
-     "rounded": 0,
-     "numinlets": 1,
-     "numoutlets": 0
-    }
-   },
-   {
-    "box": {
-     "id": "obj-90",
-     "maxclass": "panel",
-     "patching_rect": [
-      700,
-      900,
-      424,
-      169
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      774,
-      0,
-      424,
-      169
-     ],
-     "bgcolor": [
-      0.0784,
-      0.0745,
-      0.0706,
-      1.0
-     ],
-     "rounded": 0,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "varname": "tab_filters_0"
-    }
-   },
-   {
-    "box": {
-     "id": "obj-91",
-     "maxclass": "panel",
-     "patching_rect": [
-      702,
-      904,
-      418,
-      161
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      776,
-      4,
-      418,
-      161
-     ],
-     "bgcolor": [
-      0.1294,
-      0.1216,
-      0.1137,
-      1.0
-     ],
-     "rounded": 4,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "border": 1,
-     "bordercolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ],
-     "varname": "tab_filters_1"
-    }
-   },
-   {
-    "box": {
-     "id": "obj-7",
-     "maxclass": "panel",
-     "patching_rect": [
-      4,
-      904,
-      298,
-      161
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      4,
-      4,
-      298,
-      161
-     ],
-     "bgcolor": [
-      0.1294,
-      0.1216,
-      0.1137,
-      1.0
-     ],
-     "rounded": 4,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "border": 1,
-     "bordercolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ]
-    }
-   },
-   {
-    "box": {
-     "id": "obj-43",
-     "maxclass": "panel",
-     "patching_rect": [
-      398,
-      904,
-      298,
-      161
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      398,
-      4,
-      298,
-      161
-     ],
-     "bgcolor": [
-      0.1294,
-      0.1216,
-      0.1137,
-      1.0
-     ],
-     "rounded": 4,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "border": 1,
-     "bordercolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ]
-    }
-   },
-   {
-    "box": {
-     "id": "obj-558",
-     "maxclass": "panel",
-     "patching_rect": [
-      1206,
-      988,
-      548,
-      78
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      858,
-      88,
-      548,
-      78
-     ],
-     "bgcolor": [
-      0.07,
-      0.07,
-      0.075,
-      1.0
-     ],
-     "rounded": 3,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "border": 1,
-     "bordercolor": [
-      0.2,
-      0.2,
-      0.21,
-      1.0
-     ],
-     "hidden": 1,
-     "varname": "pg2_hw0"
-    }
-   },
-   {
-    "box": {
-     "id": "obj-518",
-     "maxclass": "panel",
-     "patching_rect": [
-      2506,
-      900,
-      242,
-      169
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      1196,
-      0,
-      242,
-      169
-     ],
-     "bgcolor": [
-      0.0784,
-      0.0745,
-      0.0706,
-      1.0
-     ],
-     "rounded": 0,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "varname": "tab_filters_68"
-    }
-   },
-   {
-    "box": {
-     "id": "obj-519",
-     "maxclass": "panel",
-     "patching_rect": [
-      2508,
-      904,
-      236,
-      161
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      1198,
-      4,
-      236,
-      161
-     ],
-     "bgcolor": [
-      0.1294,
-      0.1216,
-      0.1137,
-      1.0
-     ],
-     "rounded": 4,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "border": 1,
-     "bordercolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ],
-     "varname": "tab_filters_69"
-    }
-   },
-   {
-    "box": {
-     "id": "obj-616",
-     "maxclass": "panel",
-     "patching_rect": [
-      1356,
-      904,
-      220,
-      161
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      1356,
-      4,
-      220,
-      161
-     ],
-     "bgcolor": [
-      0.1294,
-      0.1216,
-      0.1137,
-      1.0
-     ],
-     "rounded": 4,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "border": 1,
-     "bordercolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ],
-     "varname": "tab_engine_fill",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-323",
-     "maxclass": "panel",
-     "patching_rect": [
-      1926,
-      900,
-      206,
-      169
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      1150,
-      0,
-      206,
-      169
-     ],
-     "bgcolor": [
-      0.0784,
-      0.0745,
-      0.0706,
-      1.0
-     ],
-     "rounded": 0,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "varname": "tab_engine_21",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-324",
-     "maxclass": "panel",
-     "patching_rect": [
-      1928,
-      904,
-      200,
-      161
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      1152,
-      4,
-      200,
-      161
-     ],
-     "bgcolor": [
-      0.1294,
-      0.1216,
-      0.1137,
-      1.0
-     ],
-     "rounded": 4,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "border": 1,
-     "bordercolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ],
-     "varname": "tab_engine_22",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-495",
-     "maxclass": "panel",
-     "patching_rect": [
-      2352,
-      900,
-      156,
-      169
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      996,
-      0,
-      156,
-      169
-     ],
-     "bgcolor": [
-      0.0784,
-      0.0745,
-      0.0706,
-      1.0
-     ],
-     "rounded": 0,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "varname": "tab_engine_57",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-496",
-     "maxclass": "panel",
-     "patching_rect": [
-      2354,
-      904,
-      150,
-      161
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      998,
-      4,
-      150,
-      161
-     ],
-     "bgcolor": [
-      0.1294,
-      0.1216,
-      0.1137,
-      1.0
-     ],
-     "rounded": 4,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "border": 1,
-     "bordercolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ],
-     "varname": "tab_engine_58",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-615",
-     "maxclass": "panel",
-     "patching_rect": [
-      1441,
-      904,
-      135,
-      161
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      1441,
-      4,
-      135,
-      161
-     ],
-     "bgcolor": [
-      0.1294,
-      0.1216,
-      0.1137,
-      1.0
-     ],
-     "rounded": 4,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "border": 1,
-     "bordercolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ],
-     "varname": "tab_filters_fill"
-    }
-   },
-   {
-    "box": {
-     "id": "obj-455",
-     "maxclass": "panel",
-     "patching_rect": [
-      2130,
-      900,
-      128,
-      169
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      774,
-      0,
-      128,
-      169
-     ],
-     "bgcolor": [
-      0.0784,
-      0.0745,
-      0.0706,
-      1.0
-     ],
-     "rounded": 0,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "varname": "tab_engine_33",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-456",
-     "maxclass": "panel",
-     "patching_rect": [
-      2132,
-      904,
-      122,
-      161
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      776,
-      4,
-      122,
-      161
-     ],
-     "bgcolor": [
-      0.1294,
-      0.1216,
-      0.1137,
-      1.0
-     ],
-     "rounded": 4,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "border": 1,
-     "bordercolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ],
-     "varname": "tab_engine_34",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-480",
-     "maxclass": "panel",
-     "patching_rect": [
-      2256,
-      900,
-      98,
-      169
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      900,
-      0,
-      98,
-      169
-     ],
-     "bgcolor": [
-      0.0784,
-      0.0745,
-      0.0706,
-      1.0
-     ],
-     "rounded": 0,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "varname": "tab_engine_44",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-481",
-     "maxclass": "panel",
-     "patching_rect": [
-      2258,
-      904,
-      92,
-      161
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      902,
-      4,
-      92,
-      161
-     ],
-     "bgcolor": [
-      0.1294,
-      0.1216,
-      0.1137,
-      1.0
-     ],
-     "rounded": 4,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "border": 1,
-     "bordercolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ],
-     "varname": "tab_engine_45",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-77",
-     "maxclass": "panel",
-     "patching_rect": [
-      306,
-      904,
-      88,
-      161
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      306,
-      4,
-      88,
-      161
-     ],
-     "bgcolor": [
-      0.1294,
-      0.1216,
-      0.1137,
-      1.0
-     ],
-     "rounded": 4,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "border": 1,
-     "bordercolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ]
-    }
-   },
-   {
-    "box": {
-     "id": "obj-352",
-     "maxclass": "panel",
-     "patching_rect": [
-      2600,
-      1500,
-      798,
-      17
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      777,
-      5,
-      798,
-      17
-     ],
-     "bgcolor": [
-      0.1686,
-      0.1569,
-      0.1451,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "varname": "tab_chain_28",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-618",
-     "maxclass": "panel",
-     "patching_rect": [
-      700,
-      900,
-      74,
-      169
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      700,
-      0,
-      74,
-      169
-     ],
-     "bgcolor": [
-      0.0784,
-      0.0745,
-      0.0706,
-      1.0
-     ],
-     "rounded": 0,
-     "numinlets": 1,
-     "numoutlets": 0
-    }
-   },
-   {
-    "box": {
-     "id": "obj-619",
-     "maxclass": "panel",
-     "patching_rect": [
-      703,
-      904,
-      68,
-      161
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      703,
-      4,
-      68,
-      161
-     ],
-     "bgcolor": [
-      0.1294,
-      0.1216,
-      0.1137,
-      1.0
-     ],
-     "rounded": 4,
-     "numinlets": 1,
-     "numoutlets": 0
-    }
-   },
-   {
-    "box": {
-     "id": "obj-163",
-     "maxclass": "panel",
-     "patching_rect": [
-      1146,
-      926,
-      172,
-      60
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      798,
-      26,
-      172,
-      60
-     ],
-     "bgcolor": [
-      0.0902,
-      0.0863,
-      0.0824,
-      1.0
-     ],
-     "rounded": 4,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "border": 1,
-     "bordercolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ],
-     "varname": "blk_T_bg",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-172",
-     "maxclass": "panel",
-     "patching_rect": [
-      1336,
-      926,
-      172,
-      60
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      988,
-      26,
-      172,
-      60
-     ],
-     "bgcolor": [
-      0.0902,
-      0.0863,
-      0.0824,
-      1.0
-     ],
-     "rounded": 4,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "border": 1,
-     "bordercolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ],
-     "varname": "blk_O_bg",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-186",
-     "maxclass": "panel",
-     "patching_rect": [
-      1526,
-      926,
-      172,
-      60
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      1178,
-      26,
-      172,
-      60
-     ],
-     "bgcolor": [
-      0.0902,
-      0.0863,
-      0.0824,
-      1.0
-     ],
-     "rounded": 4,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "border": 1,
-     "bordercolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ],
-     "varname": "blk_V_bg",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-363",
-     "maxclass": "panel",
-     "patching_rect": [
-      2880,
-      1500,
-      172,
-      60
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      1368,
-      26,
-      172,
-      60
-     ],
-     "bgcolor": [
-      0.0902,
-      0.0863,
-      0.0824,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "border": 1,
-     "bordercolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ],
-     "varname": "blk_G_bg",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-351",
-     "maxclass": "panel",
-     "patching_rect": [
-      2560,
-      1500,
-      416,
-      17
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      777,
-      5,
-      416,
-      17
-     ],
-     "bgcolor": [
-      0.1686,
-      0.1569,
-      0.1451,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "varname": "tab_filters_27"
-    }
-   },
-   {
-    "box": {
-     "id": "obj-348",
-     "maxclass": "panel",
-     "patching_rect": [
-      2440,
-      1500,
-      296,
-      17
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      5,
-      5,
-      296,
-      17
-     ],
-     "bgcolor": [
-      0.1686,
-      0.1569,
-      0.1451,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0
-    }
-   },
-   {
-    "box": {
-     "id": "obj-350",
-     "maxclass": "panel",
-     "patching_rect": [
-      2520,
-      1500,
-      296,
-      17
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      399,
-      5,
-      296,
-      17
-     ],
-     "bgcolor": [
-      0.1686,
-      0.1569,
-      0.1451,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0
-    }
-   },
-   {
-    "box": {
-     "id": "obj-520",
-     "maxclass": "panel",
-     "patching_rect": [
-      6640,
-      1500,
-      234,
-      17
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      1199,
-      5,
-      234,
-      17
-     ],
-     "bgcolor": [
-      0.1686,
-      0.1569,
-      0.1451,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "varname": "tab_filters_70"
-    }
-   },
-   {
-    "box": {
-     "id": "obj-353",
-     "maxclass": "panel",
-     "patching_rect": [
-      2640,
-      1500,
-      198,
-      17
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      1153,
-      5,
-      198,
-      17
-     ],
-     "bgcolor": [
-      0.1686,
-      0.1569,
-      0.1451,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "varname": "tab_engine_29",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-357",
-     "maxclass": "panel",
-     "patching_rect": [
-      2760,
-      1500,
-      170,
-      15
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      799,
-      27,
-      170,
-      15
-     ],
-     "bgcolor": [
-      0.1686,
-      0.1569,
-      0.1451,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "varname": "blk_T_hdr",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-359",
-     "maxclass": "panel",
-     "patching_rect": [
-      2800,
-      1500,
-      170,
-      15
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      989,
-      27,
-      170,
-      15
-     ],
-     "bgcolor": [
-      0.1686,
-      0.1569,
-      0.1451,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "varname": "blk_O_hdr",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-361",
-     "maxclass": "panel",
-     "patching_rect": [
-      2840,
-      1500,
-      170,
-      15
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      1179,
-      27,
-      170,
-      15
-     ],
-     "bgcolor": [
-      0.1686,
-      0.1569,
-      0.1451,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "varname": "blk_V_hdr",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-364",
-     "maxclass": "panel",
-     "patching_rect": [
-      2920,
-      1500,
-      170,
-      15
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      1369,
-      27,
-      170,
-      15
-     ],
-     "bgcolor": [
-      0.1686,
-      0.1569,
-      0.1451,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "varname": "blk_G_hdr",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-497",
-     "maxclass": "panel",
-     "patching_rect": [
-      6600,
-      1500,
-      148,
-      17
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      999,
-      5,
-      148,
-      17
-     ],
-     "bgcolor": [
-      0.1686,
-      0.1569,
-      0.1451,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "varname": "tab_engine_59",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-457",
-     "maxclass": "panel",
-     "patching_rect": [
-      6480,
-      1500,
-      120,
-      17
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      777,
-      5,
-      120,
-      17
-     ],
-     "bgcolor": [
-      0.1686,
-      0.1569,
-      0.1451,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "varname": "tab_engine_35",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-482",
-     "maxclass": "panel",
-     "patching_rect": [
-      6560,
-      1500,
-      90,
-      17
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      903,
-      5,
-      90,
-      17
-     ],
-     "bgcolor": [
-      0.1686,
-      0.1569,
-      0.1451,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "varname": "tab_engine_46",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-349",
-     "maxclass": "panel",
-     "patching_rect": [
-      2480,
-      1500,
-      86,
-      17
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      307,
-      5,
-      86,
-      17
-     ],
-     "bgcolor": [
-      0.1686,
-      0.1569,
-      0.1451,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0
-    }
-   },
-   {
-    "box": {
-     "id": "obj-141",
-     "maxclass": "panel",
-     "patching_rect": [
-      1124,
-      1200,
-      692,
-      2
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      777,
-      22,
-      798,
-      1
-     ],
-     "bgcolor": [
-      0.4863,
-      0.4471,
-      0.4,
-      1.0
-     ],
-     "rounded": 0,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "varname": "tab_chain_10",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-356",
-     "maxclass": "panel",
-     "patching_rect": [
-      2720,
-      1500,
-      788,
-      1
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      782,
-      89,
-      788,
-      1
-     ],
-     "bgcolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "varname": "tab_chain_30",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-92",
-     "maxclass": "panel",
-     "patching_rect": [
-      702,
-      1200,
-      348,
-      3
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      777,
-      22,
-      416,
-      1
-     ],
-     "bgcolor": [
-      0.4863,
-      0.4471,
-      0.4,
-      1.0
-     ],
-     "rounded": 0,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "varname": "tab_filters_2"
-    }
-   },
-   {
-    "box": {
-     "id": "obj-8",
-     "maxclass": "panel",
-     "patching_rect": [
-      4,
-      1200,
-      298,
-      3
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      5,
-      22,
-      296,
-      1
-     ],
-     "bgcolor": [
-      0.4863,
-      0.4471,
-      0.4,
-      1.0
-     ],
-     "rounded": 0,
-     "numinlets": 1,
-     "numoutlets": 0
-    }
-   },
-   {
-    "box": {
-     "id": "obj-44",
-     "maxclass": "panel",
-     "patching_rect": [
-      398,
-      1200,
-      298,
-      3
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      399,
-      22,
-      296,
-      1
-     ],
-     "bgcolor": [
-      0.4863,
-      0.4471,
-      0.4,
-      1.0
-     ],
-     "rounded": 0,
-     "numinlets": 1,
-     "numoutlets": 0
-    }
-   },
-   {
-    "box": {
-     "id": "obj-465",
-     "maxclass": "panel",
-     "patching_rect": [
-      6520,
-      1500,
-      110,
-      1
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      782,
-      104,
-      110,
-      1
-     ],
-     "bgcolor": [
-      0.3098,
-      0.2824,
-      0.2549,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "varname": "tab_engine_39",
-     "hidden": 1
-    }
-   },
-   {
-    "box": {
-     "id": "obj-354",
-     "maxclass": "panel",
-     "patching_rect": [
-      2680,
-      1500,
-      80,
-      1
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      310,
-      64,
-      80,
-      1
-     ],
-     "bgcolor": [
-      0.4863,
-      0.4471,
-      0.4,
-      1.0
-     ],
-     "rounded": 2,
-     "numinlets": 1,
-     "numoutlets": 0
-    }
-   },
-   {
-    "box": {
-     "id": "obj-563",
-     "maxclass": "panel",
-     "patching_rect": [
-      1451,
-      992,
-      1,
-      70
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      1103,
-      92,
-      1,
-      70
-     ],
-     "bgcolor": [
-      0.22,
-      0.22,
-      0.23,
-      1.0
-     ],
-     "rounded": 0,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "hidden": 1,
-     "varname": "pg2_hw5"
-    }
-   },
-   {
-    "box": {
-     "id": "obj-564",
-     "maxclass": "panel",
-     "patching_rect": [
-      1563,
-      992,
-      1,
-      70
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      1215,
-      92,
-      1,
-      70
-     ],
-     "bgcolor": [
-      0.22,
-      0.22,
-      0.23,
-      1.0
-     ],
-     "rounded": 0,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "hidden": 1,
-     "varname": "pg2_hw6"
-    }
-   },
-   {
-    "box": {
-     "id": "obj-565",
-     "maxclass": "panel",
-     "patching_rect": [
-      1660,
-      992,
-      1,
-      70
-     ],
-     "presentation": 1,
-     "presentation_rect": [
-      1312,
-      92,
-      1,
-      70
-     ],
-     "bgcolor": [
-      0.22,
-      0.22,
-      0.23,
-      1.0
-     ],
-     "rounded": 0,
-     "numinlets": 1,
-     "numoutlets": 0,
-     "hidden": 1,
-     "varname": "pg2_hw7"
-    }
-   },
-   {
-    "box": {
      "id": "obj-1",
      "maxclass": "newobj",
      "patching_rect": [
@@ -23296,6 +21651,1651 @@
      "outlettype": [
       ""
      ]
+    }
+   },
+   {
+    "box": {
+     "id": "obj-563",
+     "maxclass": "panel",
+     "patching_rect": [
+      1451,
+      992,
+      1,
+      70
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      1103,
+      92,
+      1,
+      70
+     ],
+     "bgcolor": [
+      0.22,
+      0.22,
+      0.23,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "hidden": 1,
+     "varname": "pg2_hw5"
+    }
+   },
+   {
+    "box": {
+     "id": "obj-564",
+     "maxclass": "panel",
+     "patching_rect": [
+      1563,
+      992,
+      1,
+      70
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      1215,
+      92,
+      1,
+      70
+     ],
+     "bgcolor": [
+      0.22,
+      0.22,
+      0.23,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "hidden": 1,
+     "varname": "pg2_hw6"
+    }
+   },
+   {
+    "box": {
+     "id": "obj-565",
+     "maxclass": "panel",
+     "patching_rect": [
+      1660,
+      992,
+      1,
+      70
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      1312,
+      92,
+      1,
+      70
+     ],
+     "bgcolor": [
+      0.22,
+      0.22,
+      0.23,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "hidden": 1,
+     "varname": "pg2_hw7"
+    }
+   },
+   {
+    "box": {
+     "id": "obj-354",
+     "maxclass": "panel",
+     "patching_rect": [
+      2680,
+      1500,
+      80,
+      1
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      310,
+      64,
+      80,
+      1
+     ],
+     "bgcolor": [
+      0.4863,
+      0.4471,
+      0.4,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0
+    }
+   },
+   {
+    "box": {
+     "id": "obj-465",
+     "maxclass": "panel",
+     "patching_rect": [
+      6520,
+      1500,
+      110,
+      1
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      782,
+      104,
+      110,
+      1
+     ],
+     "bgcolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_engine_39",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-8",
+     "maxclass": "panel",
+     "patching_rect": [
+      4,
+      1200,
+      298,
+      3
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      5,
+      22,
+      296,
+      1
+     ],
+     "bgcolor": [
+      0.4863,
+      0.4471,
+      0.4,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
+     "numoutlets": 0
+    }
+   },
+   {
+    "box": {
+     "id": "obj-44",
+     "maxclass": "panel",
+     "patching_rect": [
+      398,
+      1200,
+      298,
+      3
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      399,
+      22,
+      296,
+      1
+     ],
+     "bgcolor": [
+      0.4863,
+      0.4471,
+      0.4,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
+     "numoutlets": 0
+    }
+   },
+   {
+    "box": {
+     "id": "obj-92",
+     "maxclass": "panel",
+     "patching_rect": [
+      702,
+      1200,
+      348,
+      3
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      777,
+      22,
+      416,
+      1
+     ],
+     "bgcolor": [
+      0.4863,
+      0.4471,
+      0.4,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_filters_2"
+    }
+   },
+   {
+    "box": {
+     "id": "obj-356",
+     "maxclass": "panel",
+     "patching_rect": [
+      2720,
+      1500,
+      788,
+      1
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      782,
+      89,
+      788,
+      1
+     ],
+     "bgcolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_chain_30",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-141",
+     "maxclass": "panel",
+     "patching_rect": [
+      1124,
+      1200,
+      692,
+      2
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      777,
+      22,
+      798,
+      1
+     ],
+     "bgcolor": [
+      0.4863,
+      0.4471,
+      0.4,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_chain_10",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-349",
+     "maxclass": "panel",
+     "patching_rect": [
+      2480,
+      1500,
+      86,
+      17
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      307,
+      5,
+      86,
+      17
+     ],
+     "bgcolor": [
+      0.1686,
+      0.1569,
+      0.1451,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0
+    }
+   },
+   {
+    "box": {
+     "id": "obj-482",
+     "maxclass": "panel",
+     "patching_rect": [
+      6560,
+      1500,
+      90,
+      17
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      903,
+      5,
+      90,
+      17
+     ],
+     "bgcolor": [
+      0.1686,
+      0.1569,
+      0.1451,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_engine_46",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-457",
+     "maxclass": "panel",
+     "patching_rect": [
+      6480,
+      1500,
+      120,
+      17
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      777,
+      5,
+      120,
+      17
+     ],
+     "bgcolor": [
+      0.1686,
+      0.1569,
+      0.1451,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_engine_35",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-497",
+     "maxclass": "panel",
+     "patching_rect": [
+      6600,
+      1500,
+      148,
+      17
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      999,
+      5,
+      148,
+      17
+     ],
+     "bgcolor": [
+      0.1686,
+      0.1569,
+      0.1451,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_engine_59",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-357",
+     "maxclass": "panel",
+     "patching_rect": [
+      2760,
+      1500,
+      170,
+      15
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      799,
+      27,
+      170,
+      15
+     ],
+     "bgcolor": [
+      0.1686,
+      0.1569,
+      0.1451,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "blk_T_hdr",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-359",
+     "maxclass": "panel",
+     "patching_rect": [
+      2800,
+      1500,
+      170,
+      15
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      989,
+      27,
+      170,
+      15
+     ],
+     "bgcolor": [
+      0.1686,
+      0.1569,
+      0.1451,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "blk_O_hdr",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-361",
+     "maxclass": "panel",
+     "patching_rect": [
+      2840,
+      1500,
+      170,
+      15
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      1179,
+      27,
+      170,
+      15
+     ],
+     "bgcolor": [
+      0.1686,
+      0.1569,
+      0.1451,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "blk_V_hdr",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-364",
+     "maxclass": "panel",
+     "patching_rect": [
+      2920,
+      1500,
+      170,
+      15
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      1369,
+      27,
+      170,
+      15
+     ],
+     "bgcolor": [
+      0.1686,
+      0.1569,
+      0.1451,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "blk_G_hdr",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-353",
+     "maxclass": "panel",
+     "patching_rect": [
+      2640,
+      1500,
+      198,
+      17
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      1153,
+      5,
+      198,
+      17
+     ],
+     "bgcolor": [
+      0.1686,
+      0.1569,
+      0.1451,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_engine_29",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-520",
+     "maxclass": "panel",
+     "patching_rect": [
+      6640,
+      1500,
+      234,
+      17
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      1199,
+      5,
+      234,
+      17
+     ],
+     "bgcolor": [
+      0.1686,
+      0.1569,
+      0.1451,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_filters_70"
+    }
+   },
+   {
+    "box": {
+     "id": "obj-348",
+     "maxclass": "panel",
+     "patching_rect": [
+      2440,
+      1500,
+      296,
+      17
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      5,
+      5,
+      296,
+      17
+     ],
+     "bgcolor": [
+      0.1686,
+      0.1569,
+      0.1451,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0
+    }
+   },
+   {
+    "box": {
+     "id": "obj-350",
+     "maxclass": "panel",
+     "patching_rect": [
+      2520,
+      1500,
+      296,
+      17
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      399,
+      5,
+      296,
+      17
+     ],
+     "bgcolor": [
+      0.1686,
+      0.1569,
+      0.1451,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0
+    }
+   },
+   {
+    "box": {
+     "id": "obj-351",
+     "maxclass": "panel",
+     "patching_rect": [
+      2560,
+      1500,
+      416,
+      17
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      777,
+      5,
+      416,
+      17
+     ],
+     "bgcolor": [
+      0.1686,
+      0.1569,
+      0.1451,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_filters_27"
+    }
+   },
+   {
+    "box": {
+     "id": "obj-163",
+     "maxclass": "panel",
+     "patching_rect": [
+      1146,
+      926,
+      172,
+      60
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      798,
+      26,
+      172,
+      60
+     ],
+     "bgcolor": [
+      0.0902,
+      0.0863,
+      0.0824,
+      1.0
+     ],
+     "rounded": 4,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "border": 1,
+     "bordercolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ],
+     "varname": "blk_T_bg",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-172",
+     "maxclass": "panel",
+     "patching_rect": [
+      1336,
+      926,
+      172,
+      60
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      988,
+      26,
+      172,
+      60
+     ],
+     "bgcolor": [
+      0.0902,
+      0.0863,
+      0.0824,
+      1.0
+     ],
+     "rounded": 4,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "border": 1,
+     "bordercolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ],
+     "varname": "blk_O_bg",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-186",
+     "maxclass": "panel",
+     "patching_rect": [
+      1526,
+      926,
+      172,
+      60
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      1178,
+      26,
+      172,
+      60
+     ],
+     "bgcolor": [
+      0.0902,
+      0.0863,
+      0.0824,
+      1.0
+     ],
+     "rounded": 4,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "border": 1,
+     "bordercolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ],
+     "varname": "blk_V_bg",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-363",
+     "maxclass": "panel",
+     "patching_rect": [
+      2880,
+      1500,
+      172,
+      60
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      1368,
+      26,
+      172,
+      60
+     ],
+     "bgcolor": [
+      0.0902,
+      0.0863,
+      0.0824,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "border": 1,
+     "bordercolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ],
+     "varname": "blk_G_bg",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-619",
+     "maxclass": "panel",
+     "patching_rect": [
+      703,
+      904,
+      68,
+      161
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      703,
+      4,
+      68,
+      161
+     ],
+     "bgcolor": [
+      0.1294,
+      0.1216,
+      0.1137,
+      1.0
+     ],
+     "rounded": 4,
+     "numinlets": 1,
+     "numoutlets": 0
+    }
+   },
+   {
+    "box": {
+     "id": "obj-618",
+     "maxclass": "panel",
+     "patching_rect": [
+      700,
+      900,
+      74,
+      169
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      700,
+      0,
+      74,
+      169
+     ],
+     "bgcolor": [
+      0.0784,
+      0.0745,
+      0.0706,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
+     "numoutlets": 0
+    }
+   },
+   {
+    "box": {
+     "id": "obj-352",
+     "maxclass": "panel",
+     "patching_rect": [
+      2600,
+      1500,
+      798,
+      17
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      777,
+      5,
+      798,
+      17
+     ],
+     "bgcolor": [
+      0.1686,
+      0.1569,
+      0.1451,
+      1.0
+     ],
+     "rounded": 2,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_chain_28",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-77",
+     "maxclass": "panel",
+     "patching_rect": [
+      306,
+      904,
+      88,
+      161
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      306,
+      4,
+      88,
+      161
+     ],
+     "bgcolor": [
+      0.1294,
+      0.1216,
+      0.1137,
+      1.0
+     ],
+     "rounded": 4,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "border": 1,
+     "bordercolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ]
+    }
+   },
+   {
+    "box": {
+     "id": "obj-481",
+     "maxclass": "panel",
+     "patching_rect": [
+      2258,
+      904,
+      92,
+      161
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      902,
+      4,
+      92,
+      161
+     ],
+     "bgcolor": [
+      0.1294,
+      0.1216,
+      0.1137,
+      1.0
+     ],
+     "rounded": 4,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "border": 1,
+     "bordercolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ],
+     "varname": "tab_engine_45",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-480",
+     "maxclass": "panel",
+     "patching_rect": [
+      2256,
+      900,
+      98,
+      169
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      900,
+      0,
+      98,
+      169
+     ],
+     "bgcolor": [
+      0.0784,
+      0.0745,
+      0.0706,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_engine_44",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-456",
+     "maxclass": "panel",
+     "patching_rect": [
+      2132,
+      904,
+      122,
+      161
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      776,
+      4,
+      122,
+      161
+     ],
+     "bgcolor": [
+      0.1294,
+      0.1216,
+      0.1137,
+      1.0
+     ],
+     "rounded": 4,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "border": 1,
+     "bordercolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ],
+     "varname": "tab_engine_34",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-455",
+     "maxclass": "panel",
+     "patching_rect": [
+      2130,
+      900,
+      128,
+      169
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      774,
+      0,
+      128,
+      169
+     ],
+     "bgcolor": [
+      0.0784,
+      0.0745,
+      0.0706,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_engine_33",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-615",
+     "maxclass": "panel",
+     "patching_rect": [
+      1441,
+      904,
+      135,
+      161
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      1441,
+      4,
+      135,
+      161
+     ],
+     "bgcolor": [
+      0.1294,
+      0.1216,
+      0.1137,
+      1.0
+     ],
+     "rounded": 4,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "border": 1,
+     "bordercolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ],
+     "varname": "tab_filters_fill"
+    }
+   },
+   {
+    "box": {
+     "id": "obj-496",
+     "maxclass": "panel",
+     "patching_rect": [
+      2354,
+      904,
+      150,
+      161
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      998,
+      4,
+      150,
+      161
+     ],
+     "bgcolor": [
+      0.1294,
+      0.1216,
+      0.1137,
+      1.0
+     ],
+     "rounded": 4,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "border": 1,
+     "bordercolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ],
+     "varname": "tab_engine_58",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-495",
+     "maxclass": "panel",
+     "patching_rect": [
+      2352,
+      900,
+      156,
+      169
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      996,
+      0,
+      156,
+      169
+     ],
+     "bgcolor": [
+      0.0784,
+      0.0745,
+      0.0706,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_engine_57",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-324",
+     "maxclass": "panel",
+     "patching_rect": [
+      1928,
+      904,
+      200,
+      161
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      1152,
+      4,
+      200,
+      161
+     ],
+     "bgcolor": [
+      0.1294,
+      0.1216,
+      0.1137,
+      1.0
+     ],
+     "rounded": 4,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "border": 1,
+     "bordercolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ],
+     "varname": "tab_engine_22",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-323",
+     "maxclass": "panel",
+     "patching_rect": [
+      1926,
+      900,
+      206,
+      169
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      1150,
+      0,
+      206,
+      169
+     ],
+     "bgcolor": [
+      0.0784,
+      0.0745,
+      0.0706,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_engine_21",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-616",
+     "maxclass": "panel",
+     "patching_rect": [
+      1356,
+      904,
+      220,
+      161
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      1356,
+      4,
+      220,
+      161
+     ],
+     "bgcolor": [
+      0.1294,
+      0.1216,
+      0.1137,
+      1.0
+     ],
+     "rounded": 4,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "border": 1,
+     "bordercolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ],
+     "varname": "tab_engine_fill",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-519",
+     "maxclass": "panel",
+     "patching_rect": [
+      2508,
+      904,
+      236,
+      161
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      1198,
+      4,
+      236,
+      161
+     ],
+     "bgcolor": [
+      0.1294,
+      0.1216,
+      0.1137,
+      1.0
+     ],
+     "rounded": 4,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "border": 1,
+     "bordercolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ],
+     "varname": "tab_filters_69"
+    }
+   },
+   {
+    "box": {
+     "id": "obj-518",
+     "maxclass": "panel",
+     "patching_rect": [
+      2506,
+      900,
+      242,
+      169
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      1196,
+      0,
+      242,
+      169
+     ],
+     "bgcolor": [
+      0.0784,
+      0.0745,
+      0.0706,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_filters_68"
+    }
+   },
+   {
+    "box": {
+     "id": "obj-558",
+     "maxclass": "panel",
+     "patching_rect": [
+      1206,
+      988,
+      548,
+      78
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      858,
+      88,
+      548,
+      78
+     ],
+     "bgcolor": [
+      0.07,
+      0.07,
+      0.075,
+      1.0
+     ],
+     "rounded": 3,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "border": 1,
+     "bordercolor": [
+      0.2,
+      0.2,
+      0.21,
+      1.0
+     ],
+     "hidden": 1,
+     "varname": "pg2_hw0"
+    }
+   },
+   {
+    "box": {
+     "id": "obj-7",
+     "maxclass": "panel",
+     "patching_rect": [
+      4,
+      904,
+      298,
+      161
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      4,
+      4,
+      298,
+      161
+     ],
+     "bgcolor": [
+      0.1294,
+      0.1216,
+      0.1137,
+      1.0
+     ],
+     "rounded": 4,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "border": 1,
+     "bordercolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ]
+    }
+   },
+   {
+    "box": {
+     "id": "obj-43",
+     "maxclass": "panel",
+     "patching_rect": [
+      398,
+      904,
+      298,
+      161
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      398,
+      4,
+      298,
+      161
+     ],
+     "bgcolor": [
+      0.1294,
+      0.1216,
+      0.1137,
+      1.0
+     ],
+     "rounded": 4,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "border": 1,
+     "bordercolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ]
+    }
+   },
+   {
+    "box": {
+     "id": "obj-91",
+     "maxclass": "panel",
+     "patching_rect": [
+      702,
+      904,
+      418,
+      161
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      776,
+      4,
+      418,
+      161
+     ],
+     "bgcolor": [
+      0.1294,
+      0.1216,
+      0.1137,
+      1.0
+     ],
+     "rounded": 4,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "border": 1,
+     "bordercolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ],
+     "varname": "tab_filters_1"
+    }
+   },
+   {
+    "box": {
+     "id": "obj-90",
+     "maxclass": "panel",
+     "patching_rect": [
+      700,
+      900,
+      424,
+      169
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      774,
+      0,
+      424,
+      169
+     ],
+     "bgcolor": [
+      0.0784,
+      0.0745,
+      0.0706,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_filters_0"
+    }
+   },
+   {
+    "box": {
+     "id": "obj-6",
+     "maxclass": "panel",
+     "patching_rect": [
+      0,
+      900,
+      700,
+      169
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      0,
+      0,
+      700,
+      169
+     ],
+     "bgcolor": [
+      0.0784,
+      0.0745,
+      0.0706,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
+     "numoutlets": 0
+    }
+   },
+   {
+    "box": {
+     "id": "obj-139",
+     "maxclass": "panel",
+     "patching_rect": [
+      1124,
+      904,
+      800,
+      161
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      776,
+      4,
+      800,
+      161
+     ],
+     "bgcolor": [
+      0.1294,
+      0.1216,
+      0.1137,
+      1.0
+     ],
+     "rounded": 4,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "border": 1,
+     "bordercolor": [
+      0.3098,
+      0.2824,
+      0.2549,
+      1.0
+     ],
+     "varname": "tab_chain_8",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-138",
+     "maxclass": "panel",
+     "patching_rect": [
+      1122,
+      900,
+      806,
+      169
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      774,
+      0,
+      806,
+      169
+     ],
+     "bgcolor": [
+      0.0784,
+      0.0745,
+      0.0706,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
+     "numoutlets": 0,
+     "varname": "tab_chain_7",
+     "hidden": 1
+    }
+   },
+   {
+    "box": {
+     "id": "obj-617",
+     "maxclass": "panel",
+     "patching_rect": [
+      700,
+      900,
+      880,
+      169
+     ],
+     "presentation": 1,
+     "presentation_rect": [
+      700,
+      0,
+      880,
+      169
+     ],
+     "bgcolor": [
+      0.0784,
+      0.0745,
+      0.0706,
+      1.0
+     ],
+     "rounded": 0,
+     "numinlets": 1,
+     "numoutlets": 0
     }
    }
   ],

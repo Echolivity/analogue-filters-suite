@@ -117,7 +117,9 @@ for cmd in msgs[int(state["c_order"])].split(", "):
 flows = [b["text"][4:] for b in boxes if b["maxclass"] == "message" and b.get("text", "").startswith("set IN >")]
 rt_, od_, bp_ = int(state["flt_route"]), int(state["order_sel"]), int(state["b_pos"])
 byv["route_flow"]["text"] = flows[(bp_ + 2 * od_) if rt_ == 0 else (4 if rt_ == 1 else 5 + od_)]
-order = sorted([b for b in boxes if b.get("presentation")], key=lambda b: 0 if b["maxclass"] == "panel" and b.get("background") else 1)
+# Live draws the first box of the list on top and draws nothing in Max's background layer (tested in Live 12):
+# paint in reverse list order and skip background-layer boxes, so the preview shows what Live shows.
+order = [b for b in reversed(boxes) if b.get("presentation") and not b.get("background")]
 for b in order:
     if not visible(b):
         continue
