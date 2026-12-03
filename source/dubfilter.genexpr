@@ -2104,41 +2104,49 @@ ef_rl = 0;
 ef_rh = 0;
 ef_rb = 0;
 ef_g = exp2(clamp(ef_gain, -18.4, 31.2) * 0.166096405);
+ef_up = ef_sweep < 0.5 ? 1 : 0;                                    // SWEEP up / down
+ef_kt = ef_up > 0.5 ? 45.4545455 : 128.787879;                     // A5 half-wave, 1M/22k or 1M/(22k||12k)
+ef_ca = 1 - exp(-1 / (clamp(ef_att, 0.5, 50) * 0.001 * fs));       // C9 charges through R17
+ef_cd = exp(-1 / (clamp(ef_rel, 10, 1000) * 0.001 * fs));          // drains through R18 toward -9 V
+ef_kr = 454545.45454545453 / fs;                                            // CdS recombination rate per sample
+ef_cap = ef_range > 0.5 ? 1.8e-9 : 4.0e-9;                         // RANGE capacitors
+ef_fmx = 0.45 * fs;
+ef_pf = pi / fs;
+ef_rp = 150000 * (exp(clamp(ef_peak, 0, 100) * 0.04394) - 1) * 0.0125057;   // PEAK 150k CW log (10 % at mid)
+ef_rf = 12000 + ef_rp;                       // R9 + PEAK
+ef_R = 4700 / (4700 + ef_rf);                 // b = 1/(2Q)
+ef_a2 = 2 * ef_rf / (4700 + ef_rf);           // 2a: summer gain
+ef_og = exp2(clamp(ef_out, -24, 12) * 0.166096405);
+ef_w0 = ef_mode < 0.5 ? 1 : 0;                // MODE: LP / BP / HP weights
+ef_w1 = ef_mode > 0.5 && ef_mode < 1.5 ? 1 : 0;
+ef_w2 = 1 - ef_w0 - ef_w1;
 ef_pL = 0;
 ef_pR = 0;
 ef_fr = 1000;
 if (ef_en > 0 || ef_to_l != 0 || ef_to_h != 0 || ef_to_b != 0) {
 	ef_pL = 7.5 * tanh(x_L * ef_g * 0.13333333333333333);      // A1 preamp, op-amp rails
 	ef_pR = 7.5 * tanh(x_R * ef_g * 0.13333333333333333);
-	ef_up = ef_sweep < 0.5 ? 1 : 0;
-	ef_tg = min(max(max(ef_pL, ef_pR), 0) * (ef_up > 0.5 ? 45.4545455 : 128.787879), 7.5);   // A5 half-wave, 1M/22k or 1M/(22k||12k)
-	ef_tc = clamp(ef_att, 0.5, 50) * 0.001;
-	ef_td = clamp(ef_rel, 10, 1000) * 0.001;
+	ef_tg = min(max(max(ef_pL, ef_pR), 0) * ef_kt, 7.5);
 	if (ef_tg > ef_e) {
-		ef_e = ef_e + (1 - exp(-1 / (ef_tc * fs))) * (ef_tg - ef_e);       // C9 charges through R17
+		ef_e = ef_e + ef_ca * (ef_tg - ef_e);
 	} else {
-		ef_e = max(ef_tg, (ef_e + 9) * exp(-1 / (ef_td * fs)) - 9);        // drains through R18 toward -9 V
+		ef_e = max(ef_tg, (ef_e + 9) * ef_cd - 9);
 	}
-	ef_lt = ef_up > 0.5 ? ef_e : max(7.2 - ef_e, 0);                  // A6: LED current x R23
+	ef_lt = ef_up * ef_e + (1 - ef_up) * max(7.2 - ef_e, 0);       // A6: LED current x R23
 	ef_lq = log10(max(min(ef_lt, 5.6) * 0.2564102564102564, 0.000001));   // log10(LED mA)
 	ef_lk = ef_lq >= -1 ? 1.30166519 - 0.99354299 * ef_lq + 0.16560469 * ef_lq * ef_lq : 2.46081287 - 1.32475236 * (ef_lq + 1);
 	ef_lg = 1 / (1000 * exp(2.30258509 * ef_lk)) + 0.0000001;                        // P873-13 equilibrium conductance (fig. 5)
-	ef_ld = max(ef_ld + 454545.45454545453 * (ef_lg * ef_lg - ef_ld * ef_ld) / fs, 0.0000001);   // CdS recombination: dG/dt = k (Geq^2 - G^2)
+	ef_ld = max(ef_ld + ef_kr * (ef_lg * ef_lg - ef_ld * ef_ld), 0.0000001);   // CdS recombination: dG/dt = k (Geq^2 - G^2)
 	ef_rx = 1 / (4.5454545454545455e-06 + ef_ld);                                   // R10 / R12 220k || LDR
-	ef_fr = 1 / (6.28318531 * ef_rx * (ef_range > 0.5 ? 1.8e-9 : 4.0e-9));
+	ef_fr = 1 / (6.28318531 * ef_rx * ef_cap);
 	ef_ps = clamp(log2(220000.0 / ef_rx) * 0.2466735228647925, 0, 1);              // 0 at rest, 1 at the rail
-	ef_ps = ef_up > 0.5 ? ef_ps : -(1 - ef_ps);
+	ef_ps = ef_ps - (1 - ef_up);                                       // sweep down: -(1 - ps)
 	ef_rl = ef_to_l * ef_ps;
 	ef_rh = ef_to_h * ef_ps;
 	ef_rb = ef_to_b * ef_ps;
 }
 if (ef_en > 0) {
-	ef_gq = tan(pi * min(ef_fr, 0.45 * fs) / fs);
-	ef_rp = 150000 * (exp(clamp(ef_peak, 0, 100) * 0.04394) - 1) * 0.0125057;   // PEAK 150k CW log (10 % at mid)
-	ef_rf = 12000 + ef_rp;                       // R9 + PEAK
-	ef_R = 4700 / (4700 + ef_rf);                 // b = 1/(2Q)
-	ef_a2 = 2 * ef_rf / (4700 + ef_rf);           // 2a: summer gain
-	ef_og = exp2(clamp(ef_out, -24, 12) * 0.166096405);
+	ef_gq = tan(ef_pf * min(ef_fr, ef_fmx));
 	ef_sn = 1 / (1 + 2 * ef_R * ef_gq + ef_gq * ef_gq);
 	efh_L = (ef_pL * ef_a2 - (2 * ef_R + ef_gq) * H_ef_L1 - H_ef_L2) * ef_sn;
 	efh_L = 7.5 * tanh(efh_L * 0.13333333333333333);
@@ -2146,7 +2154,7 @@ if (ef_en > 0) {
 	efl_L = 7.5 * tanh((ef_gq * efb_L + H_ef_L2) * 0.13333333333333333);
 	ef_L1 = 2 * efb_L - H_ef_L1;
 	ef_L2 = 2 * efl_L - H_ef_L2;
-	efo_L = (ef_mode < 0.5 ? efl_L : (ef_mode < 1.5 ? efb_L : efh_L)) * ef_og;
+	efo_L = (ef_w0 * efl_L + ef_w1 * efb_L + ef_w2 * efh_L) * ef_og;
 	efo_L = efo_L == efo_L ? efo_L : 0;
 	x_L = x_L + ef_en * ef_mx * (efo_L - x_L);
 	H_ef_L1 = fixdenorm(ef_L1);
@@ -2157,7 +2165,7 @@ if (ef_en > 0) {
 	efl_R = 7.5 * tanh((ef_gq * efb_R + H_ef_R2) * 0.13333333333333333);
 	ef_R1 = 2 * efb_R - H_ef_R1;
 	ef_R2 = 2 * efl_R - H_ef_R2;
-	efo_R = (ef_mode < 0.5 ? efl_R : (ef_mode < 1.5 ? efb_R : efh_R)) * ef_og;
+	efo_R = (ef_w0 * efl_R + ef_w1 * efb_R + ef_w2 * efh_R) * ef_og;
 	efo_R = efo_R == efo_R ? efo_R : 0;
 	x_R = x_R + ef_en * ef_mx * (efo_R - x_R);
 	H_ef_R1 = fixdenorm(ef_R1);
