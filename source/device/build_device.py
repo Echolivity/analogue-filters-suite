@@ -999,7 +999,10 @@ for pg in range(4):
               numinlets=2, numoutlets=1, outlettype=[""])
     connect(esel, pg, _mh, 0)
     connect(_mh, 0, thisp, 0)
-# availability: re-apply this page's colours after the v1.5 amber messages (deferred)
+# availability: re-apply this page's colours after the v1.5 amber messages (deferred).
+# Keys Live 12 / Max 8.6 refuse as messages (console: 'live.text doesn't understand "textoncolor"', 'live.menu doesn't
+# understand "bgcolor"'): they stay in the saved look but are not sent.
+MSG_REFUSED = {"live.text": ("textoncolor",), "live.menu": ("bgcolor",)}
 _von = BID("v_on")
 _dl = newobj("deferlow", [vx(), 1700, 60, 22], 1, 1, [""])
 connect(_von, 0, _dl, 0)
@@ -1008,7 +1011,8 @@ connect(_dl, 0, _sl, 0)
 for state in (0, 1):
     for vn in LAY:
         _m = box("message", [vx(), 1760 + 30 * state, 200, 22],
-                 text=", ".join(f"{k} {c4(v)}" for k, v in hw_look(vn, on=bool(state)).items()),
+                 text=", ".join(f"{k} {c4(v)}" for k, v in hw_look(vn, on=bool(state)).items()
+                                 if k not in MSG_REFUSED.get(BYV(vn)["maxclass"], ())),
                  numinlets=2, numoutlets=1, outlettype=[""])
         connect(_sl, state, _m, 0)
         connect(_m, 0, BID(vn), 0)
