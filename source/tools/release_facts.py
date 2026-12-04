@@ -97,9 +97,10 @@ def blocks(F):
         f"| Parameters | {F['parameters']} Live parameters: the {F['parameters_v15']} of v1.5 unchanged, {F['parameters_added_v16']} appended in v1.6. "
         "Every earlier parameter, connection and gen~ Param is intact against all earlier releases. |",
         f"| Interface | {u['passed']}/{u['total']} offline checks pass: structure, wiring, layout, contrast, and the jsui code run outside Max. |",
-        "| **In Max / Live** | **Not yet compiled in Max or opened in Live.** The checks above run the generated gen~ code "
-        "offline; they cannot prove that Max's gen~ compiler accepts it. Please run the checklists in [VALIDATION.md](docs/VALIDATION.md) "
-        "and [UI_VALIDATION.md](docs/UI_VALIDATION.md) on first use, and report compile time, CPU and anything that differs. |",
+        "| **In Max / Live** | **Compiles and plays in Ableton Live 12 / Max 9** (Windows, 4 Dec 2026): the gen~ engine "
+        "compiles with no errors, audio passes with the device on, and the switches, section plates, tabs and sidechain menus "
+        "work. **Not yet run in Live:** the full checklists in [VALIDATION.md](docs/VALIDATION.md) and "
+        "[UI_VALIDATION.md](docs/UI_VALIDATION.md): CPU, automation, preset and set recall, MIDI mapping, sample rates. |",
     ])
     js = ", ".join(f"`{j}`" for j in F["jsui_files"])
     B["install_requirements"] = (

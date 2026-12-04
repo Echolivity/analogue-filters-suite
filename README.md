@@ -15,7 +15,7 @@
   <img alt="DSP tests" src="https://img.shields.io/badge/DSP%20tests-99%2F99-ece4d4?style=flat-square&labelColor=211f1d">
   <img alt="v1.6 tests" src="https://img.shields.io/badge/v1.6%20tests-29%2F29-ece4d4?style=flat-square&labelColor=211f1d">
   <img alt="UI tests" src="https://img.shields.io/badge/UI%20tests-48%2F48-ece4d4?style=flat-square&labelColor=211f1d">
-  <img alt="Live status" src="https://img.shields.io/badge/in--Live%20testing-pending-6b4a24?style=flat-square&labelColor=211f1d">
+  <img alt="Live status" src="https://img.shields.io/badge/in--Live%20testing-in%20progress-6b4a24?style=flat-square&labelColor=211f1d">
 </p>
 
 [**Quick start**](#quick-start) · [The instrument](#the-instrument) · [Signal flow](#signal-flow) · [Classic moves](#classic-moves) · [Documentation](#documentation) · [Validation](#status)
@@ -42,7 +42,7 @@ Dub Filter is a hands-on mixing instrument for dub, built around **three filter 
 - **Designed for live moves.** Per-sample smoothing and crossfades keep model, slope, routing and chain changes click-free.
 - **A transparent bypass point.** Fully open LPF and fully closed HPF crossfade the filter stage to dry.
 
-> **Development status:** 1.6.0. The offline suites currently report 99/99 DSP checks, 29/29 v1.6 engine checks and 47/47 UI checks. **The device has not yet been compiled in Max or opened in Live.** Offline results do not establish host compatibility; follow the in-Live checklists under [Status](#status).
+> **Development status:** 1.6.0. The offline suites currently report 99/99 DSP checks, 29/29 v1.6 engine checks and 48/48 UI checks. **The device compiles and plays in Ableton Live 12 / Max 9** (Windows, 4 Dec 2026). The full in-Live checklists (CPU, automation, preset recall, sample rates) have not been run yet; see [Status](#status).
 
 ---
 
@@ -221,7 +221,7 @@ The device is generated, not hand-patched. `./build.sh` regenerates everything a
 | DSP engine | 99/99 DSP checks and 29/29 v1.6 engine checks pass offline, running the exact gen~ code transpiled to C. Every render that changed against v1.1–v1.5 is a documented change (see CHANGELOG). |
 | Parameters | 102 Live parameters: the 79 of v1.5 unchanged, 23 appended in v1.6. Every earlier parameter, connection and gen~ Param is intact against all earlier releases. |
 | Interface | 48/48 offline checks pass: structure, wiring, layout, contrast, and the jsui code run outside Max. |
-| **In Max / Live** | **Not yet compiled in Max or opened in Live.** The checks above run the generated gen~ code offline; they cannot prove that Max's gen~ compiler accepts it. Please run the checklists in [VALIDATION.md](docs/VALIDATION.md) and [UI_VALIDATION.md](docs/UI_VALIDATION.md) on first use, and report compile time, CPU and anything that differs. |
+| **In Max / Live** | **Compiles and plays in Ableton Live 12 / Max 9** (Windows, 4 Dec 2026): the gen~ engine compiles with no errors, audio passes with the device on, and the switches, section plates, tabs and sidechain menus work. **Not yet run in Live:** the full checklists in [VALIDATION.md](docs/VALIDATION.md) and [UI_VALIDATION.md](docs/UI_VALIDATION.md): CPU, automation, preset and set recall, MIDI mapping, sample rates. |
 <!-- /facts:status -->
 
 The panel images on this page are approximate renders generated from the patch file. They are not Max screenshots.

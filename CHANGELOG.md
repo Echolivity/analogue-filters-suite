@@ -122,7 +122,7 @@ Details and before/after measurements: [docs/V1.6_ENGINE.md](docs/V1.6_ENGINE.md
   - `tests/golden.py check-v16`
   - `compat.py --allow-dsp`
   - Suite: 95/95 + 29/29 + UI 47/47
-- **Not yet compiled in Max.** The GenExpr is now about 14,000 lines.
+- **Compiles in Live 12 / Max 9** (4 Dec 2026, after the four compile fixes above). The GenExpr is now about 14,000 lines.
 
 ## v1.5 — premium analogue UI (presentation only)
 
