@@ -10,7 +10,8 @@ Model registry (MODELS) is the single extension point: adding a model means
 adding a GenExpr function + one registry entry; the main body, crossfading,
 slope logic, oversampling and reset code are generated from the registry.
 """
-import os, sys, math
+import os
+import re, sys, math
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "tools"))
@@ -802,7 +803,6 @@ def build():
     # ======================= main body ==========================
     w = G.w
     w("// ======================= MAIN =======================")
-    w("fs = samplerate;")
     w("cur_order = H_cur_order;")
     w("cur_os = H_cur_os;")
     w("cur_tos = H_cur_tos;")
@@ -1273,8 +1273,22 @@ def build():
     out.append("")
     for (n, init) in G.hist:
         out.append(f"History {n}({init!r});")
-    out.extend(G.lines)
+    out.extend(no_fs_alias(G.lines))
     return "\n".join(out) + "\n", params
+
+
+def no_fs_alias(lines):
+    """Use gen~'s built-in `samplerate` instead of a local `fs` alias.
+
+    gen~ computes samplerate-only maths (e.g. 1 - exp(-1 / (0.006 * fs))) in a separate setup routine that
+    cannot see the main body's locals, so with an alias its C++ used an undeclared 'fs' (and, through it,
+    undeclared 'cond_N' / 'iftrue_N' temporaries) and the engine did not compile in Live 12 / Max 9
+    (4 Dec 2026). The same engine with every `fs` written as `samplerate` compiled with no errors."""
+    out = []
+    for l in lines:
+        code, sep, comment = l.partition("//")
+        out.append(re.sub(r"(?<![\w.])fs(?!\w)", "samplerate", code) + sep + comment)
+    return out
 
 
 if __name__ == "__main__":
