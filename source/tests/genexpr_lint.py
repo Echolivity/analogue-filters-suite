@@ -47,11 +47,14 @@ def tokens(s):
 def split_functions(toks):
     """Returns (globals_decl_names, functions{name:(params, body_tokens)}, main_tokens)."""
     funcs, main, gdecl = {}, [], set()
+    global ORDER
+    ORDER = []      # ("decl" | "func" | "stmt", name) in source order
     i = 0
     while i < len(toks):
         k, v, ln = toks[i]
         if k == "id" and v in ("History", "Param", "Buffer", "Data", "Delay"):
             gdecl.add(toks[i + 1][1])
+            ORDER.append(("decl", toks[i + 1][1]))
             while toks[i][1] != ";":
                 i += 1
             i += 1
@@ -79,8 +82,11 @@ def split_functions(toks):
                     if depth == 0:
                         break
                 funcs[v] = (params, body)
+                ORDER.append(("func", v))
                 i = b
                 continue
+        if not ORDER or ORDER[-1][0] != "stmt":
+            ORDER.append(("stmt", v))
         main.append(toks[i])
         i += 1
     return gdecl, funcs, main
@@ -175,6 +181,86 @@ def main(path, base):
     code = open(path).read()
     toks, gdecl, funcs, main_t = analyse(code)
     issues = []
+    # gen~: "function definitions must precede all statements" -- Param / History declarations count as statements
+    first_other = next((k for k, (kind, _) in enumerate(ORDER) if kind != "func"), len(ORDER))
+    late = [nm for kind, nm in ORDER[first_other:] if kind == "func"]
+    if late:
+        issues.append(f"function definitions after a declaration or statement (gen~ rejects the codebox): {late[:5]}"
+                      + (f" (+{len(late) - 5} more)" if len(late) > 5 else ""))
+    # gen~ (Max 8.6) also fails with "gen2.dsp.Model:1455: assertion failed" on a user function called inside an
+    # if / while condition (isolated in Live with tools/gen_diag.py): call it first, then test the variable
+    src_ = strip_comments(code)
+    for kw in ("if", "while"):
+        for mm_ in re.finditer(r"\b" + kw + r"\s*\(", src_):
+            j, depth, cond = mm_.end(), 1, ""
+            while depth and j < len(src_):
+                ch = src_[j]
+                depth += (ch == "(") - (ch == ")")
+                cond += ch
+                j += 1
+            called = [f_ for f_ in funcs if re.search(r"\b" + f_ + r"\s*\(", cond)]
+            if called:
+                ln_ = src_[:mm_.start()].count("\n") + 1
+                issues.append(f"line {ln_}: function {called[0]} called inside an {kw} condition (gen~ rejects the codebox)")
+    # gen~ hoists samplerate-only (control-rate) maths out of if-blocks; for the v1.6 envelope filter its C++ then
+    # referenced an undeclared 'fs' / 'cond_N' / 'iftrue_N' (first Live test of 1.6.0). v1.5 compiles with 'fs'
+    # inside blocks only as a factor of an audio-rate term, e.g. ((0.5 + 4.5 * clamp(mem, 0, 1)) * fs).
+    # Rule: inside a block, 'fs' may only multiply an operand that depends on audio (in1.., a History, or a
+    # variable assigned from one); never '/ fs', never a control-only factor. Compute those at the top level.
+    hist = set(re.findall(r"\bHistory\s+(\w+)", src_)) | {"in1", "in2", "in3", "in4"}
+    assigns = re.findall(r"(?m)^\s*(\w+)\s*=\s*([^;]*);", src_)
+    for _ in range(6):
+        n0 = len(hist)
+        for v_, e_ in assigns:
+            if v_ not in hist and set(re.findall(r"\b[A-Za-z_]\w*\b", e_)) & hist:
+                hist.add(v_)
+        if len(hist) == n0:
+            break
+
+    def operand(t_, k_, step):   # tokens of the operand next to t_[k_] in direction step (+1 / -1)
+        j_, d_, out = k_, 0, []
+        while 0 <= j_ < len(t_):
+            c_ = t_[j_]
+            out.append(c_)
+            d_ += (c_ == "(") - (c_ == ")") if step > 0 else (c_ == ")") - (c_ == "(")
+            if d_ <= 0 and (c_ not in ("(", ")") or d_ == 0):
+                # identifier followed by a call group (going right) or preceded by a call name (going left)
+                if step > 0 and c_ not in ("(", ")") and j_ + 1 < len(t_) and t_[j_ + 1] == "(":
+                    j_ += 1
+                    continue
+                if step < 0 and c_ == "(" and j_ - 1 >= 0 and re.match(r"\w", t_[j_ - 1]):
+                    out.append(t_[j_ - 1])
+                break
+            j_ += step
+        return out
+    depth_, fn_ = 0, False
+    for ln_, line_ in enumerate(src_.split("\n"), 1):
+        if depth_ == 0 and re.match(r"^\s*\w+\s*\([^)]*\)\s*\{", line_) and not re.match(r"^\s*(if|while|for)\b", line_):
+            fn_ = True
+        if depth_ > 0 and not fn_ and re.search(r"\bfs\b", line_):
+            t_ = re.findall(r"[A-Za-z_]\w*|\d+\.?\d*(?:e-?\d+)?|\S", line_)
+            for k_, c_ in enumerate(t_):
+                if c_ != "fs":
+                    continue
+                ok_ = False
+                if k_ > 0 and t_[k_ - 1] == "*":
+                    ok_ = bool(set(operand(t_, k_ - 2, -1)) & hist)
+                if not ok_ and k_ + 1 < len(t_) and t_[k_ + 1] == "*" and (k_ == 0 or t_[k_ - 1] != "/"):
+                    ok_ = bool(set(operand(t_, k_ + 2, +1)) & hist)
+                if not ok_:
+                    issues.append(f"line {ln_}: 'fs' in a control-rate term inside an if/while block (gen~ C++ fails: "
+                                  "undeclared 'fs' / 'cond_N'); compute it at the top level")
+        depth_ += line_.count("{") - line_.count("}")
+        if depth_ == 0:
+            fn_ = False
+    # Fix 4 (Live 12 / Max 9, 4 Dec 2026): even after fix 3, gen~ still failed with undeclared 'fs' / 'cond_N' /
+    # 'iftrue_N'. gen~ puts samplerate-only maths in a setup routine that cannot see the main body's locals, so a
+    # local alias of samplerate breaks it. The same engine with every 'fs' written as 'samplerate' compiled in Live.
+    # Rule: no variable may be assigned from samplerate alone; write 'samplerate' itself.
+    for mm_ in re.finditer(r"(?m)^\s*(\w+)\s*=\s*samplerate\s*;", re.sub(r"//[^\n]*", "", src_)):
+        ln_ = src_[:mm_.start()].count("\n") + 1
+        issues.append(f"line {ln_}: '{mm_.group(1)} = samplerate' alias (gen~ C++ fails: undeclared '{mm_.group(1)}' in its "
+                      "samplerate setup code); use 'samplerate' directly")
     builtins = {"in1", "in2", "in3", "in4", "samplerate", "vectorsize"} | {f"out{i}" for i in range(1, 64)}
     known = gdecl | builtins | set(funcs)
     for name, (params, body) in funcs.items():

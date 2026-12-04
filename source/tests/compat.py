@@ -27,11 +27,17 @@ UI_TEXT = {"comment"}
 def ui_key_ok(b, k):
     if k in UI_KEYS or k.endswith("color"):
         return True
+    if k == "varname" and not b.get("varname") and not b.get("parameter_enable"):
+        return True   # v1.6 tabbed panel: a scripting name given to a previously unnamed label / panel (holds no state)
     if k == "text" and b.get("maxclass") in UI_TEXT:
         return True
     if k == "text" and b.get("maxclass") == "message" and str(b.get("text", "")).startswith("script "):
         return True
     return False
+def toggle_fix(b, n):
+    """v1.6 fix: on/off live.text parameters were built in Button mode (mode 0: momentary, never latched, and a bang at
+    load). Toggle mode (1) is what the 2-state off/on parameter always meant; the saved value (0/1) keeps its meaning."""
+    return b.get("maxclass") == "live.text" and b.get("parameter_enable") and b.get("mode") == 0 and n.get("mode") == 1
 ob = {b["box"]["id"]: b["box"] for b in old["boxes"]}
 nb = {b["box"]["id"]: b["box"] for b in new["boxes"]}
 problems, notes, notes_ui = [], [], []
@@ -52,6 +58,11 @@ for i, b in ob.items():
         continue
     if b != n:
         diff = [k for k in set(b) | set(n) if b.get(k) != n.get(k)]
+        if "mode" in diff and toggle_fix(b, n):
+            diff.remove("mode")
+            notes.append(f"{b.get('varname')}: live.text Button -> Toggle mode (latching fix)")
+            if not diff:
+                continue
         if UI:
             bad = [k for k in diff if not ui_key_ok(b, k)]
             if b.get("maxclass") == "message" and "text" in diff:

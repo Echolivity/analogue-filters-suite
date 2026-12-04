@@ -30,6 +30,7 @@ for a in args:
     if "=" in a and not a.startswith("--"):
         k, v = a.split("="); state[k] = float(v)
 page = int(state.pop("_page", 0)) if "_page" in state else 0
+tab = int(state.pop("_tab", 0)) if "_tab" in state else 0
 
 # availability at this state (same rules the patch evaluates)
 dim = set()
@@ -54,7 +55,24 @@ pages = {"TUBE": "t_", "OPTO": "o_", "VCA": "v_", "GATE": "g_"}
 cur_page = ["t_", "o_", "v_", "g_"][page]
 
 
+_tabs_path = os.path.join(BUILD, "tabs.json")
+TABS = json.load(open(_tabs_path)) if os.path.exists(_tabs_path) else None
+_tab_of = {v: t for t, vs in (TABS["members"].items() if TABS else []) for v in vs}
+cur_tab = TABS["tabs"][tab] if TABS else None
+
+
 def visible(b):
+    vn0 = b.get("varname", "")
+    if TABS and vn0 in _tab_of:
+        if _tab_of[vn0] != cur_tab:
+            return False
+        if vn0 in TABS["shown"][cur_tab]:
+            return True
+        return _visible(dict(b, hidden=1))   # managed by the chain's own page logic
+    return _visible(b)
+
+
+def _visible(b):
     if b.get("hidden"):
         vn = b.get("varname", "")
         # edit-page objects are hidden until their page is selected
@@ -99,7 +117,9 @@ for cmd in msgs[int(state["c_order"])].split(", "):
 flows = [b["text"][4:] for b in boxes if b["maxclass"] == "message" and b.get("text", "").startswith("set IN >")]
 rt_, od_, bp_ = int(state["flt_route"]), int(state["order_sel"]), int(state["b_pos"])
 byv["route_flow"]["text"] = flows[(bp_ + 2 * od_) if rt_ == 0 else (4 if rt_ == 1 else 5 + od_)]
-order = sorted([b for b in boxes if b.get("presentation")], key=lambda b: 0 if b["maxclass"] == "panel" and b.get("background") else 1)
+# Live draws the first box of the list on top and draws nothing in Max's background layer (tested in Live 12):
+# paint in reverse list order and skip background-layer boxes, so the preview shows what Live shows.
+order = [b for b in reversed(boxes) if b.get("presentation") and not b.get("background")]
 for b in order:
     if not visible(b):
         continue
@@ -148,6 +168,11 @@ for b in order:
         ax.text(x + w / 2, y + h / 2, "◀ DRAG ▶", color=(0.1, 0.08, 0.06), fontsize=5.0 * S * 0.72, ha="center", va="center", fontweight="bold")
     elif mc == "live.numbox":
         ax.text(x + 2, y + h / 2, "0.0", color=c(b.get("textcolor", [0.9, 0.9, 0.9])), fontsize=7 * S * 0.72, va="center")
+    elif mc == "umenu":
+        ax.add_patch(Rectangle((x, y), w, h, fc=c(b.get("bgcolor", [0.09, 0.086, 0.082])), ec=(0.31, 0.28, 0.255), lw=0.6))
+        it = b.get("items") or [""]
+        ax.text(x + 4, y + h / 2, f"{it[0]}", color=c(b.get("textcolor", [0.9, 0.9, 0.9])), fontsize=6.5 * S * 0.72, va="center")
+        ax.text(x + w - 4, y + h / 2, "▾", color=c(b.get("textcolor", [0.9, 0.9, 0.9])), fontsize=6.5 * S * 0.72, va="center", ha="right")
     elif mc == "live.routing":
         ax.add_patch(Rectangle((x, y), w, 15, fc=(0.09, 0.086, 0.082), ec=(0.31, 0.28, 0.255), lw=0.6))
         ax.add_patch(Rectangle((x, y + 18), w, 15, fc=(0.09, 0.086, 0.082), ec=(0.31, 0.28, 0.255), lw=0.6))
@@ -160,7 +185,7 @@ for b in order:
         else:
             items = [b["text"]]
         n = len(items)
-        ini = state.get(vn, sav.get("parameter_initial", [0])[0]) if sav.get("parameter_initial") else (page if vn == "edit_page" else 0)
+        ini = state.get(vn, sav.get("parameter_initial", [0])[0]) if sav.get("parameter_initial") else (page if vn == "edit_page" else (tab if vn == "panel_tab" else 0))
         vert = mc == "live.tab" and b.get("num_lines_presentation", 1) > 1
         onc = AMBER_DIM if off else c(b.get("activebgoncolor", b.get("bgoncolor")))
         offc = c(b.get("activebgcolor", b.get("bgcolor")))

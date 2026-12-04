@@ -14,7 +14,7 @@
   <img alt="Version" src="https://img.shields.io/badge/Version-1.6.0-ece4d4?style=flat-square&labelColor=211f1d">
   <img alt="DSP tests" src="https://img.shields.io/badge/DSP%20tests-99%2F99-ece4d4?style=flat-square&labelColor=211f1d">
   <img alt="v1.6 tests" src="https://img.shields.io/badge/v1.6%20tests-29%2F29-ece4d4?style=flat-square&labelColor=211f1d">
-  <img alt="UI tests" src="https://img.shields.io/badge/UI%20tests-47%2F47-ece4d4?style=flat-square&labelColor=211f1d">
+  <img alt="UI tests" src="https://img.shields.io/badge/UI%20tests-48%2F48-ece4d4?style=flat-square&labelColor=211f1d">
   <img alt="Live status" src="https://img.shields.io/badge/in--Live%20testing-pending-6b4a24?style=flat-square&labelColor=211f1d">
 </p>
 
@@ -197,7 +197,7 @@ The device is generated, not hand-patched. `./build.sh` regenerates everything a
 4. Runs the 29 v1.6 engine checks and the 99 DSP checks.
 5. Builds `DubFilter.amxd` and `DubFilter.maxpat`.
 6. Checks compatibility with every earlier release.
-7. Runs the 47 UI checks.
+7. Runs the 48 UI checks.
 8. Renders the previews and rewrites these release facts (`source/tools/release_facts.py`).
 <!-- /facts:build_counts -->
 
@@ -220,7 +220,7 @@ The device is generated, not hand-patched. `./build.sh` regenerates everything a
 |---|---|
 | DSP engine | 99/99 DSP checks and 29/29 v1.6 engine checks pass offline, running the exact gen~ code transpiled to C. Every render that changed against v1.1–v1.5 is a documented change (see CHANGELOG). |
 | Parameters | 102 Live parameters: the 79 of v1.5 unchanged, 23 appended in v1.6. Every earlier parameter, connection and gen~ Param is intact against all earlier releases. |
-| Interface | 47/47 offline checks pass: structure, wiring, layout, contrast, and the jsui code run outside Max. |
+| Interface | 48/48 offline checks pass: structure, wiring, layout, contrast, and the jsui code run outside Max. |
 | **In Max / Live** | **Not yet compiled in Max or opened in Live.** The checks above run the generated gen~ code offline; they cannot prove that Max's gen~ compiler accepts it. Please run the checklists in [VALIDATION.md](docs/VALIDATION.md) and [UI_VALIDATION.md](docs/UI_VALIDATION.md) on first use, and report compile time, CPU and anything that differs. |
 <!-- /facts:status -->
 

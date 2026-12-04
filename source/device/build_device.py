@@ -175,7 +175,7 @@ def tab(gname, long, short, prect, items, init, accent):
 def toggle(gname, long, short, prect, label, init, accent):
     x = ux()
     b = box("live.text", [x, 560, prect[2], prect[3]], prect, numinlets=1, numoutlets=2,
-            outlettype=["", ""], parameter_enable=1, varname=gname, mode=0, text=label, texton=label,
+            outlettype=["", ""], parameter_enable=1, varname=gname, mode=1, text=label, texton=label,   # 1 = Toggle (0 was Button: never latched)
             fontsize=8.0, fontface=1, **BTN_COLOURS,
             saved_attribute_attributes=valueof(long, short, 2, 0, 1, init, 9, enum=["off", "on"]))
     bid_x[b] = x
@@ -190,7 +190,9 @@ def comment(text, prect, color=CREAM, size=9.0, bold=0, align=0):
 
 
 def panel(prect, color, border=None, rounded=4):
-    attrs = dict(bgcolor=color, rounded=rounded, numinlets=1, numoutlets=0, background=1)
+    # no background=1: Live draws no panel in Max's background layer (first Live test of 1.6.0: plates, frames and
+    # the selector plate were all missing). Panels stay in the normal layer; z-order is set at the end (panels first).
+    attrs = dict(bgcolor=color, rounded=rounded, numinlets=1, numoutlets=0)
     if border:
         attrs.update(border=1, bordercolor=border)
     return box("panel", [prect[0], prect[1] + 900, prect[2], prect[3]], prect, **attrs)
@@ -317,7 +319,7 @@ for i in range(3, 15):
                                 "patching_rect": [20 + 50 * i, 680, 40, 22]}})
     gp["lines"].append({"patchline": {"source": ["obj-3", i - 1], "destination": [f"obj-out{i}", 0]}})
 
-# external key: plugin~ channels 3/4 (Live routes the chosen track into them via live.routing)
+# external key: plugin~ channels 3/4 (Live routes the chosen source into them; df_key.js sets the DeviceIO)
 plug34 = newobj("plugin~ 3 4", [130, 700, 80, 22], 2, 2, ["signal", "signal"])
 connect(plug34, 0, gen, 2)
 connect(plug34, 1, gen, 3)
@@ -364,8 +366,10 @@ for name, idx in DYN.PRESETS.items():
     px += wdt + 4
 comment("KEY LISTEN", [CX + 542, 8, 52, 10], MUTED, T.F_TINY, 1)
 tab("key_listen", "Key Listen", "Key Listen", [CX + 596, 5, 198, 15], ["OFF", "OPTO", "VCA", "GATE"], 0, CREAM)
-kr = box("live.routing", [1600, 800, 120, 40], [CX + 640, 120, 152, 34], numinlets=1, numoutlets=1, outlettype=[""],
+kr = box("live.routing", [1600, 800, 120, 40], None, numinlets=1, numoutlets=1, outlettype=[""],
          varname="key_routing", fontsize=8.0, textcolor=T.TEXT)
+# ^ v1.5 box kept so every box id stays stable (ids are parameter identity in saved sets); it is no longer in the
+#   panel: live.routing is not a UI object and drew nothing in Live. The menus are built at the end (df_key.js).
 comment("EXTERNAL KEY (SIDECHAIN)", [CX + 640, 107, 152, 10], MUTED, T.F_TINY, 1)
 
 # flow strip: IN -> slot1 -> slot2 -> slot3 -> GATE -> OUT
@@ -642,7 +646,7 @@ def vx():
 
 def plate(prect, color, name=None, border=None):
     b = box("panel", [vx(), 1500, prect[2], prect[3]], prect, bgcolor=color, rounded=2, numinlets=1, numoutlets=0,
-            background=1, **({"border": 1, "bordercolor": border} if border else {}))
+            **({"border": 1, "bordercolor": border} if border else {}))
     if name:
         named(b, name)
     return b
@@ -995,7 +999,10 @@ for pg in range(4):
               numinlets=2, numoutlets=1, outlettype=[""])
     connect(esel, pg, _mh, 0)
     connect(_mh, 0, thisp, 0)
-# availability: re-apply this page's colours after the v1.5 amber messages (deferred)
+# availability: re-apply this page's colours after the v1.5 amber messages (deferred).
+# Keys Live 12 / Max 8.6 refuse as messages (console: 'live.text doesn't understand "textoncolor"', 'live.menu doesn't
+# understand "bgcolor"'): they stay in the saved look but are not sent.
+MSG_REFUSED = {"live.text": ("textoncolor",), "live.menu": ("bgcolor",)}
 _von = BID("v_on")
 _dl = newobj("deferlow", [vx(), 1700, 60, 22], 1, 1, [""])
 connect(_von, 0, _dl, 0)
@@ -1004,10 +1011,186 @@ connect(_dl, 0, _sl, 0)
 for state in (0, 1):
     for vn in LAY:
         _m = box("message", [vx(), 1760 + 30 * state, 200, 22],
-                 text=", ".join(f"{k} {c4(v)}" for k, v in hw_look(vn, on=bool(state)).items()),
+                 text=", ".join(f"{k} {c4(v)}" for k, v in hw_look(vn, on=bool(state)).items()
+                                 if k not in MSG_REFUSED.get(BYV(vn)["maxclass"], ())),
                  numinlets=2, numoutlets=1, outlettype=[""])
         connect(_sl, state, _m, 0)
         connect(_m, 0, BID(vn), 0)
+
+# ------------------------------------------------- v1.6: core + tabbed panel (device width 2748 -> about 1580 px)
+# The LPF / DUB FILTER / HPF core stays visible. Every section to its right (BAND-PASS, PROCESSING CHAIN, FILTER
+# ROUTING, ENGINE + K35 + SHERMAN, ENVELOPE FILTER) moves to one shared position and is switched by a vertical
+# selector, like the chain's TUBE / OPTO / VCA / GATE pages. Only presentation changes: ids, parameters and
+# connections are untouched (compat: presentation_rect / hidden are UI keys; varnames are added only where an
+# object had none, and only to non-parameter objects; the chain's "script sendbox" moves are shifted by the
+# same offset). The chain's own page logic (edit_page) is re-sent when the CHAIN tab opens.
+# External key input selector (v1.6, appended last so earlier box ids are unchanged). df_key.js reads and sets the
+# key DeviceIO (this_device audio_inputs 0 = plugin~ 3/4) and fills two umenus; Live stores the routing with the set.
+comment("FROM", [CX + 640, 121, 26, 10], MUTED, T.F_TINY, 1)
+comment("TAP", [CX + 640, 139, 26, 10], MUTED, T.F_TINY, 1)
+_um = dict(numinlets=1, numoutlets=3, outlettype=["int", "", ""], fontsize=8.0, fontname="Arial Bold",
+           bgcolor=PANEL, textcolor=T.TEXT, arrow=1,
+           items=["No Input"], parameter_enable=0)
+key_src = box("umenu", [1600, 800, 120, 22], [CX + 668, 118, 124, 16], varname="key_src", **_um)
+key_tap = box("umenu", [1740, 800, 120, 22], [CX + 668, 136, 124, 16], varname="key_tap", **dict(_um, items=["-"]))
+kjs = newobj("js df_key.js", [1600, 760, 90, 22], 1, 2, ["", ""])
+kdl = newobj("deferlow", [1600, 730, 60, 22], 1, 1, [""])
+kpt = newobj("prepend type", [1600, 840, 80, 22], 1, 1, [""])
+kpc = newobj("prepend channel", [1740, 840, 95, 22], 1, 1, [""])
+connect(thisdev, 0, kdl, 0)
+connect(kdl, 0, kjs, 0)
+connect(kjs, 0, key_src, 0)
+connect(kjs, 1, key_tap, 0)
+connect(key_src, 0, kpt, 0)
+connect(key_tap, 0, kpc, 0)
+connect(kpt, 0, kjs, 0)
+connect(kpc, 0, kjs, 0)
+
+# Three tabs, each nearly as wide as the chain (the widest section), so no tab leaves a large empty strip
+# (user, first Live test): FILTERS = BAND-PASS + ENV FILTER, CHAIN, ENGINE = ENGINE/K35/SHERMAN + ROUTING.
+# Each tab lists its source spans (x0, x1 in the v1.5 wide layout); they are placed side by side from PX - 2.
+TABS = [("FILTERS", [(BX - 2, CX - 2), (FX - 2, W_TOTAL + 1)]),
+        ("CHAIN", [(CX - 2, RX - 2)]),
+        ("ENGINE", [(EX - 2, FX - 2), (RX - 2, EX - 2)])]
+TSX = BX                    # selector column x
+PX = BX + 74                # where every tab's section starts (its left panel edge is PX - 2)
+_all = [b["box"] for b in boxes]
+_managed = set()            # objects the existing page logic shows / hides
+for bb in _all:
+    if bb["maxclass"] == "message" and str(bb.get("text", "")).startswith("script "):
+        for cmd in bb["text"].split(","):
+            w_ = cmd.split()
+            if len(w_) >= 3 and w_[1] in ("show", "hide"):
+                _managed.add(w_[2])
+tab_members = {t[0]: [] for t in TABS}
+tab_show = {t[0]: [] for t in TABS}
+_named = 0
+for bb in _all:
+    r = bb.get("presentation_rect")
+    if not bb.get("presentation") or not r:
+        continue
+    for name, spans in TABS:
+        hit, at = None, PX - 2
+        for x0, x1 in spans:
+            if x0 <= r[0] < x1:
+                hit = (x0, at)
+                break
+            at += x1 - x0
+        if hit:
+            r[0] = r[0] + hit[1] - hit[0]
+            if not bb.get("varname"):
+                assert not bb.get("parameter_enable")
+                bb["varname"] = f"tab_{name.split()[0].replace('-', '').lower()}_{_named}"
+                _named += 1
+            tab_members[name].append(bb["varname"])
+            if not bb.get("hidden") and bb["varname"] not in _managed:
+                tab_show[name].append(bb["varname"])
+            if name != TABS[0][0] and bb["maxclass"] != "live.routing":
+                bb["hidden"] = 1    # live.routing starts visible so it can fill its source list from Live; the
+                                    # deferred re-apply after load hides it with the rest of its section
+            break
+# the chain's reorder messages move blocks to absolute positions: shift them with the CHAIN section
+_dxc = PX - 2 - (CX - 2)
+for bb in _all:
+    if bb["maxclass"] == "message" and str(bb.get("text", "")).startswith("script sendbox"):
+        cmds = []
+        for cmd in bb["text"].split(","):
+            w_ = cmd.split()
+            if len(w_) >= 8 and w_[3] == "presentation_rect":
+                w_[4] = str(int(float(w_[4])) + _dxc) if float(w_[4]).is_integer() else str(float(w_[4]) + _dxc)
+            cmds.append(" ".join(w_))
+        bb["text"] = ", ".join(cmds)
+# device background and width
+W_TOTAL = PX + CW + 4
+for bb in _all:
+    if bb["maxclass"] == "panel" and bb.get("presentation_rect", [1])[0] == 0 and bb["presentation_rect"][2] > W_TOTAL:
+        bb["presentation_rect"][2] = W_TOTAL
+# each tab's last section is followed by a framed filler plate up to the device edge, so no bare chassis shows
+for name, spans in TABS:
+    used = sum(x1 - x0 for x0, x1 in spans)
+    fx = PX - 2 + used + 2
+    fw = W_TOTAL - 4 - fx
+    if fw >= 12:
+        vn = f"tab_{name.lower()}_fill"
+        fb = panel([fx, 4, fw, 161], PANEL, border=T.BEVEL)
+        bb = next(b["box"] for b in boxes if b["box"]["id"] == fb)
+        bb["varname"] = vn
+        if name != TABS[0][0]:
+            bb["hidden"] = 1
+        tab_members[name].append(vn)
+        tab_show[name].append(vn)
+# background behind the whole tab area (moved to the front of the box list so it draws behind every section)
+_bgp = panel([TSX - 2, 0, W_TOTAL - TSX + 2, H], BG, rounded=0)
+_bgi = next(k for k, b in enumerate(boxes) if b["box"]["id"] == _bgp)
+boxes.insert(0, boxes.pop(_bgi))
+# selector column
+panel([TSX - 2, 0, 74, H], BG, rounded=0)
+panel([TSX + 1, 4, 68, H - 8], PANEL, rounded=4)
+comment("SECTION", [TSX + 4, 6, 64, 14], T.TEXT, T.F_TITLE, 1)
+# Selectors are the device's own illuminated jsui buttons (df_button.js, "select" mode), each pair driven by a
+# stored [int]: a live.tab with parameter mode off draws no items in Live, so it is not used for navigation.
+sec_int = newobj("int", [1500, 1440, 40, 22], 2, 1, ["int"])
+sec_t = newobj("t i i", [1500, 1470, 40, 22], 1, 2, ["int", "int"])
+connect(sec_int, 0, sec_t, 0)
+tsel_e = newobj("sel " + " ".join(str(i) for i in range(len(TABS))), [1500, 1500, 120, 22], 1, len(TABS) + 1,
+                ["bang"] * len(TABS) + [""])
+connect(sec_t, 0, tsel_e, 0)
+SEC_BTNS = []
+for i, (name, _) in enumerate(TABS):
+    jb = jsui("df_button.js", [TSX + 4, 26 + 21 * i, 64, 18], [name.replace(" ", "_"), i, "select"], 1, 1, f"secbtn_{i}")
+    connect(jb, 0, sec_int, 0)
+    connect(sec_t, 1, jb, 0)
+    SEC_BTNS.append(f"secbtn_{i}")
+    INFO.UI_DESC[f"secbtn_{i}"] = ("Section", f"Shows {name} to the right of the filters (one section at a time).")
+# the chain's TUBE / OPTO / VCA / GATE page selector, same buttons, over the (now always hidden) v1.3 edit_page tab
+_ep = BYV("edit_page")
+pg_int = newobj("int", [1600, 1440, 40, 22], 2, 1, ["int"])
+pg_t = newobj("t i i", [1600, 1470, 40, 22], 1, 2, ["int", "int"])
+connect(pg_int, 0, pg_t, 0)
+connect(pg_t, 0, esel, 0)
+er = _ep["presentation_rect"]
+PG_BTNS = []
+for i, name in enumerate(["TUBE", "OPTO", "VCA", "GATE"]):
+    jb = jsui("df_button.js", [er[0], er[1] + 17 * i, er[2], 16], [name, i, "select"], 1, 1, f"pgbtn_{i}")
+    connect(jb, 0, pg_int, 0)
+    connect(pg_t, 1, jb, 0)
+    BYV(f"pgbtn_{i}")["hidden"] = 1
+    tab_members["CHAIN"].append(f"pgbtn_{i}")
+    tab_show["CHAIN"].append(f"pgbtn_{i}")
+    PG_BTNS.append(f"pgbtn_{i}")
+    INFO.UI_DESC[f"pgbtn_{i}"] = ("Edit Page", f"Shows the {name} controls below the chain.")
+tab_show["CHAIN"].remove("edit_page")       # the v1.3 tab stays in the patch (id) but is never shown
+for i, (name, _) in enumerate(TABS):
+    cmds = [f"script hide {v}" for t, vs in tab_members.items() if t != name for v in vs]
+    cmds += [f"script show {v}" for v in tab_show[name]]
+    tr = newobj("t b b", [1500 + 40 * i, 1530, 40, 22], 1, 2, ["bang", "bang"])
+    connect(tsel_e, i, tr, 0)
+    mm = box("message", [1500 + 40 * i, 1560, 200, 22], text=", ".join(cmds), numinlets=2, numoutlets=1, outlettype=[""])
+    connect(tr, 1, mm, 0)
+    connect(mm, 0, thisp, 0)
+    if name == "CHAIN":
+        connect(tr, 0, pg_int, 0)    # re-send the TUBE / OPTO / VCA / GATE page so its own show / hide applies
+# on load: the v1.3 page logic runs once (live.thisdevice -> edit_page); afterwards re-apply the current section so
+# nothing of a hidden section stays shown, and light the page buttons
+ld = newobj("deferlow", [1700, 1440, 60, 22], 1, 1, [""])
+connect(thisdev, 0, ld, 0)
+ldt = newobj("t b b", [1700, 1470, 40, 22], 1, 2, ["bang", "bang"])
+connect(ld, 0, ldt, 0)
+ld0 = box("message", [1760, 1500, 30, 22], text="0", numinlets=2, numoutlets=1, outlettype=[""])
+connect(ldt, 1, ld0, 0)
+for v in PG_BTNS:
+    connect(ld0, 0, BID(v), 0)
+connect(ldt, 0, sec_int, 0)
+def _zorder(bs):
+    """Live draws the FIRST box of the list on top (tested in Live 12 / Max 8.6: [red, green, text] shows only red;
+    [text, green, red] shows all three). So every control, label and meter comes first, then the panels, smallest
+    area first (hairlines, wells, plates, chassis last = at the bottom); the order among other boxes is unchanged."""
+    area = lambda b: b["box"].get("presentation_rect", [0, 0, 0, 0])[2] * b["box"].get("presentation_rect", [0, 0, 0, 0])[3]
+    pn = [b for b in bs if b["box"]["maxclass"] == "panel"]
+    return [b for b in bs if b["box"]["maxclass"] != "panel"] + sorted(pn, key=area)
+
+
+TAB_MAP = {"tabs": [t[0] for t in TABS], "members": tab_members, "shown": tab_show, "selector_buttons": SEC_BTNS, "page_buttons": PG_BTNS}
 
 # Info View / hint text on every parameter and on the jsui controls
 for b in boxes:
@@ -1060,7 +1243,7 @@ patcher = {
         "style": "",
         "subpatcher_template": "",
         "assistshowspatchername": 0,
-        "boxes": boxes,
+        "boxes": _zorder(boxes),
         "lines": lines,
         "parameters": {
             **{bid: [lg, sh, 0] for bid, (lg, sh) in param_ids.items()},
@@ -1092,4 +1275,6 @@ for f in sorted(os.listdir(os.path.join(HERE, "jsui"))):
         shutil.copy(os.path.join(HERE, "jsui", f), os.path.join(out_dir, f))
 with open(os.path.join(out_dir, "ui_availability.json"), "w") as f:
     json.dump(AVAIL, f, indent=1)
+with open(os.path.join(out_dir, "tabs.json"), "w") as f:
+    json.dump(TAB_MAP, f, indent=1)
 print(f"boxes {len(boxes)}, lines {len(lines)}, parameters {len(param_ids)}, amxd {len(amxd)} bytes")
