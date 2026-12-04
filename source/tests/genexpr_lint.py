@@ -253,6 +253,14 @@ def main(path, base):
         depth_ += line_.count("{") - line_.count("}")
         if depth_ == 0:
             fn_ = False
+    # Fix 4 (Live 12 / Max 9, 4 Dec 2026): even after fix 3, gen~ still failed with undeclared 'fs' / 'cond_N' /
+    # 'iftrue_N'. gen~ puts samplerate-only maths in a setup routine that cannot see the main body's locals, so a
+    # local alias of samplerate breaks it. The same engine with every 'fs' written as 'samplerate' compiled in Live.
+    # Rule: no variable may be assigned from samplerate alone; write 'samplerate' itself.
+    for mm_ in re.finditer(r"(?m)^\s*(\w+)\s*=\s*samplerate\s*;", re.sub(r"//[^\n]*", "", src_)):
+        ln_ = src_[:mm_.start()].count("\n") + 1
+        issues.append(f"line {ln_}: '{mm_.group(1)} = samplerate' alias (gen~ C++ fails: undeclared '{mm_.group(1)}' in its "
+                      "samplerate setup code); use 'samplerate' directly")
     builtins = {"in1", "in2", "in3", "in4", "samplerate", "vectorsize"} | {f"out{i}" for i in range(1, 64)}
     known = gdecl | builtins | set(funcs)
     for name, (params, body) in funcs.items():

@@ -117,7 +117,9 @@ for cmd in msgs[int(state["c_order"])].split(", "):
 flows = [b["text"][4:] for b in boxes if b["maxclass"] == "message" and b.get("text", "").startswith("set IN >")]
 rt_, od_, bp_ = int(state["flt_route"]), int(state["order_sel"]), int(state["b_pos"])
 byv["route_flow"]["text"] = flows[(bp_ + 2 * od_) if rt_ == 0 else (4 if rt_ == 1 else 5 + od_)]
-order = sorted([b for b in boxes if b.get("presentation")], key=lambda b: 0 if b["maxclass"] == "panel" and b.get("background") else 1)
+# Live draws the first box of the list on top and draws nothing in Max's background layer (tested in Live 12):
+# paint in reverse list order and skip background-layer boxes, so the preview shows what Live shows.
+order = [b for b in reversed(boxes) if b.get("presentation") and not b.get("background")]
 for b in order:
     if not visible(b):
         continue
@@ -166,6 +168,11 @@ for b in order:
         ax.text(x + w / 2, y + h / 2, "◀ DRAG ▶", color=(0.1, 0.08, 0.06), fontsize=5.0 * S * 0.72, ha="center", va="center", fontweight="bold")
     elif mc == "live.numbox":
         ax.text(x + 2, y + h / 2, "0.0", color=c(b.get("textcolor", [0.9, 0.9, 0.9])), fontsize=7 * S * 0.72, va="center")
+    elif mc == "umenu":
+        ax.add_patch(Rectangle((x, y), w, h, fc=c(b.get("bgcolor", [0.09, 0.086, 0.082])), ec=(0.31, 0.28, 0.255), lw=0.6))
+        it = b.get("items") or [""]
+        ax.text(x + 4, y + h / 2, f"{it[0]}", color=c(b.get("textcolor", [0.9, 0.9, 0.9])), fontsize=6.5 * S * 0.72, va="center")
+        ax.text(x + w - 4, y + h / 2, "▾", color=c(b.get("textcolor", [0.9, 0.9, 0.9])), fontsize=6.5 * S * 0.72, va="center", ha="right")
     elif mc == "live.routing":
         ax.add_patch(Rectangle((x, y), w, 15, fc=(0.09, 0.086, 0.082), ec=(0.31, 0.28, 0.255), lw=0.6))
         ax.add_patch(Rectangle((x, y + 18), w, 15, fc=(0.09, 0.086, 0.082), ec=(0.31, 0.28, 0.255), lw=0.6))
