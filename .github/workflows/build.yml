@@ -28,7 +28,7 @@ jobs:
       - name: Committed generated files match the source
         run: |
           git diff --exit-code -- README.md docs/INSTALL.md docs/V1.6_ENGINE.md docs/RELEASE_FACTS.json \
-            DubFilter.maxpat DubFilter.amxd df_arch.js df_button.js df_routing.js source/dubfilter.genexpr
+            DubFilter.maxpat DubFilter.amxd source/dubfilter.genexpr
       - uses: actions/upload-artifact@v4
         with:
           name: DubFilter-release-zip

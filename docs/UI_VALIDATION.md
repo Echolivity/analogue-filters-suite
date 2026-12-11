@@ -18,7 +18,7 @@ This is the v1.5 interface record, kept as written. The current counts (paramete
 - jsui under Max's JavaScript engine (the components are plain ES5 and use only documented jsui and mgraphics calls; they were run here under Node with a mock)
 - hover events
 - colour-attribute messages at runtime
-- Freeze Device
+- Freeze Device (since done: v1.6.1 is frozen and was loaded alone in Live 12.4.15 on 11 Dec 2026; see INSTALL.md)
 - display scaling, CPU in Live
 - automation, MIDI mapping and preset recall
 
@@ -28,7 +28,7 @@ The spec's Phase 5 needs a person with Max and Live. Use the checklist below.
 
 ### Manual checklist (Live 12, Max 8.6 or later)
 
-1. Put `DubFilter.amxd` and the three `df_*.js` files in one folder, then load the device on an audio track.
+1. Put `DubFilter.amxd` on its own in a folder (no `df_*.js` beside it), then load the device on an audio track.
    - Check: the Max window shows no "can't find file" errors.
    - Check: the three displays draw (the preset buttons, the routing diagram and the BPF glyph).
 2. Load a Live Set saved with v1.4.
@@ -49,7 +49,7 @@ The spec's Phase 5 needs a person with Max and Live. Use the checklist below.
    - Check: dim controls can still be dragged and automated.
    - Switch the device itself off. Check: Live's inactive colours apply.
 7. Info View: hover over the controls and check the descriptions.
-8. Use Freeze Device, then reload from another folder. Check: the displays still draw.
+8. Single file: the device is frozen (v1.6.1). Load it from a folder with nothing else in it. Check: the routing diagram, the BPF glyph and the buttons draw. (Passed in Live 12.4.15, 11 Dec 2026.)
 9. CPU: compare Live's CPU meter with v1.4. The jsui components redraw only on state changes and run no timers.
 10. Check the device at 100% and 200% Live zoom.
 

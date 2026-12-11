@@ -102,11 +102,9 @@ def blocks(F):
         "work. **Not yet run in Live:** the full checklists in [VALIDATION.md](docs/VALIDATION.md) and "
         "[UI_VALIDATION.md](docs/UI_VALIDATION.md): CPU, automation, preset and set recall, MIDI mapping, sample rates. |",
     ])
-    js = ", ".join(f"`{j}`" for j in F["jsui_files"])
     B["install_requirements"] = (
         "- Ableton Live 12 Suite, or Live 12 Standard with the Max for Live add-on. Max 8.6+ is bundled with Live 12.\n"
-        f"- The device file `DubFilter.amxd` plus its {len(F['jsui_files'])} interface scripts: {js}. Keep them in the same folder "
-        "(the release ZIP has them together). A device saved with Max's **Freeze Device** embeds the scripts and is a single file.\n"
+        "- One file: `DubFilter.amxd`. It is frozen, so its interface scripts are inside it; nothing else needs to sit beside it.\n"
         "- No externals. The DSP is embedded in the device's gen~ object.")
     B["v16_params"] = (f"v1.6 appends {F['parameters_added_v16']} Live parameters at the end of the list "
                        f"({', '.join(F['parameters_added_names'])}). All {F['parameters_v15']} v1.5 parameters keep their ids, names and "
