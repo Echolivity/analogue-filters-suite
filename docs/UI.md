@@ -112,7 +112,7 @@ Every parameter and custom control now has Info View text (`annotation_name` + `
 ## Files
 
 - `DubFilter.amxd`, `DubFilter.maxpat`
-- `df_button.js`, `df_routing.js`, `df_arch.js` — keep these in the same folder as the device. For distribution, open the device in the Max editor and use **Freeze Device** to embed them; this could not be done here.
+- `df_button.js`, `df_routing.js`, `df_arch.js` (and `df_key.js`, a plain `js`) are frozen into `DubFilter.amxd` by the build (`source/device/amxd_freeze.py`, checked by `source/tests/test_freeze.py`), so the device is a single file.
 - `source/device/ui_theme.py` (tokens), `ui_info.py` (Info View text), `jsui/` (component sources)
 - `source/tools/jsui_sim.js` — runs a jsui file outside Max with a mocked mgraphics, for tests and previews
 - `source/tests/ui_tests.py` — the UI gate

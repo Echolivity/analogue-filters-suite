@@ -1265,14 +1265,19 @@ os.makedirs(out_dir, exist_ok=True)
 with open(os.path.join(out_dir, "DubFilter.maxpat"), "w") as f:
     f.write(txt)
 payload = txt.encode("utf-8") + b"\n\x00"
-amxd = b"ampf" + struct.pack("<I", 4) + b"aaaa" + b"meta" + struct.pack("<I", 4) + b"\x00\x00\x00\x00" + \
-       b"ptch" + struct.pack("<I", len(payload)) + payload
+# Frozen, single-file device: the jsui/js scripts are embedded, so DubFilter.amxd works on its own
+# (v1.6.1). Layout from a device Max 9 froze itself; see amxd_freeze.py and tests/test_freeze.py.
+from amxd_freeze import freeze
+JS_DIR = os.path.join(HERE, "jsui")
+deps = [(f, open(os.path.join(JS_DIR, f), "rb").read()) for f in ("df_button.js", "df_key.js", "df_arch.js", "df_routing.js")]
+assert sorted(d[0] for d in deps) == sorted(f for f in os.listdir(JS_DIR) if f.endswith(".js")), "embed every script"
+MDAT = 3879792000   # fixed stamp, 2026-12-11 00:00 UTC (seconds since 1904), so rebuilds are byte-identical
+amxd = freeze("DubFilter.amxd", payload, deps, mdat=MDAT)
 with open(os.path.join(out_dir, "DubFilter.amxd"), "wb") as f:
     f.write(amxd)
-import shutil
-for f in sorted(os.listdir(os.path.join(HERE, "jsui"))):
+for f in os.listdir(out_dir):                      # no loose scripts next to the device any more
     if f.endswith(".js"):
-        shutil.copy(os.path.join(HERE, "jsui", f), os.path.join(out_dir, f))
+        os.remove(os.path.join(out_dir, f))
 with open(os.path.join(out_dir, "ui_availability.json"), "w") as f:
     json.dump(AVAIL, f, indent=1)
 with open(os.path.join(out_dir, "tabs.json"), "w") as f:

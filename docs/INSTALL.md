@@ -3,12 +3,12 @@
 ## Requirements
 <!-- facts:install_requirements -->
 - Ableton Live 12 Suite, or Live 12 Standard with the Max for Live add-on. Max 8.6+ is bundled with Live 12.
-- The device file `DubFilter.amxd` plus its 3 interface scripts: `df_arch.js`, `df_button.js`, `df_routing.js`. Keep them in the same folder (the release ZIP has them together). A device saved with Max's **Freeze Device** embeds the scripts and is a single file.
+- One file: `DubFilter.amxd`. It is frozen, so its interface scripts are inside it; nothing else needs to sit beside it.
 - No externals. The DSP is embedded in the device's gen~ object.
 <!-- /facts:install_requirements -->
 
 ## Install
-1. Copy `DubFilter.amxd` and the three `df_*.js` files together into your User Library, for example
+1. Copy `DubFilter.amxd` into your User Library (it is a single file; nothing else goes with it), for example
    `~/Music/Ableton/User Library/Presets/Audio Effects/Max Audio Effect/` (macOS) or
    `\Users\<you>\Documents\Ableton\User Library\Presets\Audio Effects\Max Audio Effect\` (Windows).
 2. In Live's browser go to **User Library → Presets → Audio Effects → Max Audio Effect** and drag **DubFilter** onto an audio track or return. You can also drag the .amxd file straight from Finder/Explorer onto a track.
@@ -16,11 +16,13 @@
 
 **Recommended dub setup:** put the device on a return or group track fed by the drums and bass. Keep LPF CUTOFF fully clockwise and HPF CUTOFF fully anticlockwise (both OPEN, fully transparent), then play the two big knobs.
 
-## Sharing as a single file
-Open the device in Max (**Edit**) and choose **Freeze Device**, then save. A frozen device embeds the three scripts. This has not been verified yet: after freezing, move the `.amxd` alone to a new folder and check that the routing diagram, the BPF glyph and the buttons still draw.
+## One file, and one copy
+Since v1.6.1 `DubFilter.amxd` is frozen: its four interface scripts (`df_button.js`, `df_key.js`, `df_arch.js`, `df_routing.js`) are inside it, so it works on its own wherever you put it. Tested in Live 12.4.15 / Max 9 on Windows (11 Dec 2026): loaded alone from an empty folder, removed and added again, with no errors.
+
+**Delete older copies.** Max finds files by name, so if another `DubFilter.amxd` (or loose `df_*.js` from an older release) is anywhere Live can see it, Max can load that one instead. On 11 Dec 2026 this loaded a pre-fix engine ("use of undeclared identifier" errors in the Max window) and, with its scripts missing, crashed Live. Keep one copy of the device and remove old release folders and ZIP extracts.
 
 ## If the .amxd does not load
-The .amxd was assembled by a script, not saved from Max's editor. If Live refuses it, or it opens without a panel, rebuild it from the editable patch:
+First check for an older `DubFilter.amxd` elsewhere (see above). The .amxd is assembled by a script, in the same frozen layout Max writes (checked byte-for-byte against a device Max froze). If Live refuses it, or it opens without a panel, rebuild it from the editable patch:
 
 1. In Live, drag **Max Audio Effect** (Max for Live → Max Audio Effect) onto a track, then click its **Edit** button.
 2. In the Max editor that opens, select all and delete (this removes the default `plugin~`/`plugout~`).

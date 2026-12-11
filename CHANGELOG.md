@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.6.1: single-file device
+
+- **Changed: `DubFilter.amxd` is now one file.** Its four scripts (`df_button.js`, `df_key.js`, `df_arch.js`, `df_routing.js`) are frozen inside it, so nothing has to sit beside it. The release no longer ships loose `.js` files. The build writes the frozen layout itself (`source/device/amxd_freeze.py`); `source/tests/test_freeze.py` checks the writer byte-for-byte against a device Max 9 froze, and checks that every script the patch uses is embedded unchanged.
+- **Why:** on 11 Dec 2026 a lone `DubFilter.amxd` downloaded from GitHub had no scripts beside it. Its buttons and routing loaded broken, and adding it a second time crashed Live (a stack overflow in Max's `js` object). In the same session Max also picked up an older copy with the same name, which showed the pre-fix gen~ errors. See INSTALL.md, "One file, and one copy".
+- **Tested in Live 12.4.15 / Max 9 (Windows):** the frozen file loaded alone from an empty folder, then was removed and added again. There were no Max errors in Live's log, and every jsui display drew.
+- **Unchanged:** the engine, every parameter and the panel. The patch inside the device is identical to v1.6.0's.
+- Docs: the v1.6.0 install notes listed 3 scripts. There were 4: `df_key.js` (the sidechain menus, a plain `js` object) was added on 4 Dec, and a 1.6.0 ZIP made before that lacks it.
+
 ## v1.6: stability, fault containment, 4x–16x oversampling, Reference mode
 
 Details and before/after measurements: [docs/V1.6_ENGINE.md](docs/V1.6_ENGINE.md).
