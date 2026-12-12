@@ -194,6 +194,7 @@ MANUAL_DONE = {   # items checked in Live, with where and when
     "Device loads without errors": "Live 12.4.15, 12 Dec 2026: no Max errors in Live's log; two instances side by side.",
     "All 102 parameters appear": "All 102 stored by name in a saved Set, 12 Dec 2026.",
     "Save the Set, reopen it": "12 Dec 2026, after the v1.6.2 fix. Before it, every on/off switch came back inverted.",
+    "Change Live's sample rate": "12 Dec 2026: 44.1 → 48 → 44.1 kHz with the device running; no Max errors in Live's log.",
 }
 for item in [
     "Device loads without errors in the Max console (Max window). The gen~ object compiles (no red error bar).",
