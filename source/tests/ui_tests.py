@@ -49,7 +49,17 @@ check("parameter table (Live identity): every v1.4 entry unchanged", all(P["para
 gc = lambda X: next(b["box"]["patcher"]["boxes"][2]["box"]["code"] for b in X["boxes"] if b["box"].get("text") == "gen~")
 check("v1.6 is a DSP release: gen~ code differs from v1.5 (intended; see docs/V1.6_ENGINE.md)", gc(OLD15) != gc(P))
 ol = {json.dumps(l["patchline"], sort_keys=True) for l in OLD15["lines"]}
-check("all v1.5 connections kept", ol <= {json.dumps(l, sort_keys=True) for l in L})
+_nb = {x["box"]["id"]: x["box"] for x in P["boxes"]}
+def _toggle_resend(m):
+    # v1.6.2: a load bang into a toggle-mode live.text may go if trig -> [i] -> switch replaces it (see test_load_init.py)
+    pl = json.loads(m); src, dst = pl["source"], pl["destination"]
+    if dst[1] != 0 or _nb.get(dst[0], {}).get("maxclass") != "live.text" or _nb[dst[0]].get("mode", 0) != 1:
+        return False
+    st = [l["source"][0] for l in L if l["destination"] == [dst[0], 0] and _nb[l["source"][0]].get("text", "").startswith("i ")]
+    return any({"source": src, "destination": [s_, 0]} in L and {"source": [dst[0], 0], "destination": [s_, 1]} in L for s_ in st)
+_gone = ol - {json.dumps(l, sort_keys=True) for l in L}
+check("all v1.5 connections kept (except load bangs into on/off switches, now re-sent from a store: v1.6.2)",
+      all(_toggle_resend(m) for m in _gone), f"{len(_gone)} replaced")
 check("every parameter control visible in presentation", all(byid[i].get("presentation") == 1 for i in pn))
 
 # 2 Info View text
