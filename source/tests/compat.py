@@ -97,6 +97,21 @@ for i, b in ob.items():
 ol = {json.dumps(l["patchline"], sort_keys=True) for l in old["lines"]}
 nl = {json.dumps(l["patchline"], sort_keys=True) for l in new["lines"]}
 miss = ol - nl
+# v1.6.2: the load bang into a toggle-mode live.text toggled it (every on/off switch came up inverted). Such a
+# line may go, but only if the new patch re-sends that switch through its own [i] store: trig -> [i] -> switch,
+# switch -> [i] right inlet. Anything else missing is still a break.
+_nb = {x["box"]["id"]: x["box"] for x in new["boxes"]}
+_nl = [l["patchline"] for l in new["lines"]]
+def _restored(pl):
+    src, dst = pl["source"], pl["destination"]
+    if dst[1] != 0 or _nb.get(dst[0], {}).get("maxclass") != "live.text" or _nb[dst[0]].get("mode", 0) != 1:
+        return False
+    st = [l["source"][0] for l in _nl if l["destination"] == [dst[0], 0] and _nb[l["source"][0]].get("text", "").startswith("i ")]
+    return any({"source": src, "destination": [s_, 0]} in _nl and {"source": [dst[0], 0], "destination": [s_, 1]} in _nl for s_ in st)
+_ok = {m for m in miss if _restored(json.loads(m))}
+if _ok:
+    notes.append(f"{len(_ok)} load bangs into on/off switches replaced by a stored re-send (v1.6.2 toggle fix)")
+miss -= _ok
 if miss:
     problems.append(f"{len(miss)} v1.1 connections missing")
 for k, v in old["parameters"].items():

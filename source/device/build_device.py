@@ -1209,6 +1209,23 @@ for vn, (nm, txt) in INFO.UI_DESC.items():
             bb["hint"] = f"{nm}: {txt}"
 
 # ---------------------------------------------------------------- patcher
+# Load-time re-send without toggling (v1.6.2). live.thisdevice -> trig bangs every control so it re-sends its
+# value to gen~ and the panel. A bang into a toggle-mode live.text *flips* it, so every on/off switch came up
+# inverted on a fresh load and inverted again on reopening a saved Set (found in Live 12.4.15, 12 Dec 2026). Each
+# toggle now keeps its last value in [i <initial>] (right inlet, silent) and the load bang re-sends that value as
+# an int, which sets the same state and outputs it. tests/routing_tests.py checks no toggle is banged directly.
+_byid = {b["box"]["id"]: b["box"] for b in boxes}
+_toggle_ids = {i for i, b in _byid.items() if b["maxclass"] == "live.text" and b.get("mode", 0) == 1}
+for _l in [l for l in lines if l["patchline"]["source"] == [trig, 0] and l["patchline"]["destination"][0] in _toggle_ids]:
+    _t = _l["patchline"]["destination"][0]
+    _init = int(_byid[_t]["saved_attribute_attributes"]["valueof"]["parameter_initial"][0])
+    _r = _byid[_t]["patching_rect"]
+    _store = newobj(f"i {_init}", [_r[0], _r[1] + 30, 40, 22], 2, 1, ["int"])
+    lines.remove(_l)
+    connect(_t, 0, _store, 1)      # remember the switch's value (no output)
+    connect(trig, 0, _store, 0)    # on load: output the remembered value ...
+    connect(_store, 0, _t, 0)      # ... into the switch, which keeps its state and re-sends it
+
 patcher = {
     "patcher": {
         "fileversion": 1,

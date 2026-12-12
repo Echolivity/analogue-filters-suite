@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.6.2: on/off switches recall correctly
+
+- **Fixed: every on/off switch flipped once each time the device loaded.** This covered LPF On, HPF On, BPF On, Soft Clip, Tube On, Opto On, VCA On, Gate On, Tube Auto Gain and VCA Auto Makeup. A fresh device came up with each one inverted: LPF off, Soft Clip off, band-pass and all four dynamics modules on. A saved Set reopened with each one inverted again from how it was saved. Found in Live 12.4.15 on 12 Dec 2026 by saving and reopening a Set and reading the saved values. Knobs, menus and tabs were never affected.
+- **Cause:** on load, `live.thisdevice` bangs every control so it re-sends its value to gen~ and the panel. A bang into a toggle-mode `live.text` toggles it. Each switch now remembers its own value in an `[i <default>]` store, and the load trigger re-sends that value instead of banging the switch.
+- **Gate:** `source/tests/test_load_init.py` fails the build if any toggle is banged at load, and checks each one is re-sent from its own store.
+- **Tested in Live 12.4.15:** a fresh 1.6.2 loads with every switch at its default. With LPF turned off, the Set was saved, reopened and saved again, and both saves hold the same values. A 1.6.1 instance in the same Set flipped again, as expected.
+- Existing Sets made with 1.6.1 or earlier stored inverted switches. When opened with 1.6.2 they keep those stored values, so check the on/off switches once and save.
+
 ## v1.6.1: single-file device
 
 - **Changed: `DubFilter.amxd` is now one file.** Its four scripts (`df_button.js`, `df_key.js`, `df_arch.js`, `df_routing.js`) are frozen inside it, so nothing has to sit beside it. The release no longer ships loose `.js` files. The build writes the frozen layout itself (`source/device/amxd_freeze.py`); `source/tests/test_freeze.py` checks the writer byte-for-byte against a device Max 9 froze, and checks that every script the patch uses is embedded unchanged.

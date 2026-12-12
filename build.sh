@@ -8,6 +8,7 @@ python3 src/build_genexpr.py
 python3 tests/genexpr_lint.py build/dubfilter.genexpr tests/baseline/DubFilter_v1.5.maxpat   # gate: gen~ scoping / names / literals vs v1.5
 python3 device/build_device.py         # before validate: routing_tests reads the freshly built device
 python3 tests/test_freeze.py           # gate: single-file device, Max 9 frozen layout, every script embedded
+python3 tests/test_load_init.py        # gate: the load-time re-send never toggles an on/off switch
 python3 tools/genexpr2c.py build/dubfilter.genexpr build/engine.c
 cc -O2 -o build/harness tests/harness.c build/engine.c -lm
 python3 tools/genexpr2c.py tests/baseline/dubfilter_v1.5.genexpr build/engine_v15.c

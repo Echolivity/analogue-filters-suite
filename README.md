@@ -11,7 +11,7 @@
 <p>
   <img alt="Ableton Live 12" src="https://img.shields.io/badge/Ableton%20Live-12-f2a03a?style=flat-square&labelColor=211f1d">
   <img alt="Max for Live" src="https://img.shields.io/badge/Max%20for%20Live-gen~-f2a03a?style=flat-square&labelColor=211f1d">
-  <img alt="Version" src="https://img.shields.io/badge/Version-1.6.1-ece4d4?style=flat-square&labelColor=211f1d">
+  <img alt="Version" src="https://img.shields.io/badge/Version-1.6.2-ece4d4?style=flat-square&labelColor=211f1d">
   <img alt="DSP tests" src="https://img.shields.io/badge/DSP%20tests-99%2F99-ece4d4?style=flat-square&labelColor=211f1d">
   <img alt="v1.6 tests" src="https://img.shields.io/badge/v1.6%20tests-29%2F29-ece4d4?style=flat-square&labelColor=211f1d">
   <img alt="UI tests" src="https://img.shields.io/badge/UI%20tests-48%2F48-ece4d4?style=flat-square&labelColor=211f1d">
@@ -42,7 +42,7 @@ Dub Filter is a hands-on mixing instrument for dub, built around **three filter 
 - **Designed for live moves.** Per-sample smoothing and crossfades keep model, slope, routing and chain changes click-free.
 - **A transparent bypass point.** Fully open LPF and fully closed HPF crossfade the filter stage to dry.
 
-> **Development status:** 1.6.1, a single-file device (no scripts beside it). The offline suites currently report 99/99 DSP checks, 29/29 v1.6 engine checks and 48/48 UI checks. **The device compiles and plays in Ableton Live 12 / Max 9** (Windows, 4 Dec 2026). The full in-Live checklists (CPU, automation, preset recall, sample rates) have not been run yet; see [Status](#status).
+> **Development status:** 1.6.2, a single-file device (no scripts beside it); on/off switches now recall correctly. The offline suites currently report 99/99 DSP checks, 29/29 v1.6 engine checks and 48/48 UI checks. **The device compiles and plays in Ableton Live 12 / Max 9** (Windows, 4 Dec 2026). The full in-Live checklists (CPU, automation, preset recall, sample rates) have not been run yet; see [Status](#status).
 
 ---
 
