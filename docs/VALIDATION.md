@@ -835,8 +835,8 @@ The attack figure is the 63 % rise of gain reduction inside the feedback loop. T
 
 ## Manual test checklist (in Live)
 
-- [ ] Device loads without errors in the Max console (Max window). The gen~ object compiles (no red error bar).
-- [ ] All 102 parameters appear in Live's automation chooser with the names listed in PARAMETERS.md.
+- [x] Device loads without errors in the Max console (Max window). The gen~ object compiles (no red error bar). *(Live 12.4.15, 12 Dec 2026: no Max errors in Live's log; two instances side by side.)*
+- [x] All 102 parameters appear in Live's automation chooser with the names listed in PARAMETERS.md. *(All 102 stored by name in a saved Set, 12 Dec 2026.)*
 - [ ] Turn LPF CUTOFF fully clockwise and HPF CUTOFF fully anticlockwise: the signal should be audibly identical to the device bypassed.
 - [ ] MIDI-map LPF CUTOFF and HPF CUTOFF (Cmd/Ctrl+M) to a controller and sweep fast: no zipper noise.
 - [ ] Draw automation on LPF Cutoff and play it back: smooth sweep.
@@ -844,7 +844,7 @@ The attack figure is the 63 % rise of gain reduction inside the feedback loop. T
 - [ ] Switch Stage Order and Oversampling during playback: brief (≈8 ms) dip, no click.
 - [ ] Toggle the device's on/off switch during playback.
 - [ ] Change Live's sample rate (Preferences → Audio) with the device running.
-- [ ] Save the Set, reopen it: all parameters restored, including model selections.
+- [x] Save the Set, reopen it: all parameters restored, including model selections. *(12 Dec 2026, after the v1.6.2 fix. Before it, every on/off switch came back inverted.)*
 - [ ] Open a Live Set saved with v1.1, swap in v1.2 (or replace the file): the LPF/HPF settings, automation and MIDI maps carry over and the BPF is off.
 - [ ] BPF: switch it on, sweep BPF Centre, change Model and Architecture during playback (about 25 ms crossfade, no click), switch POST/PRE (8 ms dip).
 - [ ] BPF: MIDI-map BPF Centre and BPF Mix; automate BPF Centre.

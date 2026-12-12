@@ -190,6 +190,11 @@ for r in sw["rows"]:
     w(f"| {r['transition']} | {r['hf_burst_dbfs']} |")
 w("")
 w("## Manual test checklist (in Live)\n")
+MANUAL_DONE = {   # items checked in Live, with where and when
+    "Device loads without errors": "Live 12.4.15, 12 Dec 2026: no Max errors in Live's log; two instances side by side.",
+    "All 102 parameters appear": "All 102 stored by name in a saved Set, 12 Dec 2026.",
+    "Save the Set, reopen it": "12 Dec 2026, after the v1.6.2 fix. Before it, every on/off switch came back inverted.",
+}
 for item in [
     "Device loads without errors in the Max console (Max window). The gen~ object compiles (no red error bar).",
     f"All {N_PARAMS} parameters appear in Live's automation chooser with the names listed in PARAMETERS.md.",
@@ -212,6 +217,7 @@ for item in [
     "Meters: block IN/OUT meters and GR readouts respond; GATE OPEN meter follows the gate.",
     "FILTER ROUTING: switch SERIES / PARALLEL / HYBRID during playback (8 ms dip); the flow readout follows the mode, ORDER and BPF POSITION; balance the bands with the parallel levels.",
 ]:
-    w(f"- [ ] {item}")
+    done = next((note for key, note in MANUAL_DONE.items() if item.startswith(key)), None)
+    w(f"- [x] {item} *({done})*" if done else f"- [ ] {item}")
 open(os.path.join(D, "VALIDATION.md"), "w").write("\n".join(L) + "\n")
 print("wrote VALIDATION.md")
