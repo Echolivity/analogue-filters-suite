@@ -843,7 +843,7 @@ The attack figure is the 63 % rise of gain reduction inside the feedback loop. T
 - [ ] Switch models during playback on a sustained sound: about 25 ms crossfade, no click.
 - [ ] Switch Stage Order and Oversampling during playback: brief (≈8 ms) dip, no click.
 - [ ] Toggle the device's on/off switch during playback.
-- [ ] Change Live's sample rate (Preferences → Audio) with the device running.
+- [x] Change Live's sample rate (Preferences → Audio) with the device running. *(12 Dec 2026: 44.1 → 48 → 44.1 kHz with the device running; no Max errors in Live's log.)*
 - [x] Save the Set, reopen it: all parameters restored, including model selections. *(12 Dec 2026, after the v1.6.2 fix. Before it, every on/off switch came back inverted.)*
 - [ ] Open a Live Set saved with v1.1, swap in v1.2 (or replace the file): the LPF/HPF settings, automation and MIDI maps carry over and the BPF is off.
 - [ ] BPF: switch it on, sweep BPF Centre, change Model and Architecture during playback (about 25 ms crossfade, no click), switch POST/PRE (8 ms dip).
@@ -852,6 +852,6 @@ The attack figure is the 63 % rise of gain reduction inside the feedback loop. T
 - [ ] PROCESSING CHAIN: drag a block's grip left or right and release; the block moves 1 or 2 slots and Chain Order updates. Try the three preset buttons and the Chain Order menu.
 - [ ] Reorder during playback with all three modules on (25 ms crossfade, no click). Automate Chain Order.
 - [ ] EDIT page tabs show the TUBE / OPTO / VCA / GATE controls; hidden pages stay automatable.
-- [ ] External key: choose a track in the KEY FROM selector; set Opto, VCA or Gate source to EXT; the EXT KEY meter moves; KEY LISTEN plays the detector signal.
+- [ ] External key: choose a track in the KEY FROM selector; set Opto, VCA or Gate source to EXT; the EXT KEY meter moves; KEY LISTEN plays the detector signal. *(Partly checked 12 Dec 2026: KEY FROM lists the Set's tracks and keeps the choice. The meter was not seen moving with a single click as the key; recheck with a sustained source.)*
 - [ ] Meters: block IN/OUT meters and GR readouts respond; GATE OPEN meter follows the gate.
 - [ ] FILTER ROUTING: switch SERIES / PARALLEL / HYBRID during playback (8 ms dip); the flow readout follows the mode, ORDER and BPF POSITION; balance the bands with the parallel levels.
